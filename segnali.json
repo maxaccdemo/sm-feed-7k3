@@ -1,1152 +1,630 @@
 {
-  "versione": 3,
-  "aggiornato": "2026-11-29T16:07:39+01:00",
-  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte.",
-  "esiti_precedenti": [
-    {
-      "id_partita": "2026-11-15_queretaro_monterrey",
-      "data": "2026-11-15T00:00:00+01:00",
-      "partita": "Querétaro – Monterrey",
-      "squadra_segnalata": "CF Monterrey",
-      "tipo": "spogliatoio",
-      "avversaria": "Querétaro",
-      "era_favorita": true,
-      "risultato": "0-1",
-      "gol_avversaria": false,
-      "esito_segnale": "smentito",
-      "commento": "Rossi al 48' e Querétaro in nove: il Monterrey, favorito (Caliente +107 contro +285), vince e torna in zona liguilla (ClaroSports 14/11)."
-    },
-    {
-      "id_partita": "2026-11-16_defensor-sporting_penarol",
-      "data": "2026-11-16T00:00:00+01:00",
-      "partita": "Defensor Sporting – Peñarol",
-      "squadra_segnalata": "Peñarol",
-      "tipo": "societa",
-      "avversaria": "Defensor Sporting",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Nessun risultato trovato in fonti datate. Da verificare."
-    },
-    {
-      "id_partita": "2026-11-18_america-de-cali_internacional-de-bogota",
-      "data": "2026-11-18T02:30:00+01:00",
-      "partita": "América de Cali – Internacional de Bogotá",
-      "squadra_segnalata": "América de Cali",
-      "tipo": "stipendi",
-      "avversaria": "Internacional de Bogotá",
-      "era_favorita": null,
-      "risultato": "1-1 (ritorno a Cali, 17/11; aggregato 3-2 per América)",
-      "gol_avversaria": true,
-      "esito_segnale": "confermato",
-      "commento": "Il pareggio 1-1 non è una vittoria della squadra segnalata; l'Internacional non ha perso e ha segnato."
-    },
-    {
-      "data": "2026-11-19T01:30:00+01:00",
-      "partita": "Corinthians – Botafogo",
-      "squadra_segnalata": "Corinthians",
-      "tipo": "stipendi",
-      "avversaria": "Botafogo",
-      "era_favorita": null,
-      "risultato": "4-0",
-      "gol_avversaria": false,
-      "esito_segnale": "smentito",
-      "commento": "Corinthians 4-0 Botafogo (O Liberal 18/11; Tribuna de Jundiaí e ABCD concordano): la squadra segnalata vince, l'avversaria non segna.",
-      "id_partita": "2026-11-19_corinthians_botafogo"
-    },
-    {
-      "id_partita": "2026-11-19_vitoria_red-bull-bragantino",
-      "data": "2026-11-19T23:30:00+01:00",
-      "partita": "Vitória – Red Bull Bragantino",
-      "squadra_segnalata": "Vitória",
-      "tipo": "spogliatoio",
-      "avversaria": "Red Bull Bragantino",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Nessun risultato datato nelle ricerche del 24/11: da verificare."
-    },
-    {
-      "id_partita": "2026-11-20_al-ahli-jeddah_al-nassr",
-      "data": "2026-11-20T19:00:00+01:00",
-      "partita": "Al-Ahli Saudi (Jeddah) – Al-Nassr",
-      "squadra_segnalata": "Al-Ahli",
-      "tipo": "spogliatoio",
-      "avversaria": "Al-Nassr",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Fonti in conflitto su data e sede (una parla di partita rinviata). Nessun risultato trovato in fonti datate. Da verificare."
-    },
-    {
-      "id_partita": "2026-11-21_atletico-bucaramanga_america-de-cali",
-      "data": "2026-11-21T00:35:00+01:00",
-      "partita": "Atlético Bucaramanga – América de Cali",
-      "squadra_segnalata": "América de Cali",
-      "tipo": "stipendi",
-      "avversaria": "Atlético Bucaramanga",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Nessun risultato datato trovato per Atlético Bucaramanga–América de Cali (21/11): da verificare. Squadra tolta dal giro."
-    },
-    {
-      "id_partita": "2026-11-21_internacional_vitoria",
-      "data": "2026-11-21T17:00:00+01:00",
-      "partita": "Internacional – Vitória",
-      "squadra_segnalata": "Vitória",
-      "tipo": "spogliatoio",
-      "avversaria": "Internacional",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Fonti in conflitto sulla data (21 o 23/11). Nessun risultato datato trovato. Da verificare. Ricerca del pomeriggio 29/11: nessun risultato con fonte datata."
-    },
-    {
-      "id_partita": "2026-11-21_newcastle_arsenal",
-      "data": "2026-11-21T18:30:00+01:00",
-      "partita": "Newcastle – Arsenal",
-      "squadra_segnalata": "Newcastle",
-      "tipo": "spogliatoio",
-      "avversaria": "Arsenal",
-      "era_favorita": false,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Fonte unica (theScore) con 2-2, ma un altro articolo titola sulla vittoria del Newcastle: risultato non confermato. Da verificare. Ricerca 29/11: solo theScore 2-2, nessuna seconda fonte: resta da verificare."
-    },
-    {
-      "id_partita": "2026-11-21_argentinos-juniors_independiente",
-      "data": "2026-11-21T21:00:00+01:00",
-      "partita": "Argentinos Juniors – Independiente",
-      "squadra_segnalata": "Independiente",
-      "tipo": "societa",
-      "avversaria": "Argentinos Juniors",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Nessun risultato trovato in fonti datate. Da verificare. Ricerca del pomeriggio 29/11: nessun risultato con fonte datata."
-    },
-    {
-      "id_partita": "2026-11-22_pumas-unam_cf-monterrey",
-      "data": "2026-11-22T02:00:00+01:00",
-      "partita": "Pumas UNAM – CF Monterrey",
-      "squadra_segnalata": "CF Monterrey",
-      "tipo": "spogliatoio",
-      "avversaria": "Pumas UNAM",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Nessun risultato trovato in fonti datate. Da verificare. Ricerca 29/11: nessun risultato datato trovato: resta da verificare."
-    },
-    {
-      "id_partita": "2026-11-22_paju-frontier_cheonan-city",
-      "data": "2026-11-22T08:30:00+01:00",
-      "partita": "Paju Frontier – Cheonan City",
-      "squadra_segnalata": "Paju Frontier",
-      "tipo": "stipendi",
-      "avversaria": "Cheonan City",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Nessun risultato nella ricerca del 27/11; le fonti danno date di calendario discordanti: da verificare."
-    },
-    {
-      "id_partita": "2026-11-22_burnley_blackburn-rovers",
-      "data": "2026-11-22T13:00:00+01:00",
-      "partita": "Burnley – Blackburn Rovers",
-      "squadra_segnalata": "Burnley",
-      "tipo": "spogliatoio",
-      "avversaria": "Blackburn Rovers",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Nessun risultato datato trovato (un 1-1 trovato è probabilmente di inizio 2026). Da verificare. Ricerca del pomeriggio 29/11: nessun risultato con fonte datata."
-    },
-    {
-      "id_partita": "2026-11-22_napoli_torino",
-      "data": "2026-11-22T15:00:00+01:00",
-      "partita": "Napoli – Torino",
-      "squadra_segnalata": "Napoli",
-      "tipo": "spogliatoio",
-      "avversaria": "Torino",
-      "era_favorita": true,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Nessun risultato trovato in fonti datate. Da verificare. Ricerca 29/11: nessun risultato datato trovato: resta da verificare."
-    },
-    {
-      "id_partita": "2026-11-22_sirius_djurgarden",
-      "data": "2026-11-22T15:00:00+01:00",
-      "partita": "Sirius – Djurgården",
-      "squadra_segnalata": "Djurgården",
-      "tipo": "spogliatoio",
-      "avversaria": "Sirius",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Risultato non trovato nelle ricerche di oggi: fonti senza data o senza punteggio finale."
-    },
-    {
-      "id_partita": "2026-11-23_zamalek_el-gouna-fc",
-      "data": "2026-11-23T16:00:00+01:00",
-      "partita": "Zamalek – El Gouna FC",
-      "squadra_segnalata": "Zamalek",
-      "tipo": "stipendi",
-      "avversaria": "El Gouna FC",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Nessun risultato trovato in fonti datate. Da verificare. Ricerca 29/11: nessun risultato datato trovato: resta da verificare."
-    },
-    {
-      "id_partita": "2026-11-26_atletico-mg_corinthians",
-      "data": "2026-11-26T00:00:00+01:00",
-      "partita": "Atlético-MG – Corinthians",
-      "squadra_segnalata": "Corinthians",
-      "tipo": "stipendi",
-      "avversaria": "Atlético-MG",
-      "era_favorita": null,
-      "risultato": null,
-      "gol_avversaria": null,
-      "esito_segnale": "da_verificare",
-      "commento": "Itatiaia riporta una vittoria del Corinthians 1-0, senza data leggibile: fonte unica, non valutato. Da verificare. Ricerca del pomeriggio 29/11: nessun risultato con fonte datata."
-    }
-  ],
-  "bilancio": {
-    "valutati": 74,
-    "avversaria_non_perde": 46,
-    "segnalata_vince": 28,
-    "gol_avversaria_si": 54,
-    "gol_avversaria_valutati": 73,
-    "osservazione": "29/11 pomeriggio: otto ricerche sugli esiti (Newcastle–Arsenal, Napoli–Torino, Pumas–Monterrey, Zamalek–El Gouna, Atlético-MG–Corinthians, Argentinos–Independiente, Internacional–Vitória, Burnley–Blackburn): nessun risultato con fonte datata. Restano da verificare; il bilancio non cambia.",
-    "per_tipo": {
-      "non_indicato": {
-        "valutati": 17,
-        "avversaria_non_perde": 13,
-        "segnalata_vince": 4,
-        "gol_avversaria_si": 15,
-        "gol_avversaria_valutati": 17
-      },
-      "stipendi": {
-        "valutati": 16,
-        "avversaria_non_perde": 9,
-        "segnalata_vince": 7,
-        "gol_avversaria_si": 11,
-        "gol_avversaria_valutati": 16
-      },
-      "spogliatoio": {
-        "valutati": 30,
-        "avversaria_non_perde": 18,
-        "segnalata_vince": 12,
-        "gol_avversaria_si": 23,
-        "gol_avversaria_valutati": 30
-      },
-      "societa": {
-        "valutati": 2,
-        "avversaria_non_perde": 1,
-        "segnalata_vince": 1,
-        "gol_avversaria_si": 0,
-        "gol_avversaria_valutati": 2
-      },
-      "assenze": {
-        "valutati": 8,
-        "avversaria_non_perde": 5,
-        "segnalata_vince": 3,
-        "gol_avversaria_si": 5,
-        "gol_avversaria_valutati": 7
-      },
-      "attacco_sterile": {
-        "valutati": 1,
-        "avversaria_non_perde": 0,
-        "segnalata_vince": 1,
-        "gol_avversaria_si": 0,
-        "gol_avversaria_valutati": 1
-      }
-    },
-    "per_favorita": {
-      "si": {
-        "valutati": 19,
-        "avversaria_non_perde": 8,
-        "segnalata_vince": 11,
-        "gol_avversaria_si": 13,
-        "gol_avversaria_valutati": 19
-      },
-      "no": {
-        "valutati": 16,
-        "avversaria_non_perde": 11,
-        "segnalata_vince": 5,
-        "gol_avversaria_si": 13,
-        "gol_avversaria_valutati": 16
-      },
-      "incerta": {
-        "valutati": 38,
-        "avversaria_non_perde": 27,
-        "segnalata_vince": 11,
-        "gol_avversaria_si": 28,
-        "gol_avversaria_valutati": 37
-      }
-    },
-    "nota_per_tipo": "Suddivisioni cumulative aggiornate a ogni giro; gli esiti più vecchi senza campo tipo sono sotto non_indicato."
+ "versione": 3,
+ "aggiornato": "2026-11-30T09:10:38+01:00",
+ "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte.",
+ "esiti_precedenti": [
+  {
+   "id_partita": "2026-11-16_defensor-sporting_penarol",
+   "data": "2026-11-16T00:00:00+01:00",
+   "partita": "Defensor Sporting – Peñarol",
+   "squadra_segnalata": "Peñarol",
+   "tipo": "societa",
+   "avversaria": "Defensor Sporting",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Nessun risultato trovato in fonti datate. Da verificare."
   },
-  "squadre": [
-    {
-      "id": "monterrey",
-      "squadra": "CF Monterrey",
-      "nome_flashscore": null,
-      "id_flashscore": null,
-      "alias": [
-        "Monterrey",
-        "Rayados"
-      ],
-      "paese": "Messico",
-      "tipo": "spogliatoio",
-      "livello": "basso",
-      "stato": "in_calo",
-      "motivo": "Dopo il 4-0 subito a Toluca l'allenatore Matías Almeyda ha parlato di 'un desastre' e di fughe di notizie dallo spogliatoio; vuole 'purificare' il gruppo e ha minacciato di dimettersi a fine torneo.",
-      "andamento": "10° in Liga MX con 21 punti, deve vincere per la Liguilla.",
-      "novita": null,
-      "assenze": {
-        "difesa": null,
-        "attacco": null
-      },
-      "da_verificare": "Nessuna partita verificata nei prossimi 7 giorni. Querétaro–Monterrey (recupero della 7ª giornata) risulta giocata il 14/11 secondo una fonte non ufficiale: da verificare. Pomeriggio 29/11: nessuna notizia datata dopo il 19/11. Limite spogliatoio: 10 giorni dal 19/11 scadono oggi; se non esce una notizia nuova la squadra viene tolta al prossimo giro.",
-      "segnalata_dal": "2026-11-10",
-      "prima_notizia": "2026-11-07",
-      "ultima_notizia": "2026-11-19",
-      "controllato_il": "2026-11-29T16:07:39+01:00",
-      "problema_in_corso": false,
-      "ricerche_fatte": [
-        {
-          "tema": "panchina",
-          "query": "Rayados Almeyda vestidor filtraciones noticias",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://abcnoticias.mx/deportes/2026/11/19/destaca-guzman-que-las-filtraciones-son-preocupantes-y-aplaude-respaldo-a-almeyda-en-rayados-295962.html",
-          "data_articolo": "2026-11-19"
-        },
-        {
-          "tema": "infortuni",
-          "query": "Monterrey ausencias lesionados Apertura 2026 jornada 17 Almeyda",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://abcnoticias.mx/deportes/2026/11/17/tendria-rayados-tres-ausencias-para-el-partido-contra-pumas-295747.html",
-          "data_articolo": "2026-11-17"
-        },
-        {
-          "tema": "altro",
-          "query": "Pumas Monterrey resultado jornada 17 Almeyda noviembre 2026",
-          "lingua": "es",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null
-        },
-        {
-          "tema": "altro",
-          "query": "Querétaro Monterrey reprogramado fecha Liga MX",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://abcnoticias.mx/deportes/2026/11/12/cuando-y-donde-ver-el-partido-de-reposicion-de-la-jornada-7-entre-queretaro-y-rayados-295274.html",
-          "data_articolo": "2026-11-12",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "panchina",
-          "query": "Rayados Almeyda vestidor noticias",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://www.publimetro.com.mx/deportes/2026/11/04/matias-almeyda-explota-contra-rayados-y-lanza-dura-advertencia-no-puedo-confiar/",
-          "data_articolo": "2026-11-04",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "infortuni",
-          "query": "Monterrey lesionados baja jornada 18 Liga MX",
-          "lingua": "es",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
-        }
-      ],
-      "fonti": [
-        "https://abcnoticias.mx/deportes/2026/11/18/confirma-almeyda-que-rayados-ya-evalua-refuerzos-y-posibles-salidas-para-el-proximo-torneo-295851.html",
-        "https://abcnoticias.mx/deportes/2026/11/19/destaca-guzman-que-las-filtraciones-son-preocupantes-y-aplaude-respaldo-a-almeyda-en-rayados-295962.html",
-        "https://abcnoticias.mx/deportes/2026/11/17/tendria-rayados-tres-ausencias-para-el-partido-contra-pumas-295747.html",
-        "https://www.foxsports.com.mx/2026/11/10/pumas-podria-quedar-eliminado-pese-a-ganar-en-la-jornada-17-vs-rayados-por-que/",
-        "https://abcnoticias.mx/deportes/2026/11/13/walter-erviti-confirma-continuidad-de-matias-almeyda-en-rayados-y-pone-bajo-evaluacion-a-jugadores-295387.html",
-        "https://nacionfutbol.com.mx/liga-mx/diego-rossi-rompe-su-costumbre-en-queretaro-y-deja-a-rayados-a-un-triunfo-de-la-liguilla-20261115.html",
-        "https://abcnoticias.mx/deportes/2026/11/10/alista-rayados-su-alineacion-con-ausencias-para-enfrentar-a-queretaro-295070.html",
-        "https://www.informador.mx/deportes/queretaro-vs-monterrey-el-partido-pendiente-que-moveria-la-liguilla-del-apertura-2026-en-esta-fecha-fifa-20261109-0077.html",
-        "https://juanfutbol.com/rayados-monterrey/se-va-matias-almeyda-de-rayados-la-postura-de-monterrey-tras-la-goleada-y-con-la-liguilla-del-apertura-2026-en-riesgo",
-        "https://www.excelsior.com.mx/deportes/va-matias-almeyda-rayados-tecnico-molesto-y-quiere-purificar-vestidor-para-seguir",
-        "https://abcnoticias.mx/deportes/2026/11/8/rayados-tendria-7-ausencias-para-el-partido-contra-queretaro-294845.html"
-      ]
-    },
-    {
-      "id": "anadia",
-      "squadra": "Anadia",
-      "paese": "Portogallo",
-      "campionato": "Campeonato de Portugal (Grupo B, categoria da confermare)",
-      "tipo": "stipendi",
-      "livello": "basso",
-      "stato": "in_calo",
-      "favorita_stimata": "no",
-      "motivo": "Il plantel denuncia vari mesi di stipendi in atraso e annuncia greve aos treinos, rivolgendosi alla SAD e al proprietario.",
-      "andamento": "Campionato minore; secondo l'articolo rischia di giocare l'Estarreja senza allenamenti.",
-      "novita": null,
-      "assenze": {
-        "difesa": null,
-        "attacco": null
-      },
-      "da_verificare": "Prossima partita non verificata (Estarreja, data non trovata). Campionato da correggere: le fonti indicano Campeonato de Portugal Grupo B, non Liga Portugal 2 come in lista. Pomeriggio 29/11: nessuna notizia dopo il 16/11. Stipendi: 14 giorni dal 16/11 scadono il 30/11 se non esce una notizia nuova.",
-      "fonti": [
-        "https://www.abola.pt/noticias/plantel-do-anadia-denuncia-meses-de-salarios-em-atraso-e-anuncia-greve-aos-treinos-2026111622170652982"
-      ],
-      "prima_notizia": "2026-11-16",
-      "ultima_notizia": "2026-11-16",
-      "controllato_il": "2026-11-29T16:07:39+01:00",
-      "problema_in_corso": false,
-      "nome_flashscore": null,
-      "id_flashscore": null,
-      "alias": [
-        "Anadia FC"
-      ],
-      "ricerche_fatte": [
-        {
-          "tema": "soldi",
-          "query": "Anadia salários atrasados greve treinos novembro 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://www.abola.pt/noticias/plantel-do-anadia-denuncia-meses-de-salarios-em-atraso-e-anuncia-greve-aos-treinos-2026111622170652982",
-          "data_articolo": "2026-11-16"
-        },
-        {
-          "tema": "soldi",
-          "query": "Anadia Estarreja greve jogadores SAD Tachian",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://www.abola.pt/noticias/plantel-do-anadia-denuncia-meses-de-salarios-em-atraso-e-anuncia-greve-aos-treinos-2026111622170652982",
-          "data_articolo": "2026-11-16"
-        },
-        {
-          "tema": "altro",
-          "query": "Anadia Liga 3 notícias jogadores salários novembro 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://www.abola.pt/noticias/plantel-do-anadia-denuncia-meses-de-salarios-em-atraso-e-anuncia-greve-aos-treinos-2026111622170652982",
-          "data_articolo": "2026-11-16"
-        },
-        {
-          "tema": "altro",
-          "query": "Anadia Estarreja jogo data Campeonato de Portugal",
-          "lingua": "pt",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "soldi",
-          "query": "Anadia salários atrasados greve treinos",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://www.abola.pt/noticias/plantel-do-anadia-denuncia-meses-de-salarios-em-atraso-e-anuncia-greve-aos-treinos-2026111622170652982",
-          "data_articolo": "2026-11-16",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "altro",
-          "query": "Anadia FC notícias novembro 2026",
-          "lingua": "pt",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
-        }
-      ]
-    },
-    {
-      "id": "zamalek",
-      "squadra": "Zamalek",
-      "paese": "Egitto",
-      "campionato": "Egyptian Premier League",
-      "tipo": "stipendi",
-      "livello": "medio",
-      "stato": "in_calo",
-      "problema_in_corso": false,
-      "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti.",
-      "andamento": "Pagamenti parziali ai giocatori il 19/11 prima della trasferta in Algeria; saldo residuo non noto.",
-      "novita": null,
-      "assenze": {
-        "difesa": null,
-        "attacco": null
-      },
-      "da_verificare": "Prossima partita: Pyramids FC–Zamalek, 28/12, non confermata (fonti non datate, fuori finestra). Pomeriggio 29/11: nessuna notizia datata dopo il 19/11. Stipendi: 14 giorni dal 19/11 scadono il 03/12 se non esce una notizia nuova.",
-      "fonti": [
-        "https://www.ysscores.com/en/news/14095163/ongoing-financial-dues-crisis-at-zamalek-sc",
-        "https://www.ysscores.com/en/news/14100088/zamalek-pay-a-portion-of-players-dues-ahead-of-algeria-trip",
-        "https://www.ysscores.com/en/news/14098920/zamalek-move-to-pay-overdue-dues-to-moataz-gamal"
-      ],
-      "prima_notizia": "2026-11-13",
-      "ultima_notizia": "2026-11-19",
-      "controllato_il": "2026-11-29T16:07:39+01:00",
-      "id_flashscore": null,
-      "nome_flashscore": null,
-      "ricerche_fatte": [
-        {
-          "tema": "soldi",
-          "query": "Zamalek salaries unpaid players November 2026",
-          "lingua": "en",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null
-        },
-        {
-          "tema": "altro",
-          "query": "Zamalek El Gouna result November 2026",
-          "lingua": "en",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null
-        },
-        {
-          "tema": "soldi",
-          "query": "Zamalek wages Egyptian Premier League Gouna Masry 2026",
-          "lingua": "en",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null
-        },
-        {
-          "tema": "altro",
-          "query": "Zamalek next match fixture December 2026",
-          "lingua": "en",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "soldi",
-          "query": "Zamalek unpaid salaries players payment November 2026",
-          "lingua": "en",
-          "esito": "vecchia",
-          "url": "https://www.ysscores.com/en/news/14100088/zamalek-pay-a-portion-of-players-dues-ahead-of-algeria-trip",
-          "data_articolo": "2026-11-19",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "soldi",
-          "query": "الزمالك مستحقات اللاعبين نوفمبر 2026",
-          "lingua": "ar",
-          "esito": "vecchia",
-          "url": "https://www.masrawy.com/sports/sports_news/details/2026/11/9/3076342",
-          "data_articolo": "2026-11-09",
-          "giro": "pomeriggio"
-        }
-      ]
-    }
-  ],
-  "partite": [],
-  "criterio": "Si segnalano le squadre con problemi (soldi, spogliatoio, società, difesa decimata, attacco sterile), soprattutto quelle di peso, anche se le quote le danno sfavorite. Obiettivo principale: l'avversaria non perde (vince o pareggia). Obiettivo secondario, se la quota è interessante: l'avversaria segna almeno un gol. La quota serve solo come informazione.",
-  "regole_freschezza": "Entra una squadra con notizia originale fino a 21 giorni prima, purché ci sia una notizia di conferma negli ultimi 7 giorni. Colore dell'ultima notizia: verde fino a 7 giorni, arancione da 8 a 14, rosso oltre 14. Esce dopo 21 giorni senza notizie.",
-  "squadre_rimosse": [
-    {
-      "id": "paju-frontier",
-      "squadra": "Paju Frontier",
-      "data_rimozione": "2026-11-28",
-      "motivo": "stipendi: oltre 14 giorni dall'ultima notizia sul problema (13/11). L'ultimo articolo datato (17/11) è fuori dalla finestra di 7 giorni e non basta per problema_in_corso; nessun calendario verificato entro 7 giorni.",
-      "ultima_notizia": "2026-11-13",
-      "ricerche_fatte": [
-        {
-          "tema": "soldi",
-          "query": "Paju Frontier unpaid salaries players K League 2 November 2026",
-          "lingua": "en",
-          "esito": "vecchia",
-          "url": "https://www.starnewskorea.com/en/sports/2026/11/13/2026111318494312494",
-          "data_articolo": "2026-11-13"
-        },
-        {
-          "tema": "altro",
-          "query": "Paju Frontier next match K League 2 schedule December 2026",
-          "lingua": "en",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null
-        },
-        {
-          "tema": "soldi",
-          "query": "파주 프런티어 임금 체불 선수단 2026년 11월",
-          "lingua": "ko",
-          "esito": "vecchia",
-          "url": "https://www.koreadaily.com/article/20261117212321267",
-          "data_articolo": "2026-11-17"
-        }
-      ]
-    },
-    {
-      "id": "kaizer-chiefs",
-      "squadra": "Kaizer Chiefs",
-      "data_rimozione": "2026-11-17",
-      "motivo": "spogliatoio: oltre 10 giorni senza notizie nuove sul problema (ultima 06/11, allenatore sotto pressione); nessuna fonte entro 7 giorni che confermi il problema; semifinale Carling Knockout non verificata",
-      "ultima_notizia": "2026-11-06",
-      "ricerche_fatte": [
-        {
-          "tema": "panchina",
-          "query": "Fernando da Cruz Kaizer Chiefs coach pressure",
-          "lingua": "en",
-          "esito": "vecchia",
-          "url": "https://www.timeslive.co.za/sport/soccer/2026-11-06-under-pressure-da-cruz-puts-on-a-brave-face-as-chiefs-eye-knockout-to-take-the-heat-off/",
-          "data_articolo": "2026-11-06"
-        },
-        {
-          "tema": "altro",
-          "query": "Sundowns Kaizer Chiefs Carling Knockout semi-final date time",
-          "lingua": "en",
-          "esito": "bloccata",
-          "url": null,
-          "data_articolo": null
-        },
-        {
-          "tema": "infortuni",
-          "query": "Kaizer Chiefs injuries suspensions Sundowns clash",
-          "lingua": "en",
-          "esito": "bloccata",
-          "url": null,
-          "data_articolo": null
-        },
-        {
-          "tema": "panchina",
-          "query": "Kaizer Chiefs coach Fernando da Cruz news November 2026",
-          "lingua": "en",
-          "esito": "vecchia",
-          "url": "https://www.timeslive.co.za/sport/soccer/2026-11-06-under-pressure-da-cruz-puts-on-a-brave-face-as-chiefs-eye-knockout-to-take-the-heat-off/",
-          "data_articolo": "2026-11-06",
-          "giro": "pomeriggio"
-        }
-      ],
-      "nota_pomeriggio": "Riverificata 29/11: ultima notizia 06/11, nessuna conferma negli ultimi 7 giorni: resta rimossa."
-    },
-    {
-      "id": "deportivo-pereira",
-      "squadra": "Deportivo Pereira",
-      "data_rimozione": "2026-11-15",
-      "motivo": "stagione conclusa (ultimo in classifica, fuori dai cuadrangulares) e nessuna partita nei prossimi 7 giorni; nessuna notizia nuova sugli stipendi dal 6/11",
-      "ultima_notizia": "2026-11-06",
-      "ricerche_fatte": [
-        {
-          "tema": "soldi",
-          "query": "Deportivo Pereira salarios Acolfutpro reorganización noviembre 2026",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://www.publimetro.co/deportes/2026/11/06/acolfutpro-estallo-contra-dimayor-por-crisis-de-tres-equipos-jugadores-de-america-preparan-protesta-para-el-clasico/",
-          "data_articolo": "2026-11-06",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "Deportivo Pereira América de Cali Yopal resultado fecha 19",
-          "lingua": "es",
-          "esito": "nulla",
-          "url": "https://www.winsports.co/futbol-colombiano/liga-dimayor/partidos/2026-clausura-fecha-19-deportivo-pereira-vs-america-de-cali",
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "soldi",
-          "query": "Deportivo Pereira América Yopal jugadores salarios técnico noviembre 2026",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://www.publimetro.co/deportes/2026/11/06/acolfutpro-estallo-contra-dimayor-por-crisis-de-tres-equipos-jugadores-de-america-preparan-protesta-para-el-clasico/",
-          "data_articolo": "2026-11-06",
-          "giro": "mattino"
-        },
-        {
-          "tema": "panchina",
-          "query": "Deportivo Pereira técnico vestuario crisis noticias hoy",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://www.clarosports.com/colombia/liga-bet-play/oficial-arturo-reyes-deja-la-direccion-tecnica-de-deportivo-pereira/",
-          "data_articolo": "2026-10-05",
-          "giro": "mattino"
-        },
-        {
-          "tema": "soldi",
-          "query": "\"Deportivo Pereira\" noviembre 2026 reconocimiento deportivo Mindeporte Dimayor sanción pago",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://www.publimetro.co/deportes/2026/11/06/acolfutpro-estallo-contra-dimayor-por-crisis-de-tres-equipos-jugadores-de-america-preparan-protesta-para-el-clasico/",
-          "data_articolo": "2026-11-06",
-          "giro": "mattino"
-        }
-      ]
-    },
-    {
-      "id": "deportivo-pasto",
-      "squadra": "Deportivo Pasto",
-      "data_rimozione": "2026-11-15",
-      "motivo": "stagione conclusa (ultima giornata 12/11, persa 0-1 con la Sub-20) e nessuna partita nei prossimi 7 giorni; stipendi ancora non pagati al 11/11",
-      "ultima_notizia": "2026-11-10",
-      "ricerche_fatte": [
-        {
-          "tema": "soldi",
-          "query": "Deportivo Pasto salarios jugadores paro Acolfutpro noviembre 2026",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://www.publimetro.co/deportes/2026/11/09/deportivo-pasto-confirmo-crisis-salarial-y-explico-por-que-jugo-con-la-sub-20-ante-santa-fe/",
-          "data_articolo": "2026-11-09",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "Deportivo Pasto Junior resultado fecha 19 sub-20 noviembre 2026",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://www.clarosports.com/colombia/liga-bet-play/posibles-alineaciones-del-deportivo-pasto-vs-junior-por-la-liga-betplay-2026-ii/",
-          "data_articolo": "2026-11-11",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "Pasto vs Junior goles resumen Libertad 12 de noviembre juveniles",
-          "lingua": "es",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "panchina",
-          "query": "Deportivo Pasto crisis directivos técnico Junior sub-20 Acolfutpro reconocimiento deportivo",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://www.clarosports.com/colombia/liga-bet-play/crisis-deportivo-pasto-reorganizacion/",
-          "data_articolo": "2026-11-11",
-          "giro": "mattino"
-        },
-        {
-          "tema": "soldi",
-          "query": "\"Deportivo Pasto\" Junior derrota juveniles paro salarios 13 noviembre 2026",
-          "lingua": "es",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
-        }
-      ]
-    },
-    {
-      "id": "avai",
-      "squadra": "Avaí",
-      "data_rimozione": "2026-11-15",
-      "motivo": "stagione conclusa (retrocesso in Série C nonostante il 2-0 all'América-MG il 14/11); nessuna partita nei prossimi 7 giorni",
-      "ultima_notizia": "2026-11-11",
-      "ricerche_fatte": [
-        {
-          "tema": "soldi",
-          "query": "Avaí salários atrasados Kactus SAF novembro 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://diariodonordeste.verdesmares.com.br/jogada/atletas-do-avai-nao-treinam-nesta-quarta-feira-em-protesto-de-salarios-atrasados-1.3803415",
-          "data_articolo": "2026-11-04",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "América-MG x Avaí resultado 38ª rodada Série B 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/ava%C3%AD-vence-e-aumenta-press%C3%A3o-no-cear%C3%A1-na-luta-pela-perman%C3%AAncia-na-s%C3%A9rie-b-veja-cen%C3%A1rio-1.3804169",
-          "data_articolo": "2026-11-07",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "Avaí rebaixado América-MG Independência 14 de novembro",
-          "lingua": "pt",
-          "esito": "bloccata",
-          "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "panchina",
-          "query": "Avaí técnico elenco vestiário Série C rebaixamento novembro 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://diariodonordeste.verdesmares.com.br/jogada/tecnico-do-avai-admite-queda-para-a-serie-c-e-expoe-crise-financeira-a-nossa-honra-foi-embora-1.3802804",
-          "data_articolo": "2026-11-01",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "Avaí América-MG Série B última rodada placar rebaixados",
-          "lingua": "pt",
-          "esito": "nuova",
-          "url": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/avai-vence-america-mg-mas-e-rebaixado-serie-c/",
-          "data_articolo": "2026-11-14",
-          "giro": "mattino"
-        }
-      ]
-    },
-    {
-      "id": "ceara",
-      "squadra": "Ceará",
-      "data_rimozione": "2026-11-15",
-      "motivo": "stagione conclusa (salvo dopo l'1-1 col CRB il 14/11); nessuna partita nei prossimi 7 giorni",
-      "ultima_notizia": "2026-11-10",
-      "ricerche_fatte": [
-        {
-          "tema": "soldi",
-          "query": "Ceará salários atrasados funcionários novembro 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://mais.opovo.com.br/jornal/esportes/2026/11/11/funcionarios-do-ceara-recorrem-a-bicos-em-meio-a-crise-financeira.html",
-          "data_articolo": "2026-11-11",
-          "giro": "mattino"
-        },
-        {
-          "tema": "panchina",
-          "query": "Ceará técnico 2027 Batatais diretoria",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://mais.opovo.com.br/jornal/esportes/2026/11/10/surpreendido-com-saida-de-daniel-paulista-ceara-efetiva-dupla-para-final-na-serie-b.html",
-          "data_articolo": "2026-11-10",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "CRB x Ceará resultado Série B 2026 última rodada",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://diariodonordeste.verdesmares.com.br/jogada/ceara-e-derrotado-pelo-crb-chega-a-sete-jogos-sem-vencer-e-segue-na-zona-de-rebaixamento-da-serie-b-1.3778882",
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "CRB 1 x 1 Ceará Série B Ceará escapa rebaixamento novembro 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://diariodonordeste.verdesmares.com.br/jogada/ceara-pode-escapar-do-rebaixamento-mesmo-com-derrota-veja-combinacoes-para-a-queda-na-serie-b-1.3805050",
-          "data_articolo": "2026-11-11",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "O Povo sezione Ceará (lettura diretta): CRB-Ceará",
-          "lingua": "pt",
-          "esito": "nuova",
-          "url": "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/11/14/ceara-empata-com-crb-no-rei-pele-e-escapa-de-queda-para-a-serie-c.html",
-          "data_articolo": "2026-11-14",
-          "giro": "mattino"
-        }
-      ]
-    },
-    {
-      "id": "goias",
-      "squadra": "Goiás",
-      "data_rimozione": "2026-11-15",
-      "motivo": "stagione conclusa (fuori dai playoff dopo lo 0-3 col Sport il 14/11); nessuna partita nei prossimi 7 giorni; stipendi ancora arretrati",
-      "ultima_notizia": "2026-11-06",
-      "ricerche_fatte": [
-        {
-          "tema": "soldi",
-          "query": "Goiás salários atrasados pagamento elenco novembro 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://ohoje.com/2026/11/06/crise-no-goias-ct-fica-sem-itens-basicos-e-jogadores-cobram-salarios-atrasados/",
-          "data_articolo": "2026-11-06",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "Sport x Goiás resultado Série B 38ª rodada",
-          "lingua": "pt",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "panchina",
-          "query": "Goiás presidente eleição diretoria técnico novembro 2026",
-          "lingua": "pt",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "Sport Goiás Ilha do Retiro última rodada Série B 2026 gols",
-          "lingua": "pt",
-          "esito": "nuova",
-          "url": "https://diariodegoias.com.br/goias-fracassa-na-rodada-decisiva-e-goleado-pelo-sport-e-fica-fora-dos-playoffs-da-serie-b/554495/",
-          "data_articolo": "2026-11-14",
-          "giro": "mattino"
-        },
-        {
-          "tema": "soldi",
-          "query": "Goiás atrasados jogadores pagamento Munir Calixto Mozart após eliminação",
-          "lingua": "pt",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
-        }
-      ]
-    },
-    {
-      "id": "fortaleza",
-      "squadra": "Fortaleza",
-      "data_rimozione": "2026-11-15",
-      "motivo": "allenatore cambiato e ha vinto (Vojvoda 1-0 al Vila Nova il 14/11)",
-      "ultima_notizia": "2026-11-11",
-      "ricerche_fatte": [
-        {
-          "tema": "altro",
-          "query": "Fortaleza x Vila Nova resultado Série B 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/vila-nova-supera-fortaleza-e-dorme-na-vice-lideranca-do-brasileirao-serie-b/",
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "infortuni",
-          "query": "Fortaleza Vojvoda Vila Nova última rodada novembro 2026 desfalques playoff",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://www.opovo.com.br/esportes/futebol/times/fortaleza/2026/11/10/fortaleza-tera-retorno-de-mailton-e-desfalques-para-ultima-rodada-da-serie-b.html",
-          "data_articolo": "2026-11-10",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "Fortaleza vence Vila Nova 1 a 0 vantagem playoff Criciúma",
-          "lingua": "pt",
-          "esito": "nuova",
-          "url": "https://diariodonordeste.verdesmares.com.br/jogada/fortaleza-vence-o-vila-nova-com-golaco-de-mailton-e-garante-vantagem-nos-playoffs-da-serie-b-1.3805889",
-          "data_articolo": "2026-11-14",
-          "giro": "mattino"
-        },
-        {
-          "tema": "soldi",
-          "query": "Fortaleza salários atrasados SAF finanças novembro 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://www.terra.com.br/esportes/fortaleza/fortaleza-por-que-divida-com-ex-capitao-preocupa-a-saf-veja,874893a746d51c38ed47c7f4c6aa0915300aj1x1.html",
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "panchina",
-          "query": "Fortaleza Vojvoda elenco vestiário Criciúma playoff horário jogo de ida",
-          "lingua": "pt",
-          "esito": "nuova",
-          "url": "https://diariodonordeste.verdesmares.com.br/jogada/vojvoda-exalta-entrega-dos-jogadores-do-fortaleza-quero-um-time-que-lute-ate-a-ultima-bola-1.3805924",
-          "data_articolo": "2026-11-14",
-          "giro": "mattino"
-        }
-      ]
-    },
-    {
-      "id": "udinese",
-      "squadra": "Udinese",
-      "data_rimozione": "2026-11-15",
-      "motivo": "spogliatoio: oltre 10 giorni senza notizie sul problema (ultima 2/11); nessuna tensione riportata con Zanetti (TuttoUdinese 13/11)",
-      "ultima_notizia": "2026-11-02",
-      "ricerche_fatte": [
-        {
-          "tema": "panchina",
-          "query": "Udinese Zanetti squadra sosta novembre 2026",
-          "lingua": "it",
-          "esito": "vecchia",
-          "url": "https://www.pazzidifanta.com/news/udinese-zanetti-conferenza-presentazione-solet-zaniolo-4-novembre-2026-460445",
-          "data_articolo": "2026-11-04",
-          "giro": "mattino"
-        },
-        {
-          "tema": "infortuni",
-          "query": "Bologna-Udinese infortunati Zanetti Solet Alaba Zanoli",
-          "lingua": "it",
-          "esito": "vecchia",
-          "url": "https://www.fantamaster.it/udinese-quando-torna-alaba-dallinfortunio-il-nuovo-verdetto/",
-          "data_articolo": "2026-11-10",
-          "giro": "mattino"
-        },
-        {
-          "tema": "soldi",
-          "query": "Udinese Pozzo Zanetti allenamento notizie 13 14 novembre 2026",
-          "lingua": "it",
-          "esito": "vecchia",
-          "url": "https://www.fantacalcio.it/news/calcio-italia/02_11_2026/ufficiale-udinese-c-e-l-annuncio-arriva-paolo-zanetti-500156",
-          "data_articolo": "2026-11-02",
-          "giro": "mattino"
-        },
-        {
-          "tema": "panchina",
-          "query": "Udinese Zanetti sosta lavoro Bologna (siti locali: tuttoudinese, udineseblog, messaggeroveneto)",
-          "lingua": "it",
-          "esito": "nuova",
-          "url": "https://www.tuttoudinese.it/notizie/udinese-alta-intensita-bruseschi-piano-zanetti-allenamenti-riposo-186349",
-          "data_articolo": "2026-11-13",
-          "giro": "mattino"
-        }
-      ]
-    },
-    {
-      "id": "sassuolo",
-      "squadra": "Sassuolo",
-      "data_rimozione": "2026-11-17",
-      "motivo": "spogliatoio: cambio allenatore completato (D'Aversa presentato il 12/11 dopo l'esonero di Aquilani del 9/11); problema dichiarato chiuso",
-      "ultima_notizia": "2026-11-12"
-    },
-    {
-      "id": "manchester-united",
-      "squadra": "Manchester United",
-      "data_rimozione": "2026-11-24",
-      "motivo": "allenatore Carrick esonerato 12/11; successore Pochettino da fonti 12-13/11: problema di panchina dichiarato chiuso dalle fonti lette",
-      "ultima_notizia": "2026-11-18"
-    },
-    {
-      "id": "nottingham-forest",
-      "squadra": "Nottingham Forest",
-      "data_rimozione": "2026-11-18",
-      "motivo": "spogliatoio: nessuna notizia sul problema da oltre 10 giorni (ultima 2026-11-07); ricerche del 18/11 senza esiti. Il nome dell'allenatore nel file non è confermato dalle fonti trovate: da verificare",
-      "ultima_notizia": "2026-11-07"
-    },
-    {
-      "id": "lens",
-      "squadra": "RC Lens",
-      "data_rimozione": "2026-11-18",
-      "motivo": "nuovo allenatore Didier Digard nominato il 13/11 dopo l'esonero di Cahuzac: problema dichiarato chiuso",
-      "ultima_notizia": "2026-11-10"
-    },
-    {
-      "id": "crystal-palace",
-      "squadra": "Crystal Palace",
-      "data_rimozione": "2026-11-19",
-      "motivo": "Problema chiuso: Thomas Frank nominato allenatore il 16/11/2026 (contratto fino al 2029) dopo l'esonero di Pierre Sage del 12/11; partita Coventry–Crystal Palace tolta.",
-      "ultima_notizia": "2026-11-16"
-    },
-    {
-      "id": "the-strongest",
-      "squadra": "The Strongest",
-      "data_rimozione": "2026-11-19",
-      "motivo": "Scaduta: ultima notizia sul problema degli stipendi il 4/11/2026, oltre 14 giorni, nessuna fonte degli ultimi 7 giorni che lo confermi; ricerca del 19/11 senza notizie nuove datate; partita con il Blooming tolta.",
-      "ultima_notizia": "2026-11-04"
-    },
-    {
-      "id": "america-de-cali",
-      "squadra": "América de Cali",
-      "data_rimozione": "2026-11-21",
-      "motivo": "Nessuna notizia nuova sugli stipendi dopo il 6/11: oltre 14 giorni, nessun problema_in_corso confermato da fonte degli ultimi 7 giorni",
-      "ultima_notizia": "2026-11-06"
-    },
-    {
-      "id": "burnley",
-      "squadra": "Burnley",
-      "data_rimozione": "2026-11-24",
-      "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-09)",
-      "ultima_notizia": "2026-11-09"
-    },
-    {
-      "id": "vitoria",
-      "squadra": "Vitória",
-      "data_rimozione": "2026-11-24",
-      "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-10)",
-      "ultima_notizia": "2026-11-10"
-    },
-    {
-      "id": "newcastle",
-      "squadra": "Newcastle",
-      "data_rimozione": "2026-11-24",
-      "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-09)",
-      "ultima_notizia": "2026-11-09"
-    },
-    {
-      "id": "napoli",
-      "squadra": "Napoli",
-      "data_rimozione": "2026-11-24",
-      "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-09)",
-      "ultima_notizia": "2026-11-09"
-    },
-    {
-      "id": "djurgarden",
-      "squadra": "Djurgården",
-      "data_rimozione": "2026-11-24",
-      "motivo": "spogliatoio: oltre 10 giorni senza notizia; nuovo allenatore ad interim non verificato (ultima 2026-11-11)",
-      "ultima_notizia": "2026-11-11"
-    },
-    {
-      "id": "al-ahli-jeddah",
-      "squadra": "Al-Ahli Saudi (Jeddah)",
-      "data_rimozione": "2026-11-24",
-      "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-11)",
-      "ultima_notizia": "2026-11-11"
-    },
-    {
-      "id": "independiente",
-      "squadra": "Independiente",
-      "data_rimozione": "2026-11-25",
-      "motivo": "Oltre 14 giorni senza notizia nuova (ultima 2026-11-10); nessuna fonte degli ultimi 7 giorni conferma problema_in_corso. Ricerche del 25/11 (sottoagenti): solo articoli vecchi o nulla. Dato il calendario, il giro pomeridiano 24/11 l'aveva già segnalata al 14° giorno.",
-      "ultima_notizia": "2026-11-10"
-    },
-    {
-      "id": "penarol",
-      "squadra": "Peñarol",
-      "data_rimozione": "2026-11-25",
-      "motivo": "Oltre 14 giorni senza notizia nuova (ultima 2026-11-10); nessuna fonte degli ultimi 7 giorni conferma problema_in_corso. Ricerche del 25/11 (sottoagenti): solo articoli vecchi o nulla. Dato il calendario, il giro pomeridiano 24/11 l'aveva già segnalata al 14° giorno.",
-      "ultima_notizia": "2026-11-10"
-    },
-    {
-      "id": "corinthians",
-      "squadra": "Corinthians",
-      "data_rimozione": "2026-11-27",
-      "motivo": "stipendi: oltre 14 giorni senza notizia nuova sul problema (ultima 12/11); ricerche del 27/11 con soli articoli del 9-12/11; nessuna fonte degli ultimi 7 giorni conferma problema_in_corso. Partita Atlético-MG–Corinthians del 26/11 passata in esiti (da verificare).",
-      "ricerche_fatte": [
-        {
-          "tema": "soldi",
-          "query": "Corinthians salários atrasados jogadores novembro 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://www.dgabc.com.br/Noticia/4368422/corinthians-paga-comissao-tecnica-e-time-feminino-jogadores-ainda-tem-salarios-atrasados",
-          "data_articolo": "2026-11-12"
-        },
-        {
-          "tema": "infortuni",
-          "query": "Corinthians desfalques Seedorf escalação lesionados suspensos",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": null,
-          "data_articolo": null
-        }
-      ],
-      "ultima_notizia": "2026-11-12"
-    }
-  ],
-  "giro": {
-    "tipo": "pomeriggio",
-    "iniziato": "2026-11-29T16:07:39+01:00",
-    "squadre_controllate": 3,
-    "ricerche_totali": 150,
-    "ricerche_bloccate": 0,
-    "limiti": "Pomeriggio 29/11 (domenica): circa 150 WebSearch su 200 (stima dai tetti assegnati: 8 esiti; 9 sulle tre squadre; 36 sui gruppi a (paesi da recuperare) e b (Asia-Pacifico); 96 sui gruppi c, d, e, f (Africa e Medio Oriente, Americhe, Europa di stasera e domani, lista club); 1 su Kaizer Chiefs). Alcuni sottoagenti hanno usato anche qualche lettura di pagina: non contata. Nessuna bloccata, budget non esaurito. Nessuna squadra nuova: candidate scartate per freschezza (Corinthians 12/11 senza conferma negli ultimi 7 giorni; Deportivo Pereira 15/11; Remo 19/11; Boca Juniors de Cali 17/11; Ulsan HD 19/11; Penang FC 01/11; Chengdu Rongcheng, Avispa Fukuoka, Bunyodkor, East Bengal, PSBS Biak, Thanh Hoa, Avaí, Ponte Preta: notizie vecchie). Nessun esito chiuso (le partite cercate non hanno risultati con fonte datata). Nessuna partita verificata nei 7 giorni in lista. Copertura: non rispettata la regola dei tre ricerche per paese per la maggior parte dei paesi; i gruppi sono in da_recuperare. Il gruppo a (Norvegia, Danimarca, Finlandia, Rep. Ceca, Croazia, Romania, Ucraina, Svizzera, Austria, Polonia) e i gruppi asiatici e americani sono coperti solo in parte."
+  {
+   "id_partita": "2026-11-18_america-de-cali_internacional-de-bogota",
+   "data": "2026-11-18T02:30:00+01:00",
+   "partita": "América de Cali – Internacional de Bogotá",
+   "squadra_segnalata": "América de Cali",
+   "tipo": "stipendi",
+   "avversaria": "Internacional de Bogotá",
+   "era_favorita": null,
+   "risultato": "1-1 (ritorno a Cali, 17/11; aggregato 3-2 per América)",
+   "gol_avversaria": true,
+   "esito_segnale": "confermato",
+   "commento": "Il pareggio 1-1 non è una vittoria della squadra segnalata; l'Internacional non ha perso e ha segnato."
   },
-  "osservazione_mattino": "28/11 mattino: 3 squadre in lista (Monterrey, Anadia, Zamalek), nessuna notizia nuova entro 72 ore. Paju Frontier rimossa (stipendi, oltre 14 giorni dall'ultima notizia). Nessuna squadra nuova. Gli 8 risultati da verificare non sono stati trovati con fonte datata."
+  {
+   "data": "2026-11-19T01:30:00+01:00",
+   "partita": "Corinthians – Botafogo",
+   "squadra_segnalata": "Corinthians",
+   "tipo": "stipendi",
+   "avversaria": "Botafogo",
+   "era_favorita": null,
+   "risultato": "4-0",
+   "gol_avversaria": false,
+   "esito_segnale": "smentito",
+   "commento": "Corinthians 4-0 Botafogo (O Liberal 18/11; Tribuna de Jundiaí e ABCD concordano): la squadra segnalata vince, l'avversaria non segna.",
+   "id_partita": "2026-11-19_corinthians_botafogo"
+  },
+  {
+   "id_partita": "2026-11-19_vitoria_red-bull-bragantino",
+   "data": "2026-11-19T23:30:00+01:00",
+   "partita": "Vitória – Red Bull Bragantino",
+   "squadra_segnalata": "Vitória",
+   "tipo": "spogliatoio",
+   "avversaria": "Red Bull Bragantino",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Nessun risultato datato nelle ricerche del 24/11: da verificare."
+  },
+  {
+   "id_partita": "2026-11-20_al-ahli-jeddah_al-nassr",
+   "data": "2026-11-20T19:00:00+01:00",
+   "partita": "Al-Ahli Saudi (Jeddah) – Al-Nassr",
+   "squadra_segnalata": "Al-Ahli",
+   "tipo": "spogliatoio",
+   "avversaria": "Al-Nassr",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Fonti in conflitto su data e sede (una parla di partita rinviata). Nessun risultato trovato in fonti datate. Da verificare."
+  },
+  {
+   "id_partita": "2026-11-21_atletico-bucaramanga_america-de-cali",
+   "data": "2026-11-21T00:35:00+01:00",
+   "partita": "Atlético Bucaramanga – América de Cali",
+   "squadra_segnalata": "América de Cali",
+   "tipo": "stipendi",
+   "avversaria": "Atlético Bucaramanga",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Nessun risultato datato trovato per Atlético Bucaramanga–América de Cali (21/11): da verificare. Squadra tolta dal giro."
+  },
+  {
+   "id_partita": "2026-11-21_internacional_vitoria",
+   "data": "2026-11-21T17:00:00+01:00",
+   "partita": "Internacional – Vitória",
+   "squadra_segnalata": "Vitória",
+   "tipo": "spogliatoio",
+   "avversaria": "Internacional",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Fonti in conflitto sulla data (21 o 23/11). Nessun risultato datato trovato. Da verificare. Ricerca del pomeriggio 29/11: nessun risultato con fonte datata."
+  },
+  {
+   "id_partita": "2026-11-21_newcastle_arsenal",
+   "data": "2026-11-21T18:30:00+01:00",
+   "partita": "Newcastle – Arsenal",
+   "squadra_segnalata": "Newcastle",
+   "tipo": "spogliatoio",
+   "avversaria": "Arsenal",
+   "era_favorita": false,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Controllo 30/11: TheScore riporta 2-2 come unica fonte, non confermata da altre testate: resta da verificare."
+  },
+  {
+   "id_partita": "2026-11-21_argentinos-juniors_independiente",
+   "data": "2026-11-21T21:00:00+01:00",
+   "partita": "Argentinos Juniors – Independiente",
+   "squadra_segnalata": "Independiente",
+   "tipo": "societa",
+   "avversaria": "Argentinos Juniors",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Nessun risultato trovato in fonti datate. Da verificare. Ricerca del pomeriggio 29/11: nessun risultato con fonte datata."
+  },
+  {
+   "id_partita": "2026-11-22_pumas-unam_cf-monterrey",
+   "data": "2026-11-22T02:00:00+01:00",
+   "partita": "Pumas UNAM – CF Monterrey",
+   "squadra_segnalata": "CF Monterrey",
+   "tipo": "spogliatoio",
+   "avversaria": "Pumas UNAM",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Controllo 30/11: nessun risultato con fonte datata trovato; resta da verificare."
+  },
+  {
+   "id_partita": "2026-11-22_paju-frontier_cheonan-city",
+   "data": "2026-11-22T08:30:00+01:00",
+   "partita": "Paju Frontier – Cheonan City",
+   "squadra_segnalata": "Paju Frontier",
+   "tipo": "stipendi",
+   "avversaria": "Cheonan City",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Nessun risultato nella ricerca del 27/11; le fonti danno date di calendario discordanti: da verificare."
+  },
+  {
+   "id_partita": "2026-11-22_burnley_blackburn-rovers",
+   "data": "2026-11-22T13:00:00+01:00",
+   "partita": "Burnley – Blackburn Rovers",
+   "squadra_segnalata": "Burnley",
+   "tipo": "spogliatoio",
+   "avversaria": "Blackburn Rovers",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Nessun risultato datato trovato (un 1-1 trovato è probabilmente di inizio 2026). Da verificare. Ricerca del pomeriggio 29/11: nessun risultato con fonte datata."
+  },
+  {
+   "id_partita": "2026-11-22_napoli_torino",
+   "data": "2026-11-22T15:00:00+01:00",
+   "partita": "Napoli – Torino",
+   "squadra_segnalata": "Napoli",
+   "tipo": "spogliatoio",
+   "avversaria": "Torino",
+   "era_favorita": true,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Controllo 30/11: nessun risultato con fonte datata trovato; resta da verificare."
+  },
+  {
+   "id_partita": "2026-11-22_sirius_djurgarden",
+   "data": "2026-11-22T15:00:00+01:00",
+   "partita": "Sirius – Djurgården",
+   "squadra_segnalata": "Djurgården",
+   "tipo": "spogliatoio",
+   "avversaria": "Sirius",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Risultato non trovato nelle ricerche di oggi: fonti senza data o senza punteggio finale."
+  },
+  {
+   "id_partita": "2026-11-23_zamalek_el-gouna-fc",
+   "data": "2026-11-23T16:00:00+01:00",
+   "partita": "Zamalek – El Gouna FC",
+   "squadra_segnalata": "Zamalek",
+   "tipo": "stipendi",
+   "avversaria": "El Gouna FC",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Controllo 30/11: nessun risultato con fonte datata trovato; resta da verificare."
+  },
+  {
+   "id_partita": "2026-11-26_atletico-mg_corinthians",
+   "data": "2026-11-26T00:00:00+01:00",
+   "partita": "Atlético-MG – Corinthians",
+   "squadra_segnalata": "Corinthians",
+   "tipo": "stipendi",
+   "avversaria": "Atlético-MG",
+   "era_favorita": null,
+   "risultato": null,
+   "gol_avversaria": null,
+   "esito_segnale": "da_verificare",
+   "commento": "Controllo 30/11: nessun risultato con fonte datata trovato, date delle fonti discordanti; resta da verificare."
+  }
+ ],
+ "bilancio": {
+  "valutati": 74,
+  "avversaria_non_perde": 46,
+  "segnalata_vince": 28,
+  "gol_avversaria_si": 54,
+  "gol_avversaria_valutati": 73,
+  "osservazione": "30/11 mattino: cinque risultati cercati (Newcastle–Arsenal, Napoli–Torino, Pumas–Monterrey, Zamalek–El Gouna, Atlético-MG–Corinthians): nessuno con fonte datata affidabile. Newcastle–Arsenal riportato 2-2 da una fonte sola. Restano da verificare; il bilancio non cambia.",
+  "per_tipo": {
+   "non_indicato": {
+    "valutati": 17,
+    "avversaria_non_perde": 13,
+    "segnalata_vince": 4,
+    "gol_avversaria_si": 15,
+    "gol_avversaria_valutati": 17
+   },
+   "stipendi": {
+    "valutati": 16,
+    "avversaria_non_perde": 9,
+    "segnalata_vince": 7,
+    "gol_avversaria_si": 11,
+    "gol_avversaria_valutati": 16
+   },
+   "spogliatoio": {
+    "valutati": 30,
+    "avversaria_non_perde": 18,
+    "segnalata_vince": 12,
+    "gol_avversaria_si": 23,
+    "gol_avversaria_valutati": 30
+   },
+   "societa": {
+    "valutati": 2,
+    "avversaria_non_perde": 1,
+    "segnalata_vince": 1,
+    "gol_avversaria_si": 0,
+    "gol_avversaria_valutati": 2
+   },
+   "assenze": {
+    "valutati": 8,
+    "avversaria_non_perde": 5,
+    "segnalata_vince": 3,
+    "gol_avversaria_si": 5,
+    "gol_avversaria_valutati": 7
+   },
+   "attacco_sterile": {
+    "valutati": 1,
+    "avversaria_non_perde": 0,
+    "segnalata_vince": 1,
+    "gol_avversaria_si": 0,
+    "gol_avversaria_valutati": 1
+   }
+  },
+  "per_favorita": {
+   "si": {
+    "valutati": 19,
+    "avversaria_non_perde": 8,
+    "segnalata_vince": 11,
+    "gol_avversaria_si": 13,
+    "gol_avversaria_valutati": 19
+   },
+   "no": {
+    "valutati": 16,
+    "avversaria_non_perde": 11,
+    "segnalata_vince": 5,
+    "gol_avversaria_si": 13,
+    "gol_avversaria_valutati": 16
+   },
+   "incerta": {
+    "valutati": 38,
+    "avversaria_non_perde": 27,
+    "segnalata_vince": 11,
+    "gol_avversaria_si": 28,
+    "gol_avversaria_valutati": 37
+   }
+  },
+  "nota_per_tipo": "Suddivisioni cumulative aggiornate a ogni giro; gli esiti più vecchi senza campo tipo sono sotto non_indicato."
+ },
+ "squadre": [
+  {
+   "id": "anadia",
+   "squadra": "Anadia",
+   "paese": "Portogallo",
+   "campionato": "Campeonato de Portugal (Grupo B, categoria da confermare)",
+   "tipo": "stipendi",
+   "livello": "basso",
+   "stato": "in_calo",
+   "favorita_stimata": "no",
+   "motivo": "Il plantel denuncia vari mesi di stipendi in atraso e annuncia greve aos treinos, rivolgendosi alla SAD e al proprietario.",
+   "andamento": "Campionato minore; secondo l'articolo rischia di giocare l'Estarreja senza allenamenti.",
+   "novita": null,
+   "assenze": {
+    "difesa": null,
+    "attacco": null
+   },
+   "da_verificare": "Prossima partita non trovata (Estarreja, data non verificata). Campionato 2026-27 non verificato: la fonte Statarea riporta Campeonato de Portugal, Grupo B, stagione 2025/26. Controllo 30/11: nessuna notizia dopo il 16/11. Oggi è il 14° giorno dall'ultima notizia: dal 1/12 senza notizia nuova la squadra viene tolta.",
+   "fonti": [
+    "https://www.abola.pt/noticias/plantel-do-anadia-denuncia-meses-de-salarios-em-atraso-e-anuncia-greve-aos-treinos-2026111622170652982"
+   ],
+   "prima_notizia": "2026-11-16",
+   "ultima_notizia": "2026-11-16",
+   "controllato_il": "2026-11-30T09:10:38+01:00",
+   "problema_in_corso": false,
+   "nome_flashscore": null,
+   "id_flashscore": null,
+   "alias": [
+    "Anadia FC"
+   ],
+   "ricerche_fatte": [
+    {
+     "tema": "soldi",
+     "query": "Anadia salários em atraso greve treinos",
+     "lingua": "pt",
+     "esito": "vecchia",
+     "url": "https://www.abola.pt/noticias/plantel-do-anadia-denuncia-meses-de-salarios-em-atraso-e-anuncia-greve-aos-treinos-2026111622170652982",
+     "data_articolo": "2026-11-16"
+    },
+    {
+     "tema": "altro",
+     "query": "Anadia jogo próxima jornada Estarreja",
+     "lingua": "pt",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null
+    },
+    {
+     "tema": "altro",
+     "query": "Anadia FC Campeonato de Portugal Diário de Aveiro A Bola",
+     "lingua": "pt",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null
+    }
+   ]
+  },
+  {
+   "id": "zamalek",
+   "squadra": "Zamalek",
+   "paese": "Egitto",
+   "campionato": "Egyptian Premier League",
+   "tipo": "stipendi",
+   "livello": "medio",
+   "stato": "in_calo",
+   "problema_in_corso": false,
+   "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti.",
+   "andamento": "Pagamenti parziali ai giocatori il 19/11 prima della trasferta in Algeria; saldo residuo non noto.",
+   "novita": null,
+   "assenze": {
+    "difesa": null,
+    "attacco": null
+   },
+   "da_verificare": "Prossima partita non confermata: un calendario non datato e non ufficiale indica Pyramids FC–Zamalek il 28/12, da non prendere per buono. Controllo 30/11: nessuna notizia datata dopo il 19/11 (l'articolo arabo del 9/11 è vecchio). Stipendi: 14 giorni dal 19/11 scadono il 03/12 se non esce una notizia nuova.",
+   "fonti": [
+    "https://www.ysscores.com/en/news/14095163/ongoing-financial-dues-crisis-at-zamalek-sc",
+    "https://www.ysscores.com/en/news/14100088/zamalek-pay-a-portion-of-players-dues-ahead-of-algeria-trip",
+    "https://www.ysscores.com/en/news/14098920/zamalek-move-to-pay-overdue-dues-to-moataz-gamal"
+   ],
+   "prima_notizia": "2026-11-13",
+   "ultima_notizia": "2026-11-19",
+   "controllato_il": "2026-11-30T09:10:38+01:00",
+   "id_flashscore": null,
+   "nome_flashscore": null,
+   "ricerche_fatte": [
+    {
+     "tema": "soldi",
+     "query": "Zamalek unpaid salaries players dues",
+     "lingua": "en",
+     "esito": "vecchia",
+     "url": null,
+     "data_articolo": null
+    },
+    {
+     "tema": "altro",
+     "query": "Zamalek next match December 2026 fixture",
+     "lingua": "en",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null
+    },
+    {
+     "tema": "soldi",
+     "query": "الزمالك مستحقات اللاعبين المتأخرة",
+     "lingua": "ar",
+     "esito": "vecchia",
+     "url": "https://www.masrawy.com/sports/sports_news/details/2026/11/9/3076342",
+     "data_articolo": "2026-11-09"
+    }
+   ]
+  }
+ ],
+ "partite": [],
+ "criterio": "Si segnalano le squadre con problemi (soldi, spogliatoio, società, difesa decimata, attacco sterile), soprattutto quelle di peso, anche se le quote le danno sfavorite. Obiettivo principale: l'avversaria non perde (vince o pareggia). Obiettivo secondario, se la quota è interessante: l'avversaria segna almeno un gol. La quota serve solo come informazione.",
+ "regole_freschezza": "Entra una squadra con notizia originale fino a 21 giorni prima, purché ci sia una notizia di conferma negli ultimi 7 giorni. Colore dell'ultima notizia: verde fino a 7 giorni, arancione da 8 a 14, rosso oltre 14. Esce dopo 21 giorni senza notizie.",
+ "squadre_rimosse": [
+  {
+   "id": "paju-frontier",
+   "squadra": "Paju Frontier",
+   "data_rimozione": "2026-11-28",
+   "motivo": "stipendi: oltre 14 giorni dall'ultima notizia sul problema (13/11). L'ultimo articolo datato (17/11) è fuori dalla finestra di 7 giorni e non basta per problema_in_corso; nessun calendario verificato entro 7 giorni.",
+   "ultima_notizia": "2026-11-13",
+   "ricerche_fatte": [
+    {
+     "tema": "soldi",
+     "query": "Paju Frontier unpaid salaries players K League 2 November 2026",
+     "lingua": "en",
+     "esito": "vecchia",
+     "url": "https://www.starnewskorea.com/en/sports/2026/11/13/2026111318494312494",
+     "data_articolo": "2026-11-13"
+    },
+    {
+     "tema": "altro",
+     "query": "Paju Frontier next match K League 2 schedule December 2026",
+     "lingua": "en",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null
+    },
+    {
+     "tema": "soldi",
+     "query": "파주 프런티어 임금 체불 선수단 2026년 11월",
+     "lingua": "ko",
+     "esito": "vecchia",
+     "url": "https://www.koreadaily.com/article/20261117212321267",
+     "data_articolo": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "kaizer-chiefs",
+   "squadra": "Kaizer Chiefs",
+   "data_rimozione": "2026-11-17",
+   "motivo": "spogliatoio: oltre 10 giorni senza notizie nuove sul problema (ultima 06/11, allenatore sotto pressione); nessuna fonte entro 7 giorni che confermi il problema; semifinale Carling Knockout non verificata",
+   "ultima_notizia": "2026-11-06",
+   "ricerche_fatte": [
+    {
+     "tema": "panchina",
+     "query": "Fernando da Cruz Kaizer Chiefs coach pressure",
+     "lingua": "en",
+     "esito": "vecchia",
+     "url": "https://www.timeslive.co.za/sport/soccer/2026-11-06-under-pressure-da-cruz-puts-on-a-brave-face-as-chiefs-eye-knockout-to-take-the-heat-off/",
+     "data_articolo": "2026-11-06"
+    },
+    {
+     "tema": "altro",
+     "query": "Sundowns Kaizer Chiefs Carling Knockout semi-final date time",
+     "lingua": "en",
+     "esito": "bloccata",
+     "url": null,
+     "data_articolo": null
+    },
+    {
+     "tema": "infortuni",
+     "query": "Kaizer Chiefs injuries suspensions Sundowns clash",
+     "lingua": "en",
+     "esito": "bloccata",
+     "url": null,
+     "data_articolo": null
+    },
+    {
+     "tema": "panchina",
+     "query": "Kaizer Chiefs coach Fernando da Cruz news November 2026",
+     "lingua": "en",
+     "esito": "vecchia",
+     "url": "https://www.timeslive.co.za/sport/soccer/2026-11-06-under-pressure-da-cruz-puts-on-a-brave-face-as-chiefs-eye-knockout-to-take-the-heat-off/",
+     "data_articolo": "2026-11-06",
+     "giro": "pomeriggio"
+    }
+   ],
+   "nota_pomeriggio": "Riverificata 29/11: ultima notizia 06/11, nessuna conferma negli ultimi 7 giorni: resta rimossa."
+  },
+  {
+   "id": "sassuolo",
+   "squadra": "Sassuolo",
+   "data_rimozione": "2026-11-17",
+   "motivo": "spogliatoio: cambio allenatore completato (D'Aversa presentato il 12/11 dopo l'esonero di Aquilani del 9/11); problema dichiarato chiuso",
+   "ultima_notizia": "2026-11-12"
+  },
+  {
+   "id": "manchester-united",
+   "squadra": "Manchester United",
+   "data_rimozione": "2026-11-24",
+   "motivo": "allenatore Carrick esonerato 12/11; successore Pochettino da fonti 12-13/11: problema di panchina dichiarato chiuso dalle fonti lette",
+   "ultima_notizia": "2026-11-18"
+  },
+  {
+   "id": "nottingham-forest",
+   "squadra": "Nottingham Forest",
+   "data_rimozione": "2026-11-18",
+   "motivo": "spogliatoio: nessuna notizia sul problema da oltre 10 giorni (ultima 2026-11-07); ricerche del 18/11 senza esiti. Il nome dell'allenatore nel file non è confermato dalle fonti trovate: da verificare",
+   "ultima_notizia": "2026-11-07"
+  },
+  {
+   "id": "lens",
+   "squadra": "RC Lens",
+   "data_rimozione": "2026-11-18",
+   "motivo": "nuovo allenatore Didier Digard nominato il 13/11 dopo l'esonero di Cahuzac: problema dichiarato chiuso",
+   "ultima_notizia": "2026-11-10"
+  },
+  {
+   "id": "crystal-palace",
+   "squadra": "Crystal Palace",
+   "data_rimozione": "2026-11-19",
+   "motivo": "Problema chiuso: Thomas Frank nominato allenatore il 16/11/2026 (contratto fino al 2029) dopo l'esonero di Pierre Sage del 12/11; partita Coventry–Crystal Palace tolta.",
+   "ultima_notizia": "2026-11-16"
+  },
+  {
+   "id": "the-strongest",
+   "squadra": "The Strongest",
+   "data_rimozione": "2026-11-19",
+   "motivo": "Scaduta: ultima notizia sul problema degli stipendi il 4/11/2026, oltre 14 giorni, nessuna fonte degli ultimi 7 giorni che lo confermi; ricerca del 19/11 senza notizie nuove datate; partita con il Blooming tolta.",
+   "ultima_notizia": "2026-11-04"
+  },
+  {
+   "id": "america-de-cali",
+   "squadra": "América de Cali",
+   "data_rimozione": "2026-11-21",
+   "motivo": "Nessuna notizia nuova sugli stipendi dopo il 6/11: oltre 14 giorni, nessun problema_in_corso confermato da fonte degli ultimi 7 giorni",
+   "ultima_notizia": "2026-11-06"
+  },
+  {
+   "id": "burnley",
+   "squadra": "Burnley",
+   "data_rimozione": "2026-11-24",
+   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-09)",
+   "ultima_notizia": "2026-11-09"
+  },
+  {
+   "id": "vitoria",
+   "squadra": "Vitória",
+   "data_rimozione": "2026-11-24",
+   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-10)",
+   "ultima_notizia": "2026-11-10"
+  },
+  {
+   "id": "newcastle",
+   "squadra": "Newcastle",
+   "data_rimozione": "2026-11-24",
+   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-09)",
+   "ultima_notizia": "2026-11-09"
+  },
+  {
+   "id": "napoli",
+   "squadra": "Napoli",
+   "data_rimozione": "2026-11-24",
+   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-09)",
+   "ultima_notizia": "2026-11-09"
+  },
+  {
+   "id": "djurgarden",
+   "squadra": "Djurgården",
+   "data_rimozione": "2026-11-24",
+   "motivo": "spogliatoio: oltre 10 giorni senza notizia; nuovo allenatore ad interim non verificato (ultima 2026-11-11)",
+   "ultima_notizia": "2026-11-11"
+  },
+  {
+   "id": "al-ahli-jeddah",
+   "squadra": "Al-Ahli Saudi (Jeddah)",
+   "data_rimozione": "2026-11-24",
+   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-11)",
+   "ultima_notizia": "2026-11-11"
+  },
+  {
+   "id": "independiente",
+   "squadra": "Independiente",
+   "data_rimozione": "2026-11-25",
+   "motivo": "Oltre 14 giorni senza notizia nuova (ultima 2026-11-10); nessuna fonte degli ultimi 7 giorni conferma problema_in_corso. Ricerche del 25/11 (sottoagenti): solo articoli vecchi o nulla. Dato il calendario, il giro pomeridiano 24/11 l'aveva già segnalata al 14° giorno.",
+   "ultima_notizia": "2026-11-10"
+  },
+  {
+   "id": "penarol",
+   "squadra": "Peñarol",
+   "data_rimozione": "2026-11-25",
+   "motivo": "Oltre 14 giorni senza notizia nuova (ultima 2026-11-10); nessuna fonte degli ultimi 7 giorni conferma problema_in_corso. Ricerche del 25/11 (sottoagenti): solo articoli vecchi o nulla. Dato il calendario, il giro pomeridiano 24/11 l'aveva già segnalata al 14° giorno.",
+   "ultima_notizia": "2026-11-10"
+  },
+  {
+   "id": "corinthians",
+   "squadra": "Corinthians",
+   "data_rimozione": "2026-11-27",
+   "motivo": "stipendi: oltre 14 giorni senza notizia nuova sul problema (ultima 12/11); ricerche del 27/11 con soli articoli del 9-12/11; nessuna fonte degli ultimi 7 giorni conferma problema_in_corso. Partita Atlético-MG–Corinthians del 26/11 passata in esiti (da verificare).",
+   "ricerche_fatte": [
+    {
+     "tema": "soldi",
+     "query": "Corinthians salários atrasados jogadores novembro 2026",
+     "lingua": "pt",
+     "esito": "vecchia",
+     "url": "https://www.dgabc.com.br/Noticia/4368422/corinthians-paga-comissao-tecnica-e-time-feminino-jogadores-ainda-tem-salarios-atrasados",
+     "data_articolo": "2026-11-12"
+    },
+    {
+     "tema": "infortuni",
+     "query": "Corinthians desfalques Seedorf escalação lesionados suspensos",
+     "lingua": "pt",
+     "esito": "vecchia",
+     "url": null,
+     "data_articolo": null
+    }
+   ],
+   "ultima_notizia": "2026-11-12"
+  },
+  {
+   "id": "monterrey",
+   "squadra": "CF Monterrey",
+   "data_rimozione": "2026-11-30",
+   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-19); ricerche del 30/11 con sole notizie del 4/11 o senza data; nessuna fonte degli ultimi 7 giorni conferma problema_in_corso",
+   "ultima_notizia": "2026-11-19"
+  }
+ ],
+ "giro": {
+  "tipo": "mattino",
+  "iniziato": "2026-11-30T09:07:42+01:00",
+  "squadre_controllate": 3,
+  "ricerche_totali": 62,
+  "ricerche_bloccate": 0,
+  "limiti": "Mattino 30/11 (lunedì): 62 WebSearch stimate su 200 nel turno: 9 sulle tre squadre in lista (3 ciascuna), 5 sugli esiti, 48 sui gruppi B1, B2, B3 (rotazione lunedì) e A1, A2, A3 (8 ciascuno). Nessuna ricerca bloccata, budget non esaurito. Nessuna candidata valida per freschezza. Gruppi A4-A10 e lista_club non eseguiti per scelta di portata. Finlandia, Islanda, Svizzera: coperte solo con 0-1 ricerche. Norvegia, Svezia, Danimarca, Austria, Germania, Polonia, Rep. Ceca, Slovacchia: ricerche larghe, sotto la regola dei 3 per paese. Africa, Asia-Pacifico, Americhe non coperte oggi. Nessun esito chiuso. Anadia e Zamalek senza partite in calendario verificate."
+ },
+ "osservazione_mattino": "30/11 mattino: Monterrey tolta (spogliatoio oltre 10 giorni). Anadia e Zamalek ricontrollate, nessuna notizia nuova; nessuna candidata nuova dai gruppi B1, B2, B3, A1, A2, A3. Nessuna partita in calendario verificata: la lista partite è vuota."
 }
