@@ -1,21 +1,8 @@
 {
  "versione": 3,
- "aggiornato": "2026-11-30T16:05:15+01:00",
+ "aggiornato": "2026-12-02T16:55:16+01:00",
  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte.",
  "esiti_precedenti": [
-  {
-   "id_partita": "2026-11-16_defensor-sporting_penarol",
-   "data": "2026-11-16T00:00:00+01:00",
-   "partita": "Defensor Sporting – Peñarol",
-   "squadra_segnalata": "Peñarol",
-   "tipo": "societa",
-   "avversaria": "Defensor Sporting",
-   "era_favorita": null,
-   "risultato": null,
-   "gol_avversaria": null,
-   "esito_segnale": "da_verificare",
-   "commento": "Nessun risultato trovato in fonti datate. Da verificare."
-  },
   {
    "id_partita": "2026-11-18_america-de-cali_internacional-de-bogota",
    "data": "2026-11-18T02:30:00+01:00",
@@ -290,89 +277,6 @@
  },
  "squadre": [
   {
-   "id": "anadia",
-   "squadra": "Anadia",
-   "paese": "Portogallo",
-   "campionato": "Campeonato de Portugal (Grupo B, categoria da confermare)",
-   "tipo": "stipendi",
-   "livello": "basso",
-   "stato": "in_calo",
-   "favorita_stimata": "no",
-   "motivo": "Il plantel denuncia vari mesi di stipendi in atraso e annuncia greve aos treinos, rivolgendosi alla SAD e al proprietario.",
-   "andamento": "Campionato minore; secondo l'articolo rischia di giocare l'Estarreja senza allenamenti.",
-   "novita": null,
-   "assenze": {
-    "difesa": null,
-    "attacco": null
-   },
-   "da_verificare": "Controllo pomeriggio 30/11: nessuna notizia datata dopo il 16/11 sul problema; prossima partita non trovata (l'ipotesi Estarreja, citata nell'articolo del 16/11, sembra già giocata: data non verificata). Dal 1/12, senza notizie nuove, la squadra viene tolta.",
-   "fonti": [
-    "https://www.abola.pt/noticias/plantel-do-anadia-denuncia-meses-de-salarios-em-atraso-e-anuncia-greve-aos-treinos-2026111622170652982"
-   ],
-   "prima_notizia": "2026-11-16",
-   "ultima_notizia": "2026-11-16",
-   "controllato_il": "2026-11-30T16:05:15+01:00",
-   "problema_in_corso": false,
-   "nome_flashscore": null,
-   "id_flashscore": null,
-   "alias": [
-    "Anadia FC"
-   ],
-   "ricerche_fatte": [
-    {
-     "tema": "soldi",
-     "query": "Anadia salários em atraso greve treinos",
-     "lingua": "pt",
-     "esito": "vecchia",
-     "url": "https://www.abola.pt/noticias/plantel-do-anadia-denuncia-meses-de-salarios-em-atraso-e-anuncia-greve-aos-treinos-2026111622170652982",
-     "data_articolo": "2026-11-16"
-    },
-    {
-     "tema": "altro",
-     "query": "Anadia jogo próxima jornada Estarreja",
-     "lingua": "pt",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null
-    },
-    {
-     "tema": "altro",
-     "query": "Anadia FC Campeonato de Portugal Diário de Aveiro A Bola",
-     "lingua": "pt",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null
-    },
-    {
-     "tema": "altro",
-     "query": "Anadia FC próximo jogo Estarreja",
-     "lingua": "pt",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "soldi",
-     "query": "Anadia salários em atraso treinos",
-     "lingua": "pt",
-     "esito": "vecchia",
-     "url": "https://www.abola.pt/noticias/plantel-do-anadia-denuncia-meses-de-salarios-em-atraso-e-anuncia-greve-aos-treinos-2026111622170652982",
-     "data_articolo": "2026-11-16",
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "altro",
-     "query": "Anadia FC notícias",
-     "lingua": "pt",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    }
-   ]
-  },
-  {
    "id": "zamalek",
    "squadra": "Zamalek",
    "paese": "Egitto",
@@ -458,6 +362,13 @@
  "criterio": "Si segnalano le squadre con problemi (soldi, spogliatoio, società, difesa decimata, attacco sterile), soprattutto quelle di peso, anche se le quote le danno sfavorite. Obiettivo principale: l'avversaria non perde (vince o pareggia). Obiettivo secondario, se la quota è interessante: l'avversaria segna almeno un gol. La quota serve solo come informazione.",
  "regole_freschezza": "Entra una squadra con notizia originale fino a 21 giorni prima, purché ci sia una notizia di conferma negli ultimi 7 giorni. Colore dell'ultima notizia: verde fino a 7 giorni, arancione da 8 a 14, rosso oltre 14. Esce dopo 21 giorni senza notizie.",
  "squadre_rimosse": [
+  {
+   "id": "anadia",
+   "squadra": "Anadia",
+   "data_rimozione": "2026-12-02",
+   "motivo": "stipendi: oltre 14 giorni dall'ultima notizia sul problema (16/11); nessuna fonte degli ultimi 7 giorni conferma problema_in_corso; ricerca del 2/12 senza esiti nuovi",
+   "ultima_notizia": "2026-11-16"
+  },
   {
    "id": "paju-frontier",
    "squadra": "Paju Frontier",
@@ -673,13 +584,12 @@
   }
  ],
  "giro": {
-  "tipo": "pomeriggio",
-  "iniziato": "2026-11-30T16:01:37+01:00",
-  "squadre_controllate": 2,
-  "ricerche_totali": 99,
-  "ricerche_bloccate": 11,
-  "limiti": "Pomeriggio 30/11: 99 WebSearch registrate (esiti 4, Anadia 3, Zamalek 3, Nord-Est Europa 7, Centro Europa 8, Asia 1 8, Asia 2 8, Oceania 4, Africa nord 8, Africa subsahariana 8, Golfo e Medio Oriente 8, Americhe 1 4, Americhe 2 7, Europa 1 4, Europa 2 7, Europa 3 8), più alcuni tentativi rifiutati dal limite del turno. 11 bloccate. Il limite di richieste è scattato in più sottoagenti (esiti fermi a 4 su 8, Oceania 4, Americhe 1 4, Europa 1 4 su 8). Non eseguiti: lista_club (gruppo f) e gruppi A4-A10 per scelta di portata. Scozia, Serie B, Danimarca, Repubblica Ceca, Nuova Zelanda, Uruguay, Paraguay e Libia non coperti o bloccati. Nessun candidato nuovo verificato; nessuna partita di stasera o domani con fonte datata; nessun esito chiuso. Coperti con regola dei 3 ricerche: Cina ed Egitto; Marocco parziale. Il turno ha esaurito il budget ben prima del previsto: il giro va ripetuto con più ricerche per Europa stasera, Americhe e Asia."
+  "tipo": "mattino",
+  "iniziato": "2026-12-02T16:55:16+01:00",
+  "squadre_controllate": 0,
+  "ricerche_totali": 24,
+  "ricerche_bloccate": 0,
+  "limiti": "2/12 (mercoledì): tre sottoagenti con tetto di 8 WebSearch ciascuno su Brasile (Série A e B), Argentina/Uruguay/Paraguay e Sudamerica occidentale (Colombia, Ecuador, Perù, Bolivia, Cile, Venezuela), inclusa la verifica di Barcelona SC. Nessuna ricerca bloccata. Nessun candidato nuovo: tutte le notizie trovate sono fuori dalla finestra di freschezza (più vecchie di 21 giorni o senza data). Anadia tolta. Zamalek non ricontrollata in questo giro (ultimo controllo 30/11). Europa e gli altri paesi del calendario non eseguiti: budget di giro concentrato sul Sudamerica come da rotazione di mercoledì e da_recuperare."
  },
- "osservazione_mattino": "30/11 mattino: Monterrey tolta (spogliatoio oltre 10 giorni). Anadia e Zamalek ricontrollate, nessuna notizia nuova; nessuna candidata nuova dai gruppi B1, B2, B3, A1, A2, A3. Nessuna partita in calendario verificata: la lista partite è vuota.",
- "osservazione_pomeriggio": "30/11 pomeriggio: Anadia e Zamalek ricontrollate, nessuna notizia nuova dopo il 16/11 e il 19/11. Nessuna squadra nuova dai gruppi; nessuna partita di stasera o domani confermata. Il budget di ricerca è finito a metà giro."
+ "osservazione_2_12": "2/12: nessun candidato nuovo. Brasile (Corinthians, Vitória, Avaí), Argentina (Gimnasia, Güemes, San Lorenzo) e Sudamerica (Barcelona SC, Alianza Valledupar, Boca Juniors de Cali) hanno notizie troppo vecchie per la regola dei 21 giorni."
 }
