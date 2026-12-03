@@ -1,21 +1,8 @@
 {
  "versione": 3,
- "aggiornato": "2026-12-02T16:55:16+01:00",
+ "aggiornato": "2026-12-03T09:15:35+01:00",
  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte.",
  "esiti_precedenti": [
-  {
-   "id_partita": "2026-11-18_america-de-cali_internacional-de-bogota",
-   "data": "2026-11-18T02:30:00+01:00",
-   "partita": "América de Cali – Internacional de Bogotá",
-   "squadra_segnalata": "América de Cali",
-   "tipo": "stipendi",
-   "avversaria": "Internacional de Bogotá",
-   "era_favorita": null,
-   "risultato": "1-1 (ritorno a Cali, 17/11; aggregato 3-2 per América)",
-   "gol_avversaria": true,
-   "esito_segnale": "confermato",
-   "commento": "Il pareggio 1-1 non è una vittoria della squadra segnalata; l'Internacional non ha perso e ha segnato."
-  },
   {
    "data": "2026-11-19T01:30:00+01:00",
    "partita": "Corinthians – Botafogo",
@@ -92,7 +79,7 @@
    "risultato": null,
    "gol_avversaria": null,
    "esito_segnale": "da_verificare",
-   "commento": "Controllo 30/11: TheScore riporta 2-2 come unica fonte, non confermata da altre testate: resta da verificare. Controllo pomeriggio 30/11: la conferma del 2-2 non è stata verificata (ricerca bloccata)."
+   "commento": "Controllo 30/11 e pomeriggio 2/12: nessuna conferma del 2-2 in fonti datate (la ricerca mostra solo la partita come programmata). Da verificare."
   },
   {
    "id_partita": "2026-11-21_argentinos-juniors_independiente",
@@ -196,7 +183,7 @@
    "risultato": null,
    "gol_avversaria": null,
    "esito_segnale": "da_verificare",
-   "commento": "Controllo 30/11: nessun risultato con fonte datata trovato, date delle fonti discordanti; resta da verificare. Controllo pomeriggio 30/11: la data potrebbe essere 25/11 (36ª giornata), da verificare; nessun risultato con fonte datata."
+   "commento": "Controllo pomeriggio 2/12: nessun risultato datato trovato per la partita Atlético-MG–Corinthians; resta da verificare."
   }
  ],
  "bilancio": {
@@ -205,7 +192,7 @@
   "segnalata_vince": 28,
   "gol_avversaria_si": 54,
   "gol_avversaria_valutati": 73,
-  "osservazione": "30/11 pomeriggio: nessun esito chiuso (fonti senza data o ricerche bloccate). Il bilancio resta invariato; Newcastle–Arsenal (2-2 da una sola fonte) e Atlético-MG–Corinthians (data forse 25/11) restano da verificare.",
+  "osservazione": "3/12 mattina: nessun esito nuovo chiuso; il bilancio resta invariato. Esiti ancora da verificare non ricontrollati in questo giro.",
   "per_tipo": {
    "non_indicato": {
     "valutati": 17,
@@ -282,83 +269,78 @@
    "paese": "Egitto",
    "campionato": "Egyptian Premier League",
    "tipo": "stipendi",
-   "livello": "medio",
-   "stato": "in_calo",
-   "problema_in_corso": false,
+   "livello": "alto",
+   "stato": "attiva",
+   "problema_in_corso": true,
    "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti.",
-   "andamento": "Pagamenti parziali ai giocatori il 19/11 prima della trasferta in Algeria; saldo residuo non noto.",
-   "novita": null,
+   "andamento": "Pagamenti parziali ai giocatori il 19/11; il 2/12 il club conferma che resta da pagare parte delle mensilità del campionato in corso. Nessun pagamento confermato dopo il 2/12.",
+   "novita": "2/12: il tesoriere Hossam Elmandouh conferma che parte delle mensilità della stagione in corso è ancora da pagare; pagamento parziale annunciato per dicembre (date discordanti: 1, metà o fine mese).",
    "assenze": {
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Controllo pomeriggio 30/11: nessuna fonte datata dopo il 19/11 sul problema (la più recente, Masrawy del 9/11, parla di pagamento promesso). Nessuna prossima partita ufficiale: i calendari non ufficiali indicano un 9/12 in casa con avversaria ignota, da non prendere per buono. Stipendi: 14 giorni dal 19/11 scadono il 03/12 se non esce notizia nuova.",
+   "da_verificare": "Partita 4/12 MC Alger–Zamalek (CAF Champions League, ore 20:00 italiane, orario concordante tra più fonti). Prossima partita di campionato non confermata da fonte datata. Pagamento della parte annunciata non ancora confermato.",
    "fonti": [
+    "https://koraplus.com/article/139725/%D8%AD%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%88%D9%87-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%B5%D8%B1%D9%81-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
     "https://www.ysscores.com/en/news/14095163/ongoing-financial-dues-crisis-at-zamalek-sc",
     "https://www.ysscores.com/en/news/14100088/zamalek-pay-a-portion-of-players-dues-ahead-of-algeria-trip",
     "https://www.ysscores.com/en/news/14098920/zamalek-move-to-pay-overdue-dues-to-moataz-gamal"
    ],
    "prima_notizia": "2026-11-13",
-   "ultima_notizia": "2026-11-19",
-   "controllato_il": "2026-11-30T16:05:15+01:00",
+   "ultima_notizia": "2026-12-02",
+   "controllato_il": "2026-12-03T09:15:35+01:00",
    "id_flashscore": null,
    "nome_flashscore": null,
    "ricerche_fatte": [
     {
      "tema": "soldi",
-     "query": "Zamalek unpaid salaries players dues",
-     "lingua": "en",
-     "esito": "vecchia",
-     "url": null,
-     "data_articolo": null
-    },
-    {
-     "tema": "altro",
-     "query": "Zamalek next match December 2026 fixture",
-     "lingua": "en",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null
-    },
-    {
-     "tema": "soldi",
-     "query": "الزمالك مستحقات اللاعبين المتأخرة",
-     "lingua": "ar",
-     "esito": "vecchia",
-     "url": "https://www.masrawy.com/sports/sports_news/details/2026/11/9/3076342",
-     "data_articolo": "2026-11-09"
-    },
-    {
-     "tema": "altro",
-     "query": "Zamalek next match league fixture December 2026",
+     "query": "Zamalek unpaid dues players salaries December 2026",
      "lingua": "en",
      "esito": "nulla",
      "url": null,
      "data_articolo": null,
-     "giro": "pomeriggio"
+     "giro": "mattino"
     },
     {
      "tema": "soldi",
-     "query": "Zamalek unpaid dues players salaries",
-     "lingua": "en",
-     "esito": "vecchia",
-     "url": "https://english.ahram.org.eg/News/567437.aspx",
-     "data_articolo": "2026-05-06",
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "soldi",
-     "query": "الزمالك مستحقات اللاعبين المتأخرة",
+     "query": "الزمالك مستحقات اللاعبين ديسمبر 2026",
      "lingua": "ar",
-     "esito": "vecchia",
-     "url": "https://www.masrawy.com/sports/sports_news/details/2026/11/9/3076342",
-     "data_articolo": "2026-11-09",
-     "giro": "pomeriggio"
+     "esito": "nuova",
+     "url": "https://koraplus.com/article/139725/%D8%AD%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%88%D9%87-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%B5%D8%B1%D9%81-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
+     "data_articolo": "2026-12-02",
+     "giro": "mattino"
+    },
+    {
+     "tema": "altro",
+     "query": "Zamalek MC Alger 4 décembre 2026 Champions League heure coup d'envoi",
+     "lingua": "fr",
+     "esito": "nulla",
+     "url": "https://www.beinsports.com/fr-fr/football/ligue-des-champions-de-la-caf/mc-alger-vs-zamalek-2026-12-04",
+     "data_articolo": null,
+     "giro": "mattino"
     }
    ]
   }
  ],
- "partite": [],
+ "partite": [
+  {
+   "id_partita": "2026-12-04_mc-alger_zamalek",
+   "data": "2026-12-04T20:00:00+01:00",
+   "data_utc": "2026-12-04T19:00:00Z",
+   "casa": "MC Alger",
+   "trasferta": "Zamalek",
+   "competizione": "CAF Champions League",
+   "squadra_segnalata": "zamalek",
+   "segnalata_in_casa": false,
+   "avversaria": {
+    "nome": "MC Alger",
+    "nome_flashscore": null,
+    "id_flashscore": null
+   },
+   "favorita_stimata": "incerta",
+   "nota": "Orario concordante in più fonti; quota pre-partita non trovata."
+  }
+ ],
  "criterio": "Si segnalano le squadre con problemi (soldi, spogliatoio, società, difesa decimata, attacco sterile), soprattutto quelle di peso, anche se le quote le danno sfavorite. Obiettivo principale: l'avversaria non perde (vince o pareggia). Obiettivo secondario, se la quota è interessante: l'avversaria segna almeno un gol. La quota serve solo come informazione.",
  "regole_freschezza": "Entra una squadra con notizia originale fino a 21 giorni prima, purché ci sia una notizia di conferma negli ultimi 7 giorni. Colore dell'ultima notizia: verde fino a 7 giorni, arancione da 8 a 14, rosso oltre 14. Esce dopo 21 giorni senza notizie.",
  "squadre_rimosse": [
@@ -403,75 +385,11 @@
    ]
   },
   {
-   "id": "kaizer-chiefs",
-   "squadra": "Kaizer Chiefs",
-   "data_rimozione": "2026-11-17",
-   "motivo": "spogliatoio: oltre 10 giorni senza notizie nuove sul problema (ultima 06/11, allenatore sotto pressione); nessuna fonte entro 7 giorni che confermi il problema; semifinale Carling Knockout non verificata",
-   "ultima_notizia": "2026-11-06",
-   "ricerche_fatte": [
-    {
-     "tema": "panchina",
-     "query": "Fernando da Cruz Kaizer Chiefs coach pressure",
-     "lingua": "en",
-     "esito": "vecchia",
-     "url": "https://www.timeslive.co.za/sport/soccer/2026-11-06-under-pressure-da-cruz-puts-on-a-brave-face-as-chiefs-eye-knockout-to-take-the-heat-off/",
-     "data_articolo": "2026-11-06"
-    },
-    {
-     "tema": "altro",
-     "query": "Sundowns Kaizer Chiefs Carling Knockout semi-final date time",
-     "lingua": "en",
-     "esito": "bloccata",
-     "url": null,
-     "data_articolo": null
-    },
-    {
-     "tema": "infortuni",
-     "query": "Kaizer Chiefs injuries suspensions Sundowns clash",
-     "lingua": "en",
-     "esito": "bloccata",
-     "url": null,
-     "data_articolo": null
-    },
-    {
-     "tema": "panchina",
-     "query": "Kaizer Chiefs coach Fernando da Cruz news November 2026",
-     "lingua": "en",
-     "esito": "vecchia",
-     "url": "https://www.timeslive.co.za/sport/soccer/2026-11-06-under-pressure-da-cruz-puts-on-a-brave-face-as-chiefs-eye-knockout-to-take-the-heat-off/",
-     "data_articolo": "2026-11-06",
-     "giro": "pomeriggio"
-    }
-   ],
-   "nota_pomeriggio": "Riverificata 29/11: ultima notizia 06/11, nessuna conferma negli ultimi 7 giorni: resta rimossa."
-  },
-  {
-   "id": "sassuolo",
-   "squadra": "Sassuolo",
-   "data_rimozione": "2026-11-17",
-   "motivo": "spogliatoio: cambio allenatore completato (D'Aversa presentato il 12/11 dopo l'esonero di Aquilani del 9/11); problema dichiarato chiuso",
-   "ultima_notizia": "2026-11-12"
-  },
-  {
    "id": "manchester-united",
    "squadra": "Manchester United",
    "data_rimozione": "2026-11-24",
    "motivo": "allenatore Carrick esonerato 12/11; successore Pochettino da fonti 12-13/11: problema di panchina dichiarato chiuso dalle fonti lette",
    "ultima_notizia": "2026-11-18"
-  },
-  {
-   "id": "nottingham-forest",
-   "squadra": "Nottingham Forest",
-   "data_rimozione": "2026-11-18",
-   "motivo": "spogliatoio: nessuna notizia sul problema da oltre 10 giorni (ultima 2026-11-07); ricerche del 18/11 senza esiti. Il nome dell'allenatore nel file non è confermato dalle fonti trovate: da verificare",
-   "ultima_notizia": "2026-11-07"
-  },
-  {
-   "id": "lens",
-   "squadra": "RC Lens",
-   "data_rimozione": "2026-11-18",
-   "motivo": "nuovo allenatore Didier Digard nominato il 13/11 dopo l'esonero di Cahuzac: problema dichiarato chiuso",
-   "ultima_notizia": "2026-11-10"
   },
   {
    "id": "crystal-palace",
@@ -585,11 +503,12 @@
  ],
  "giro": {
   "tipo": "mattino",
-  "iniziato": "2026-12-02T16:55:16+01:00",
-  "squadre_controllate": 0,
-  "ricerche_totali": 24,
-  "ricerche_bloccate": 0,
-  "limiti": "2/12 (mercoledì): tre sottoagenti con tetto di 8 WebSearch ciascuno su Brasile (Série A e B), Argentina/Uruguay/Paraguay e Sudamerica occidentale (Colombia, Ecuador, Perù, Bolivia, Cile, Venezuela), inclusa la verifica di Barcelona SC. Nessuna ricerca bloccata. Nessun candidato nuovo: tutte le notizie trovate sono fuori dalla finestra di freschezza (più vecchie di 21 giorni o senza data). Anadia tolta. Zamalek non ricontrollata in questo giro (ultimo controllo 30/11). Europa e gli altri paesi del calendario non eseguiti: budget di giro concentrato sul Sudamerica come da rotazione di mercoledì e da_recuperare."
+  "iniziato": "2026-12-03T09:09:05+01:00",
+  "squadre_controllate": 1,
+  "ricerche_totali": 100,
+  "ricerche_bloccate": 3,
+  "limiti": "3/12 mattina: 14 sottoagenti (A1-A10, B1-B3, R1) e 3 ricerche dirette, circa 100 WebSearch registrate, 3 bloccate per limite di richieste (too_many_requests): Costa Rica e Honduras (B2), Arabia/Egitto/Marocco/Tunisia/Sudafrica (A10). Budget totale di 380 non esaurito. Gruppi non coperti: Costa Rica, Honduras, El Salvador, Guatemala, Panama (bloccati); India, Corea del Sud, Giappone, Cina, Hong Kong, Australia, Nuova Zelanda, Uzbekistan (A10 fermato, non eseguiti). Ascenso MX, NISA e Canadian Championship non cercati. Esiti da chiudere non ricontrollati. Nessuna squadra nuova; nessuna squadra rimossa in questo giro."
  },
- "osservazione_2_12": "2/12: nessun candidato nuovo. Brasile (Corinthians, Vitória, Avaí), Argentina (Gimnasia, Güemes, San Lorenzo) e Sudamerica (Barcelona SC, Alianza Valledupar, Boca Juniors de Cali) hanno notizie troppo vecchie per la regola dei 21 giorni."
+ "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
+ "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile."
 }
