@@ -1,7 +1,7 @@
 {
  "versione": 3,
- "aggiornato": "2026-12-05T09:13:11+01:00",
- "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 5/12 mattino: nessuna partita verificata nei prossimi 7 giorni per le squadre in lista.",
+ "aggiornato": "2026-12-05T16:05:20+01:00",
+ "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 5/12 pomeriggio: nessuna squadra nuova; nessuna notizia datata 2-5 dicembre sui problemi; nessuna partita con avversaria confermata nei prossimi 7 giorni; nessun esito chiuso.",
  "esiti_precedenti": [
   {
    "id_partita": "2026-11-21_atletico-bucaramanga_america-de-cali",
@@ -172,7 +172,7 @@
   "segnalata_vince": 32,
   "gol_avversaria_si": 61,
   "gol_avversaria_valutati": 81,
-  "osservazione": "5/12 mattino: chiuso 1 esito (Argentinos Juniors–Independiente 1-2, segnalata ha vinto). Restano da verificare: MC Alger–Zamalek (4/12), Atlético Bucaramanga–América de Cali, Pumas–Monterrey, Paju Frontier–Cheonan City, Sirius–Djurgården. Lezione del giro: nessun gruppo ha trovato notizie datate 2-5 dicembre; i risultati utili erano quasi tutti vecchi o senza data, quindi il silenzio non vale come conferma.",
+  "osservazione": "5/12 pomeriggio: nessun esito chiuso. Restano da verificare: MC Alger–Zamalek (4/12), Atlético Bucaramanga–América de Cali (21/11), Pumas–Monterrey (22/11, una sola fonte senza punteggio), Paju Frontier–Cheonan City (22/11), Sirius–Djurgården (22/11, solo snapshot live). Il silenzio delle fonti non vale come conferma.",
   "per_tipo": {
    "non_indicato": {
     "valutati": 17,
@@ -253,13 +253,13 @@
    "stato": "attiva",
    "problema_in_corso": true,
    "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti.",
-   "andamento": "Controllo del 5/12: nessuna notizia nuova datata 2-5 dicembre sugli stipendi. L'ultima notizia sindacale trovata è del 25/11 (i giocatori denunciano stipendi in ritardo). Il pagamento annunciato per l'1/12 non è confermato da fonti datate.",
+   "andamento": "Controllo del 5/12 (pomeriggio): nessuna notizia datata 2-5 dicembre su stipendi, infortuni o allenatore. L'ultima notizia sindacale trovata è del 25/11 (giocatori che denunciano stipendi in ritardo). Il pagamento annunciato per l'1/12 non è confermato da fonti datate.",
    "novita": "2/12 (notizia del controllo precedente, non ritrovata in questo controllo): il tesoriere conferma che parte delle mensilità della stagione in corso è ancora da pagare.",
    "assenze": {
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Prossima partita non confermata: il 28/12 contro il Pyramids (campionato, 13ª giornata) viene da un articolo di agosto senza orario; la trasferta CAF contro il Mouloudia Algiers (4-6/12) non è verificata. Pagamento delle mensilità non confermato da fonte datata.",
+   "da_verificare": "Prossima partita: mercoledì 9/12 ore 21:00 (Yenisafak e Starting11, avversaria non confermata da fonte datata): non inserita in 'partite' finché non c'è l'avversaria. Pagamento delle mensilità non confermato da fonte datata. Esito della trasferta MC Alger–Zamalek del 4/12 non trovato.",
    "fonti": [
     "https://koraplus.com/article/139725/%D8%AD%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%88%D9%87-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%B5%D8%B1%D9%81-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
     "https://www.ysscores.com/en/news/14095163/ongoing-financial-dues-crisis-at-zamalek-sc",
@@ -268,7 +268,7 @@
    ],
    "prima_notizia": "2026-11-13",
    "ultima_notizia": "2026-12-02",
-   "controllato_il": "2026-12-05T09:13:11+01:00",
+   "controllato_il": "2026-12-05T16:05:20+01:00",
    "id_flashscore": null,
    "nome_flashscore": null,
    "ricerche_fatte": [
@@ -298,6 +298,33 @@
      "url": null,
      "data_articolo": "2026-11-23",
      "giro": "mattino"
+    },
+    {
+     "tema": "altro",
+     "query": "Zamalek next match fixture December 2026 Egyptian Premier League",
+     "lingua": "en",
+     "esito": "nulla",
+     "url": "https://en.yenisafak.com/sports/football/team/zamalek",
+     "data_articolo": null,
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "soldi",
+     "query": "Zamalek salaries unpaid players December 2026",
+     "lingua": "en",
+     "esito": "vecchia",
+     "url": "https://africasoccer.com/zamalek-sc-players-voice-concerns-over-unpaid-wages-ahead-of-al-masry-clash/",
+     "data_articolo": null,
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "infortuni",
+     "query": "Zamalek injuries absence squad flu December 2026",
+     "lingua": "en",
+     "esito": "vecchia",
+     "url": "https://misrconnect.com/en/news/sports-news/seven-players-out-zamalek-absences-ahead-of-ghazl-el-mahalla-clash-and-bezerra-decision",
+     "data_articolo": "2026-09-16",
+     "giro": "pomeriggio"
     }
    ]
   }
@@ -450,12 +477,12 @@
   }
  ],
  "giro": {
-  "tipo": "mattino",
-  "iniziato": "2026-12-05T09:08:23+01:00",
+  "tipo": "pomeriggio",
+  "iniziato": "2026-12-05T16:01:31+01:00",
   "squadre_controllate": 1,
-  "ricerche_totali": 124,
+  "ricerche_totali": 127,
   "ricerche_bloccate": 0,
-  "limiti": "5/12 mattino: 16 sottoagenti di ricerca (A1-A10, B1-B3, da_recuperare Spagna/Germania/Francia e Portogallo/Olanda/Turchia/Grecia, ricontrollo Zamalek) più 7 ricerche dirette per gli esiti. 124 WebSearch usate (stima dai report: A 78, B 24, da_recuperare 12, Zamalek 3, esiti 7). Nessuna ricerca rifiutata per budget. Nessuna squadra nuova: nessun articolo datato 2-5 dicembre sul problema in nessun gruppo. Copertura solo a livello di ricerche larghe: i paesi del calendario di sabato (India, Bangladesh, Thailandia, Indonesia, Malesia, Vietnam; Corea del Sud, Giappone, Cina, Hong Kong; Australia, Nuova Zelanda, Uzbekistan) hanno meno di 3 ricerche per paese, quindi sono in da_recuperare. Non coperte: coppe nazionali (Copa del Rey, DFB-Pokal, Coupe de France, Taça de Portugal, KNVB Beker, Türkiye Kupası, Greek Cup), 2. Bundesliga e Ligue 2 a livello di club, Belgio, Scandinavia, Europa centrale e orientale, Africa subsahariana, Sudamerica fuori da A8 e A9, Centro America, Libia."
+  "limiti": "5/12 pomeriggio: 15 sottoagenti haiku di ricerca (14 gruppi da 8, 1 da 7: 119 WebSearch) più 8 ricerche dirette (5 esiti, 3 Zamalek): 127 WebSearch stimate sul budget di 380, nessuna rifiutata per budget, nessuna bloccata. Gruppi eseguiti: Asia sud-orientale; Corea/Giappone/Cina/HK; Australia/NZ/Uzbekistan; Africa del Nord; Africa subsahariana; Golfo/Iran/Iraq/Giordania; Brasile A-B; Argentina/Uruguay/Paraguay; Ande e Cile; Messico/USA/Canada/Centro America; Italia/Inghilterra/Scozia; Spagna/Germania/Francia/Portogallo; Olanda/Belgio/Turchia/Grecia; Nord ed Est Europa; coppe nazionali. Gruppo f (lista club) non eseguito come gruppo separato: coperto solo in parte dagli agenti di Europa e Americhe. Copertura parziale: nessun paese raggiunge 3 ricerche registrate, quindi tutto è in da_recuperare. Nessuna squadra nuova. Zamalek ricontrollata; nessun esito chiuso."
  },
  "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
  "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
