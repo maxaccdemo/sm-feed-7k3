@@ -1,62 +1,8 @@
 {
  "versione": 3,
- "aggiornato": "2026-12-05T16:05:20+01:00",
- "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 5/12 pomeriggio: nessuna squadra nuova; nessuna notizia datata 2-5 dicembre sui problemi; nessuna partita con avversaria confermata nei prossimi 7 giorni; nessun esito chiuso.",
+ "aggiornato": "2026-12-06T09:11:38+01:00",
+ "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 6/12 mattina: nessuna squadra nuova; Zamalek ricontrollata; un esito ancora da confermare (MC Alger–Zamalek, fonte unica).",
  "esiti_precedenti": [
-  {
-   "id_partita": "2026-11-21_atletico-bucaramanga_america-de-cali",
-   "data": "2026-11-21T00:35:00+01:00",
-   "partita": "Atlético Bucaramanga – América de Cali",
-   "squadra_segnalata": "América de Cali",
-   "tipo": "stipendi",
-   "avversaria": "Atlético Bucaramanga",
-   "era_favorita": null,
-   "risultato": "pareggio (punteggio non letto)",
-   "gol_avversaria": null,
-   "esito_segnale": "da_verificare",
-   "commento": "Due fonti (Vanguardia 20/11 e RCN) parlano di pareggio; punteggio non letto. Controllo del 5/12: nessun risultato datato trovato. Da verificare."
-  },
-  {
-   "id_partita": "2026-11-21_internacional_vitoria",
-   "data": "2026-11-21T17:00:00+01:00",
-   "partita": "Internacional – Vitória",
-   "squadra_segnalata": "Vitória",
-   "tipo": "spogliatoio",
-   "avversaria": "Internacional",
-   "era_favorita": null,
-   "risultato": "Internacional 2-5 Vitória",
-   "gol_avversaria": true,
-   "esito_segnale": "confermato",
-   "commento": "Vitória ha vinto 5-2 al Beira-Rio, lunedì 23/11 (data corretta rispetto all archivio): segnalata non ha vinto; avversaria ha segnato."
-  },
-  {
-   "id_partita": "2026-11-21_newcastle_arsenal",
-   "data": "2026-11-21T18:30:00+01:00",
-   "partita": "Newcastle – Arsenal",
-   "squadra_segnalata": "Newcastle",
-   "tipo": "spogliatoio",
-   "avversaria": "Arsenal",
-   "era_favorita": false,
-   "risultato": "2-2",
-   "gol_avversaria": true,
-   "esito_segnale": "confermato",
-   "commento": "Pareggio 2-2 (21/11): la segnalata non ha vinto; l'avversaria ha segnato.",
-   "avversaria_non_perde": true
-  },
-  {
-   "id_partita": "2026-11-21_argentinos-juniors_independiente",
-   "data": "2026-11-21T21:00:00+01:00",
-   "partita": "Argentinos Juniors – Independiente",
-   "squadra_segnalata": "Independiente",
-   "tipo": "societa",
-   "avversaria": "Argentinos Juniors",
-   "era_favorita": null,
-   "risultato": "Argentinos Juniors 1-2 Independiente",
-   "gol_avversaria": true,
-   "esito_segnale": "smentito",
-   "avversaria_non_perde": false,
-   "commento": "Independiente ha vinto 2-1 (Porcel ha pareggiato per l'Argentinos, Meza su rigore): segnalata ha vinto, avversaria ha segnato. Fonti: El Gráfico, Diario Jornada, Perfil, 21/11."
-  },
   {
    "id_partita": "2026-11-22_pumas-unam_cf-monterrey",
    "data": "2026-11-22T02:00:00+01:00",
@@ -68,7 +14,7 @@
    "risultato": "Monterrey ha vinto (punteggio non letto)",
    "gol_avversaria": null,
    "esito_segnale": "da_verificare",
-   "commento": "Una sola fonte (TUDN 22/11) indica vittoria Monterrey; punteggio non letto. Controllo del 5/12: confermato solo l'esito dal titolo di una fonte, non il punteggio. Da verificare."
+   "commento": "TUDN (22/11) riporta la vittoria del Monterrey, senza punteggio; una sola fonte, da_verificare."
   },
   {
    "id_partita": "2026-11-22_paju-frontier_cheonan-city",
@@ -81,7 +27,7 @@
    "risultato": "1-2 (una fonte)",
    "gol_avversaria": null,
    "esito_segnale": "da_verificare",
-   "commento": "Una sola fonte (windrawwin) dà 1-2 per Cheonan City. Controllo del 5/12: nessuna conferma e fonti stagionali discordanti. Da verificare."
+   "commento": "Ricerca del 6/12 senza riscontro del risultato: resta da_verificare."
   },
   {
    "id_partita": "2026-11-22_burnley_blackburn-rovers",
@@ -122,7 +68,7 @@
    "risultato": null,
    "gol_avversaria": null,
    "esito_segnale": "da_verificare",
-   "commento": "Solo snapshot live (1-0 Sirius all'intervallo); controllo del 5/12 non ha trovato il finale. Da verificare."
+   "commento": "Ricerca del 6/12 senza risultato verificato: resta da_verificare."
   },
   {
    "id_partita": "2026-11-23_zamalek_el-gouna-fc",
@@ -160,10 +106,10 @@
    "tipo": "stipendi",
    "avversaria": "MC Alger",
    "era_favorita": null,
-   "risultato": null,
-   "gol_avversaria": null,
+   "risultato": "1-0 per Zamalek (fonte unica)",
+   "gol_avversaria": false,
    "esito_segnale": "da_verificare",
-   "commento": "Partita CAF Champions League del 4/12: nessun risultato trovato in arabo e in inglese. Da verificare."
+   "commento": "Risultato da una sola fonte (Foot Africa): Zamalek 1-0 in trasferta. Da confermare con una seconda fonte, esito resta da_verificare."
   }
  ],
  "bilancio": {
@@ -172,7 +118,7 @@
   "segnalata_vince": 32,
   "gol_avversaria_si": 61,
   "gol_avversaria_valutati": 81,
-  "osservazione": "5/12 pomeriggio: nessun esito chiuso. Restano da verificare: MC Alger–Zamalek (4/12), Atlético Bucaramanga–América de Cali (21/11), Pumas–Monterrey (22/11, una sola fonte senza punteggio), Paju Frontier–Cheonan City (22/11), Sirius–Djurgården (22/11, solo snapshot live). Il silenzio delle fonti non vale come conferma.",
+  "osservazione": "6/12 mattina: nessun esito chiuso (tutti i risultati trovati hanno una sola fonte). Restano da verificare: MC Alger–Zamalek (4/12, 1-0 per Zamalek, fonte unica), Pumas–Monterrey (22/11, vittoria Monterrey senza punteggio), Paju Frontier–Cheonan City (22/11), Sirius–Djurgården (22/11). Rimosso dagli esiti Bucaramanga–América de Cali (21/11): oltre 14 giorni.",
   "per_tipo": {
    "non_indicato": {
     "valutati": 17,
@@ -253,13 +199,13 @@
    "stato": "attiva",
    "problema_in_corso": true,
    "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti.",
-   "andamento": "Controllo del 5/12 (pomeriggio): nessuna notizia datata 2-5 dicembre su stipendi, infortuni o allenatore. L'ultima notizia sindacale trovata è del 25/11 (giocatori che denunciano stipendi in ritardo). Il pagamento annunciato per l'1/12 non è confermato da fonti datate.",
+   "andamento": "Controllo del 6/12 (mattina): nessuna notizia datata 3-6 dicembre su stipendi o allenatore. Ricerca stipendi in inglese: solo articoli vecchi (il più recente datato agosto 2026). Risultato di MC Alger–Zamalek (4/12): 1-0 per Zamalek secondo una sola fonte (Foot Africa), da confermare.",
    "novita": "2/12 (notizia del controllo precedente, non ritrovata in questo controllo): il tesoriere conferma che parte delle mensilità della stagione in corso è ancora da pagare.",
    "assenze": {
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Prossima partita: mercoledì 9/12 ore 21:00 (Yenisafak e Starting11, avversaria non confermata da fonte datata): non inserita in 'partite' finché non c'è l'avversaria. Pagamento delle mensilità non confermato da fonte datata. Esito della trasferta MC Alger–Zamalek del 4/12 non trovato.",
+   "da_verificare": "Prossima partita: mercoledì 9/12 ore 21:00 (Yenisafak e Starting11, avversaria non confermata da fonte datata): non inserita in partite finché non c'è l'avversaria. Pagamento delle mensilità non confermato da fonte datata. Esito di MC Alger–Zamalek (4/12) da confermare con una seconda fonte.",
    "fonti": [
     "https://koraplus.com/article/139725/%D8%AD%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%88%D9%87-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%B5%D8%B1%D9%81-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
     "https://www.ysscores.com/en/news/14095163/ongoing-financial-dues-crisis-at-zamalek-sc",
@@ -268,28 +214,10 @@
    ],
    "prima_notizia": "2026-11-13",
    "ultima_notizia": "2026-12-02",
-   "controllato_il": "2026-12-05T16:05:20+01:00",
+   "controllato_il": "2026-12-06T09:11:38+01:00",
    "id_flashscore": null,
    "nome_flashscore": null,
    "ricerche_fatte": [
-    {
-     "tema": "soldi",
-     "query": "الزمالك مستحقات اللاعبين ديسمبر 2026",
-     "lingua": "ar",
-     "esito": "vecchia",
-     "url": "https://www.alkhaleej.ae/2026-11-25/رياضة/رياضة-عربية/نريد-حقوقنا-بيان-من-لاعبي-الزمالك-ضد-إدارة-النادي-بسبب-المستحقات-المتأخرة",
-     "data_articolo": "2026-11-25",
-     "giro": "mattino"
-    },
-    {
-     "tema": "altro",
-     "query": "موعد مباراة الزمالك القادمة الدوري المصري ديسمبر 2026",
-     "lingua": "ar",
-     "esito": "vecchia",
-     "url": "https://www.egypttelegraph.com/article/267599/موعد-مباراة-الزمالك-وبيراميدز-في-الدوري-الموسم",
-     "data_articolo": null,
-     "giro": "mattino"
-    },
     {
      "tema": "infortuni",
      "query": "إصابات الزمالك غياب مباراة ديسمبر 2026",
@@ -325,6 +253,15 @@
      "url": "https://misrconnect.com/en/news/sports-news/seven-players-out-zamalek-absences-ahead-of-ghazl-el-mahalla-clash-and-bezerra-decision",
      "data_articolo": "2026-09-16",
      "giro": "pomeriggio"
+    },
+    {
+     "tema": "soldi",
+     "query": "Zamalek salaries players December 2026",
+     "lingua": "en",
+     "esito": "vecchia",
+     "url": null,
+     "data_articolo": null,
+     "giro": "mattino"
     }
    ]
   }
@@ -379,13 +316,6 @@
    "data_rimozione": "2026-11-24",
    "motivo": "allenatore Carrick esonerato 12/11; successore Pochettino da fonti 12-13/11: problema di panchina dichiarato chiuso dalle fonti lette",
    "ultima_notizia": "2026-11-18"
-  },
-  {
-   "id": "america-de-cali",
-   "squadra": "América de Cali",
-   "data_rimozione": "2026-11-21",
-   "motivo": "Nessuna notizia nuova sugli stipendi dopo il 6/11: oltre 14 giorni, nessun problema_in_corso confermato da fonte degli ultimi 7 giorni",
-   "ultima_notizia": "2026-11-06"
   },
   {
    "id": "burnley",
@@ -477,16 +407,17 @@
   }
  ],
  "giro": {
-  "tipo": "pomeriggio",
-  "iniziato": "2026-12-05T16:01:31+01:00",
+  "tipo": "mattino",
+  "iniziato": "2026-12-06T09:08:20+01:00",
   "squadre_controllate": 1,
-  "ricerche_totali": 127,
+  "ricerche_totali": 61,
   "ricerche_bloccate": 0,
-  "limiti": "5/12 pomeriggio: 15 sottoagenti haiku di ricerca (14 gruppi da 8, 1 da 7: 119 WebSearch) più 8 ricerche dirette (5 esiti, 3 Zamalek): 127 WebSearch stimate sul budget di 380, nessuna rifiutata per budget, nessuna bloccata. Gruppi eseguiti: Asia sud-orientale; Corea/Giappone/Cina/HK; Australia/NZ/Uzbekistan; Africa del Nord; Africa subsahariana; Golfo/Iran/Iraq/Giordania; Brasile A-B; Argentina/Uruguay/Paraguay; Ande e Cile; Messico/USA/Canada/Centro America; Italia/Inghilterra/Scozia; Spagna/Germania/Francia/Portogallo; Olanda/Belgio/Turchia/Grecia; Nord ed Est Europa; coppe nazionali. Gruppo f (lista club) non eseguito come gruppo separato: coperto solo in parte dagli agenti di Europa e Americhe. Copertura parziale: nessun paese raggiunge 3 ricerche registrate, quindi tutto è in da_recuperare. Nessuna squadra nuova. Zamalek ricontrollata; nessun esito chiuso."
+  "limiti": "6/12 mattina (domenica): 7 sottoagenti haiku, 8 WebSearch ciascuno = 56 (binario B domenica: Inghilterra fino a League Two/National; Italia B-C e Spagna Segunda-RFEF; Francia Ligue 2-National, Eerste Divisie, Belgio seconda divisione; binario A: club di Inghilterra, Italia, Spagna, Germania-Francia); più 5 WebSearch dirette (4 esiti, 1 Zamalek) = 61 WebSearch stimate sul budget di 380. Nessuna rifiutata per budget, nessuna bloccata. Un WebFetch di verifica (articolo Barcellona). Non eseguiti per scelta di ampiezza del giro, non per budget: gruppi A5-A10 (Portogallo, Olanda, Belgio, Scozia; Turchia, Grecia, Nord Europa; altri Europa; Brasile, Argentina; Messico e Americhe; Arabia, Africa, Asia) e le coppe nazionali. Nessuna squadra nuova: i candidati emersi non hanno una partita verificata o una data leggibile entro la finestra (vedi fonti.json, candidati_da_verificare). Zamalek ricontrollata: nessuna novità datata 3-6 dicembre."
  },
  "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
  "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
  "osservazione_3_12_pomeriggio": "3/12 pomeriggio: nessuna squadra nuova. Ponte Preta (Série B, stipendi, allenamenti sospesi) e alcuni club colombiani/uruguaiani restano candidati non inseriti: date o partite non verificate. Paju Frontier resta rimossa: l'ultima notizia (22/11) ha data ricavata dall'URL e non supera i 7 giorni.",
  "osservazione_4_12": "4/12 mattina: giro completo (1 squadra in lista, 12 gruppi di ricerca, tutti registrati). Nessuna squadra nuova con notizia datata entro 72 ore. Zamalek ricontrollata: nessuna novità datata 1-4 dicembre su pagamenti o assenze; partita 4/12 MC Alger–Zamalek (CAF Champions League) confermata dai sottoagenti senza nuovi rinvii. Tre gruppi hanno riportato il blocco 'too_many_requests' dopo poche ricerche (A4 Germania/Francia, A6 Turchia/Grecia/Nord, Bundesliga); le restanti ricerche sono state eseguite.",
- "osservazione_4_12_pomeriggio": "4/12 pomeriggio: esiti chiusi 2 (Al-Ahli 3-1 Al-Nassr; Internacional 2-5 Vitória). Zamalek ricontrollata: nessuna novità datata, partita 4/12 ancora da confermare. Nessuna squadra nuova. Due gruppi non eseguiti per budget (Spagna/Germania/Francia/Portogallo, Olanda/Belgio/Turchia/Grecia/Nord/Est Europa)."
+ "osservazione_4_12_pomeriggio": "4/12 pomeriggio: esiti chiusi 2 (Al-Ahli 3-1 Al-Nassr; Internacional 2-5 Vitória). Zamalek ricontrollata: nessuna novità datata, partita 4/12 ancora da confermare. Nessuna squadra nuova. Due gruppi non eseguiti per budget (Spagna/Germania/Francia/Portogallo, Olanda/Belgio/Turchia/Grecia/Nord/Est Europa).",
+ "osservazione_6_12": "6/12 mattina (domenica): nessuna squadra nuova. Candidati non inseriti: Barcellona (assenze, infortunio di Lamine Yamal con articolo del 3/12, prossima partita non verificata), Gateshead FC (acquisizione completata il 4/12, pagamenti non confermati, nessuna partita verificata), Northampton Town (allenatore esonerato il 2/12, fonte solo di quote, nessuna partita verificata)."
 }
