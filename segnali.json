@@ -1,6 +1,6 @@
 {
  "versione": 3,
- "aggiornato": "2026-12-06T16:04:12+01:00",
+ "aggiornato": "2026-12-07T09:13:12+01:00",
  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 6/12 pomeriggio: Zamalek ricontrollata (arretrati, 3/12; partita di mercoledì 9/12 contro Al Masry, fonte unica); esito MC Alger–Zamalek 1-0 ancora da confermare con una seconda fonte; nessuna squadra nuova.",
  "esiti_precedenti": [
   {
@@ -11,10 +11,14 @@
    "tipo": "spogliatoio",
    "avversaria": "Pumas UNAM",
    "era_favorita": null,
-   "risultato": "Monterrey ha vinto (punteggio non letto)",
-   "gol_avversaria": null,
-   "esito_segnale": "da_verificare",
-   "commento": "TUDN (22/11) riporta la vittoria di Monterrey in trasferta, punteggio non letto: resta da verificare."
+   "risultato": "Pumas UNAM 0–2 CF Monterrey",
+   "gol_avversaria": false,
+   "esito_segnale": "smentito",
+   "commento": "Monterrey 2-0 a Pumas (Apertura 2026, giornata 17, giocata il 21/11 secondo più fonti): segnalata ha vinto, avversaria a secco. Fonti: Telemundo, Claro Sports, TUDN, Excélsior.",
+   "fonte_risultato": [
+    "https://www.telemundo.com/deportes/liga-mx/monterrey-se-mete-a-liguilla-y-pumas-firma-torneo-de-pesadilla-rcna610628",
+    "https://www.excelsior.com.mx/deportes/pumas-regala-triunfo-efrain-juarez-cumpleanos-es-3o-tabla"
+   ]
   },
   {
    "id_partita": "2026-11-22_paju-frontier_cheonan-city",
@@ -113,12 +117,12 @@
   }
  ],
  "bilancio": {
-  "valutati": 82,
+  "valutati": 83,
   "avversaria_non_perde": 50,
-  "segnalata_vince": 32,
+  "segnalata_vince": 33,
   "gol_avversaria_si": 61,
-  "gol_avversaria_valutati": 81,
-  "osservazione": "6/12 pomeriggio: esiti ancora aperti (nessun risultato chiuso con due fonti). Zamalek confermata con partita 9/12 (Al Masry, fonte unica).",
+  "gol_avversaria_valutati": 82,
+  "osservazione": "7/12 mattina: chiuso Pumas–Monterrey (Monterrey 2-0, segnalata ha vinto). Gli altri esiti restano da verificare: MC Alger–Zamalek (1-0 Zamalek, fonte unica), Paju–Cheonan e Sirius–Djurgården (nessun risultato finale trovato).",
   "per_tipo": {
    "non_indicato": {
     "valutati": 17,
@@ -135,11 +139,11 @@
     "gol_avversaria_valutati": 18
    },
    "spogliatoio": {
-    "valutati": 35,
+    "valutati": 36,
     "avversaria_non_perde": 21,
-    "segnalata_vince": 14,
+    "segnalata_vince": 15,
     "gol_avversaria_si": 27,
-    "gol_avversaria_valutati": 35
+    "gol_avversaria_valutati": 36
    },
    "societa": {
     "valutati": 3,
@@ -179,11 +183,11 @@
     "gol_avversaria_valutati": 17
    },
    "incerta": {
-    "valutati": 44,
+    "valutati": 45,
     "avversaria_non_perde": 30,
-    "segnalata_vince": 14,
+    "segnalata_vince": 15,
     "gol_avversaria_si": 34,
-    "gol_avversaria_valutati": 43
+    "gol_avversaria_valutati": 44
    }
   },
   "nota_per_tipo": "Suddivisioni cumulative aggiornate a ogni giro; gli esiti più vecchi senza campo tipo sono sotto non_indicato."
@@ -199,13 +203,13 @@
    "stato": "attiva",
    "problema_in_corso": true,
    "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti. Sanzioni FIFA con blocchi di mercato legati ai debiti.",
-   "andamento": "Controllo del 6/12 (pomeriggio): notizia del 3/12 (ysscores) secondo cui i giocatori si preparano a chiedere formalmente gli arretrati dopo la gara col MC Alger; pagamento di parte delle mensilità non confermato da fonte datata. Vittoria 1-0 sul MC Alger il 4/12 (fonte unica).",
+   "andamento": "Controllo del 7/12 (mattina): nessuna notizia nuova nelle ultime 72 ore. Notizie del 3/12 (Ahram Online, YSScores) su infortuni e su arretrati: i giocatori si preparano a chiedere formalmente gli arretrati dopo la gara col MC Alger. Pagamento di parte delle mensilità non confermato da fonte datata. Vittoria 1-0 sul MC Alger il 4/12 (fonte unica).",
    "novita": "3/12: i giocatori pronti a chiedere formalmente gli arretrati (ysscores, Amir Hossam riportato).",
    "assenze": {
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Prossima partita: mercoledì 9/12 ore 21:00 contro Al Masry (starting11, fonte unica: da confermare con una seconda fonte). Pagamento delle mensilità non confermato da fonte datata.",
+   "da_verificare": "Prossima partita: mercoledì 9/12 ore 21:00 contro Al Masry (fonte unica, nessuna seconda fonte trovata il 7/12). Pagamento delle mensilità non confermato da fonte datata.",
    "fonti": [
     "https://www.ysscores.com/en/news/14112525/zamalek-players-expected-to-take-official-step-to-demand-their-dues",
     "https://koraplus.com/article/139725/%D8%AD%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%88%D9%87-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%B5%D8%B1%D9%81-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
@@ -215,63 +219,33 @@
    ],
    "prima_notizia": "2026-11-13",
    "ultima_notizia": "2026-12-03",
-   "controllato_il": "2026-12-06T16:04:12+01:00",
+   "controllato_il": "2026-12-07T09:13:12+01:00",
    "id_flashscore": null,
    "nome_flashscore": null,
    "ricerche_fatte": [
     {
-     "tema": "soldi",
-     "query": "Zamalek salaries unpaid players December 2026",
-     "lingua": "en",
-     "esito": "vecchia",
-     "url": "https://africasoccer.com/zamalek-sc-players-voice-concerns-over-unpaid-wages-ahead-of-al-masry-clash/",
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
      "tema": "infortuni",
-     "query": "Zamalek injuries absence squad flu December 2026",
+     "query": "Zamalek news injuries salaries December 2026",
      "lingua": "en",
      "esito": "vecchia",
-     "url": "https://misrconnect.com/en/news/sports-news/seven-players-out-zamalek-absences-ahead-of-ghazl-el-mahalla-clash-and-bezerra-decision",
-     "data_articolo": "2026-09-16",
-     "giro": "pomeriggio"
+     "url": "https://english.ahram.org.eg/News/584971.aspx",
+     "data_articolo": "2026-12-03"
     },
     {
      "tema": "soldi",
-     "query": "Zamalek salaries players December 2026",
+     "query": "zamalek players expected to take official step to demand their dues",
      "lingua": "en",
      "esito": "vecchia",
-     "url": null,
-     "data_articolo": null,
-     "giro": "mattino"
-    },
-    {
-     "tema": "soldi",
-     "query": "Zamalek salaries unpaid players December 2026",
-     "lingua": "en",
-     "esito": "nuova",
      "url": "https://www.ysscores.com/en/news/14112525/zamalek-players-expected-to-take-official-step-to-demand-their-dues",
-     "data_articolo": "2026-12-03",
-     "giro": "pomeriggio"
+     "data_articolo": "2026-12-03"
     },
     {
      "tema": "altro",
-     "query": "Zamalek fixture 9 December 2026 Egyptian Premier League opponent",
+     "query": "Zamalek Al Masry Egyptian Premier League December 9 2026",
      "lingua": "en",
      "esito": "nulla",
-     "url": "https://starting11.com/fixtures/zamalek-sc-vs-al-masry",
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "altro",
-     "query": "MC Alger Zamalek 4 décembre 2026 score",
-     "lingua": "fr",
-     "esito": "nuova",
-     "url": "https://foot-africa.com/en/news/caf-champions-league-mc-alger-lose-to-zamalek-0-1-and-surrender-group-b-lead-1440188/",
-     "data_articolo": "2026-12-04",
-     "giro": "pomeriggio"
+     "url": null,
+     "data_articolo": null
     }
    ]
   }
@@ -435,12 +409,12 @@
   }
  ],
  "giro": {
-  "tipo": "pomeriggio",
-  "iniziato": "2026-12-06T16:01:32+01:00",
+  "tipo": "mattino",
+  "iniziato": "2026-12-07T09:09:34+01:00",
   "squadre_controllate": 1,
-  "ricerche_totali": 37,
+  "ricerche_totali": 100,
   "ricerche_bloccate": 0,
-  "limiti": "Pomeriggio 6/12: 37 WebSearch stimate (5 dirette: esiti 3, Zamalek 2; 4 sottoagenti da 8 = 32), nessuna rifiutata per budget, nessuna bloccata. Gruppi non eseguiti per scelta di ampiezza: coppe nazionali, Turchia, Grecia, Nord Europa, Europa dell'Est, Brasile (solo Série A/B generica), Africa subsahariana, Iran/Iraq/Golfo (ricerca unica), Cina/Corea/Giappone in lingua locale. Paju Frontier–Cheonan City e Sirius–Djurgården non ricontrollati con fonte nuova. Copertura regola non piena: vedi fonti.json da_recuperare."
+  "limiti": "Mattino 7/12: circa 100 WebSearch (7 dirette: 5 per esiti, 2 per Zamalek; 93 da 12 sottoagenti, tetto 8 ciascuno). Nessuna rifiutata per budget, nessuna bloccata. Coperti: Inghilterra, Italia, Spagna, Germania e Francia, Portogallo/Olanda/Belgio/Scozia, Turchia/Grecia/Nord Europa, Svizzera/Austria/Germania minori, Polonia/Rep. Ceca/Slovacchia, Europa centro-orientale e Balcani, Brasile/Argentina, Messico e Americhe, Arabia/Africa/Asia. Non coperti oggi: coppe nazionali, Golfo e Iran/Iraq, Corea/Giappone/Cina, Brasile Série B, Colombia/Perù/Cile, Irlanda. Nessuna squadra nuova: Corinthians (rimosso, notizia del 3/12, unica fonte) in attesa di una partita da verificare, non inserito."
  },
  "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
  "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
