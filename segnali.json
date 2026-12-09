@@ -1,405 +1,384 @@
 {
- "versione": 3,
- "aggiornato": "2026-12-08T16:03:44+01:00",
- "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro dell'8/12 pomeriggio: riammesso Corinthians; Zamalek senza novità; nessun candidato nuovo.",
- "esiti_precedenti": [
-  {
-   "id_partita": "2026-11-26_atletico-mg_corinthians",
-   "data": "2026-11-26T00:00:00+01:00",
-   "partita": "Atlético-MG – Corinthians",
-   "squadra_segnalata": "Corinthians",
-   "tipo": "stipendi",
-   "avversaria": "Atlético-MG",
-   "era_favorita": null,
-   "risultato": "1-1",
-   "gol_avversaria": true,
-   "esito_segnale": "confermato",
-   "commento": "Atlético-MG 1-1 Corinthians, giocata il 25/11 (in archivio 26/11): la segnalata non ha vinto.",
-   "avversaria_non_perde": true
-  },
-  {
-   "id_partita": "2026-12-04_mc-alger_zamalek",
-   "data": "2026-12-04T20:00:00+01:00",
-   "partita": "MC Alger – Zamalek",
-   "squadra_segnalata": "Zamalek",
-   "tipo": "stipendi",
-   "avversaria": "MC Alger",
-   "era_favorita": null,
-   "risultato": "1-0 per Zamalek",
-   "gol_avversaria": false,
-   "esito_segnale": "smentito",
-   "commento": "Zamalek 1-0 MC Alger (4/12, Douera, gol di Sherif su rigore al 51'): la segnalata ha vinto, l'avversaria è stata a secco. Confermato da CAF e Foot Africa.",
-   "avversaria_non_perde": false
-  }
- ],
- "bilancio": {
-  "valutati": 84,
-  "avversaria_non_perde": 50,
-  "segnalata_vince": 34,
-  "gol_avversaria_si": 61,
-  "gol_avversaria_valutati": 83,
-  "osservazione": "8/12 mattina: MC Alger–Zamalek 1-0 (4/12) confermato da CAF e Foot Africa: esito chiuso e aggiunto al bilancio (segnalata vince, avversaria a secco). Tolto dagli esiti Zamalek–El Gouna (23/11, oltre 14 giorni); resta nel bilancio. Nessun altro esito chiuso.",
-  "per_tipo": {
-   "non_indicato": {
-    "valutati": 17,
-    "avversaria_non_perde": 13,
-    "segnalata_vince": 4,
-    "gol_avversaria_si": 15,
-    "gol_avversaria_valutati": 17
-   },
-   "stipendi": {
-    "valutati": 19,
-    "avversaria_non_perde": 10,
-    "segnalata_vince": 9,
-    "gol_avversaria_si": 13,
-    "gol_avversaria_valutati": 19
-   },
-   "spogliatoio": {
-    "valutati": 36,
-    "avversaria_non_perde": 21,
-    "segnalata_vince": 15,
-    "gol_avversaria_si": 27,
-    "gol_avversaria_valutati": 36
-   },
-   "societa": {
-    "valutati": 3,
-    "avversaria_non_perde": 1,
-    "segnalata_vince": 2,
-    "gol_avversaria_si": 1,
-    "gol_avversaria_valutati": 3
-   },
-   "assenze": {
-    "valutati": 8,
-    "avversaria_non_perde": 5,
-    "segnalata_vince": 3,
-    "gol_avversaria_si": 5,
-    "gol_avversaria_valutati": 7
-   },
-   "attacco_sterile": {
-    "valutati": 1,
-    "avversaria_non_perde": 0,
-    "segnalata_vince": 1,
-    "gol_avversaria_si": 0,
-    "gol_avversaria_valutati": 1
-   }
-  },
-  "per_favorita": {
-   "si": {
-    "valutati": 20,
-    "avversaria_non_perde": 8,
-    "segnalata_vince": 12,
-    "gol_avversaria_si": 13,
-    "gol_avversaria_valutati": 20
-   },
-   "no": {
-    "valutati": 17,
-    "avversaria_non_perde": 12,
-    "segnalata_vince": 5,
-    "gol_avversaria_si": 14,
-    "gol_avversaria_valutati": 17
-   },
-   "incerta": {
-    "valutati": 45,
-    "avversaria_non_perde": 30,
-    "segnalata_vince": 15,
-    "gol_avversaria_si": 34,
-    "gol_avversaria_valutati": 44
-   }
-  },
-  "nota_per_tipo": "Suddivisioni cumulative aggiornate a ogni giro; gli esiti più vecchi senza campo tipo sono sotto non_indicato."
- },
- "squadre": [
-  {
-   "id": "zamalek",
-   "squadra": "Zamalek",
-   "paese": "Egitto",
-   "campionato": "Egyptian Premier League",
-   "tipo": "stipendi",
-   "livello": "alto",
-   "stato": "attiva",
-   "problema_in_corso": true,
-   "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti. Sanzioni FIFA con blocchi di mercato legati ai debiti.",
-   "andamento": "Controllo 8/12 pomeriggio: nessuna notizia nuova datata sui pagamenti o sulle assenze; l'ultimo articolo sul tema resta del 3/12. Nessun pagamento degli arretrati confermato. Risultato MC Alger–Zamalek 1-0 (4/12) confermato da CAF e Foot Africa. Blocco dei trasferimenti FIFA per debiti citato da Ahram (6/5/2026) come quadro di fondo.",
-   "novita": "Partita di mercoledì 9/12 contro Al Masry, orario da confermare. Il 3/12 riportati arretrati non pagati e possibile richiesta formale dei giocatori dopo la gara con MC Alger; nessun pagamento confermato.",
-   "assenze": {
-    "difesa": null,
-    "attacco": null
-   },
-   "da_verificare": "Partita con Al Masry del 9/12 non confermata: nessuna fonte datata trovata nel controllo del 8/12 pomeriggio; orari discordanti (13:00 e 20:00 italiane, 21:00 in lista). Una sola fonte araba (Egypt Telegraph, data non verificata) indica Zamalek–Pyramids il 28/12 come prossima di campionato.",
-   "fonti": [
-    "https://www.ysscores.com/en/news/14112525/zamalek-players-expected-to-take-official-step-to-demand-their-dues",
-    "https://koraplus.com/article/139725/%D8%AD%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%88%D9%87-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%B5%D8%B1%D9%81-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
-    "https://www.ysscores.com/en/news/14095163/ongoing-financial-dues-crisis-at-zamalek-sc",
-    "https://www.ysscores.com/en/news/14100088/zamalek-pay-a-portion-of-players-dues-ahead-of-algeria-trip",
-    "https://www.ysscores.com/en/news/14098920/zamalek-move-to-pay-overdue-dues-to-moataz-gamal"
-   ],
-   "prima_notizia": "2026-11-13",
-   "ultima_notizia": "2026-12-03",
-   "controllato_il": "2026-12-08T16:03:44+01:00",
-   "id_flashscore": null,
-   "nome_flashscore": null,
-   "ricerche_fatte": [
+  "versione": 3,
+  "aggiornato": "2026-12-09T16:07:48+01:00",
+  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 9/12 pomeriggio: nessuna squadra nuova; Zamalek e Corinthians ricontrollate senza novità datate; orario di Zamalek–Al Masry ancora non confermato.",
+  "esiti_precedenti": [
     {
-     "tema": "altro",
-     "query": "Zamalek Al Masry Egyptian Premier League 9 December 2026 kick-off time",
-     "lingua": "en",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "mattino"
+      "id_partita": "2026-11-26_atletico-mg_corinthians",
+      "data": "2026-11-26T00:00:00+01:00",
+      "partita": "Atlético-MG – Corinthians",
+      "squadra_segnalata": "Corinthians",
+      "tipo": "stipendi",
+      "avversaria": "Atlético-MG",
+      "era_favorita": null,
+      "risultato": "1-1",
+      "gol_avversaria": true,
+      "esito_segnale": "confermato",
+      "commento": "Atlético-MG 1-1 Corinthians, giocata il 25/11 (in archivio 26/11): la segnalata non ha vinto.",
+      "avversaria_non_perde": true
     },
     {
-     "tema": "altro",
-     "query": "Zamalek Al Masry 9 December 2026 Egyptian Premier League",
-     "lingua": "en",
-     "esito": "nulla",
-     "url": "",
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "altro",
-     "query": "MC Alger Zamalek 1-0 CAF Champions League December 2026",
-     "lingua": "en",
-     "esito": "vecchia",
-     "url": "https://foot-africa.com/en/news/caf-champions-league-mc-alger-lose-to-zamalek-0-1-and-surrender-group-b-lead-1440188/",
-     "data_articolo": "2026-12-04",
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "altro",
-     "query": "Zamalek Al Masry Egyptian Premier League kick-off time December 9 2026",
-     "lingua": "en",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "altro",
-     "query": "الزمالك المصري موعد مباراة ديسمبر 2026 الدوري",
-     "lingua": "ar",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "soldi",
-     "query": "Zamalek unpaid dues players December 2026",
-     "lingua": "en",
-     "esito": "vecchia",
-     "url": "https://english.ahram.org.eg/News/567437.aspx",
-     "data_articolo": "2026-05-06",
-     "giro": "pomeriggio"
+      "id_partita": "2026-12-04_mc-alger_zamalek",
+      "data": "2026-12-04T20:00:00+01:00",
+      "partita": "MC Alger – Zamalek",
+      "squadra_segnalata": "Zamalek",
+      "tipo": "stipendi",
+      "avversaria": "MC Alger",
+      "era_favorita": null,
+      "risultato": "1-0 per Zamalek",
+      "gol_avversaria": false,
+      "esito_segnale": "smentito",
+      "commento": "Zamalek 1-0 MC Alger (4/12, Douera, gol di Sherif su rigore al 51'): la segnalata ha vinto, l'avversaria è stata a secco. Confermato da CAF e Foot Africa.",
+      "avversaria_non_perde": false
     }
-   ]
+  ],
+  "bilancio": {
+    "valutati": 84,
+    "avversaria_non_perde": 50,
+    "segnalata_vince": 34,
+    "gol_avversaria_si": 61,
+    "gol_avversaria_valutati": 83,
+    "osservazione": "8/12 mattina: MC Alger–Zamalek 1-0 (4/12) confermato da CAF e Foot Africa: esito chiuso e aggiunto al bilancio (segnalata vince, avversaria a secco). Tolto dagli esiti Zamalek–El Gouna (23/11, oltre 14 giorni); resta nel bilancio. Nessun altro esito chiuso.",
+    "per_tipo": {
+      "non_indicato": {
+        "valutati": 17,
+        "avversaria_non_perde": 13,
+        "segnalata_vince": 4,
+        "gol_avversaria_si": 15,
+        "gol_avversaria_valutati": 17
+      },
+      "stipendi": {
+        "valutati": 19,
+        "avversaria_non_perde": 10,
+        "segnalata_vince": 9,
+        "gol_avversaria_si": 13,
+        "gol_avversaria_valutati": 19
+      },
+      "spogliatoio": {
+        "valutati": 36,
+        "avversaria_non_perde": 21,
+        "segnalata_vince": 15,
+        "gol_avversaria_si": 27,
+        "gol_avversaria_valutati": 36
+      },
+      "societa": {
+        "valutati": 3,
+        "avversaria_non_perde": 1,
+        "segnalata_vince": 2,
+        "gol_avversaria_si": 1,
+        "gol_avversaria_valutati": 3
+      },
+      "assenze": {
+        "valutati": 8,
+        "avversaria_non_perde": 5,
+        "segnalata_vince": 3,
+        "gol_avversaria_si": 5,
+        "gol_avversaria_valutati": 7
+      },
+      "attacco_sterile": {
+        "valutati": 1,
+        "avversaria_non_perde": 0,
+        "segnalata_vince": 1,
+        "gol_avversaria_si": 0,
+        "gol_avversaria_valutati": 1
+      }
+    },
+    "per_favorita": {
+      "si": {
+        "valutati": 20,
+        "avversaria_non_perde": 8,
+        "segnalata_vince": 12,
+        "gol_avversaria_si": 13,
+        "gol_avversaria_valutati": 20
+      },
+      "no": {
+        "valutati": 17,
+        "avversaria_non_perde": 12,
+        "segnalata_vince": 5,
+        "gol_avversaria_si": 14,
+        "gol_avversaria_valutati": 17
+      },
+      "incerta": {
+        "valutati": 45,
+        "avversaria_non_perde": 30,
+        "segnalata_vince": 15,
+        "gol_avversaria_si": 34,
+        "gol_avversaria_valutati": 44
+      }
+    },
+    "nota_per_tipo": "Suddivisioni cumulative aggiornate a ogni giro; gli esiti più vecchi senza campo tipo sono sotto non_indicato."
   },
-  {
-   "id": "corinthians",
-   "squadra": "Corinthians",
-   "paese": "Brasile",
-   "campionato": "Série A",
-   "tipo": "stipendi",
-   "livello": "alto",
-   "stato": "attiva",
-   "problema_in_corso": true,
-   "motivo": "Stipendi di giocatori e staff tecnico in ritardo dall'aprile 2026; debiti e ritardi accumulati dal club.",
-   "andamento": "Controllo 8/12 pomeriggio: il 3/12 un video dei giocatori che reclamavano lo stipendio è stato pubblicato e poi cancellato dal club. Il nuovo presidente Sergio Janikian (eletto da circa una settimana) cerca risorse per saldare i ritardi entro dicembre; reapresentazione fissata al 26/12, parte dei debiti potrebbe restare a inizio 2027. Nessun pagamento confermato alla data del controllo.",
-   "novita": "Nessuna partita del Corinthians confermata nei prossimi 7 giorni: l'ultima di campionato risulta il 2/12 (Remo–Corinthians). Ripresa indicata per il 26/12.",
-   "assenze": {
-    "difesa": null,
-    "attacco": null
-   },
-   "da_verificare": "Risultato Remo–Corinthians (2/12) non trovato; calendario di dicembre non confermato. Nove contratti in scadenza al 31/12 e richiesta di rescissione di Yuri Alberto (fonte: Bahia Notícias, Tribuna de Jundiaí).",
-   "fonti": [
-    "https://www.oliberal.com/esportes/jogadores-do-corinthians-cobram-salarios-da-diretoria-em-video-apagado-das-redes-sociais-1.1201065",
-    "https://www.folhape.com.br/esportes/jogadores-do-corinthians-cobram-salarios-da-diretoria-em-video/527761/",
-    "https://tribunadejundiai.com.br/mais/esportes/corinthians-atrasa-pagamentos-a-jogadores-e-supera-r-50-milhoes-em-pendencias/"
-   ],
-   "prima_notizia": "2026-11-09",
-   "ultima_notizia": "2026-12-03",
-   "controllato_il": "2026-12-08T16:03:44+01:00",
-   "id_flashscore": null,
-   "nome_flashscore": null,
-   "ricerche_fatte": [
+  "squadre": [
     {
-     "tema": "soldi",
-     "query": "Corinthians jogadores cobram salários atrasados diretoria dezembro 2026",
-     "lingua": "pt",
-     "esito": "vecchia",
-     "url": "https://www.oliberal.com/esportes/jogadores-do-corinthians-cobram-salarios-da-diretoria-em-video-apagado-das-redes-sociais-1.1201065",
-     "data_articolo": "2026-12-03",
-     "giro": "pomeriggio"
+      "id": "zamalek",
+      "squadra": "Zamalek",
+      "paese": "Egitto",
+      "campionato": "Egyptian Premier League",
+      "tipo": "stipendi",
+      "livello": "alto",
+      "stato": "attiva",
+      "problema_in_corso": true,
+      "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti. Sanzioni FIFA con blocchi di mercato legati ai debiti.",
+      "andamento": "Controllo 8/12 pomeriggio: nessuna notizia nuova datata sui pagamenti o sulle assenze; l'ultimo articolo sul tema resta del 3/12. Nessun pagamento degli arretrati confermato. Risultato MC Alger–Zamalek 1-0 (4/12) confermato da CAF e Foot Africa. Blocco dei trasferimenti FIFA per debiti citato da Ahram (6/5/2026) come quadro di fondo. Controllo 9/12 pomeriggio: nessuna notizia datata nuova su pagamenti o assenze; orario della partita con Al Masry ancora non confermato da fonte datata. Ultima notizia datata resta del 3/12.",
+      "novita": "Partita di mercoledì 9/12 contro Al Masry, orario da confermare. Il 3/12 riportati arretrati non pagati e possibile richiesta formale dei giocatori dopo la gara con MC Alger; nessun pagamento confermato.",
+      "assenze": {
+        "difesa": null,
+        "attacco": null
+      },
+      "da_verificare": "Partita con Al Masry di oggi 9/12 alle 21:00 non confermata da fonte datata (controlli 9/12 mattina e pomeriggio: fonti discordanti 13:00 e 20:00 italiane). Pagamento arretrati non confermato.",
+      "fonti": [
+        "https://www.ysscores.com/en/news/14112525/zamalek-players-expected-to-take-official-step-to-demand-their-dues",
+        "https://koraplus.com/article/139725/%D8%AD%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%88%D9%87-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%B5%D8%B1%D9%81-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
+        "https://www.ysscores.com/en/news/14095163/ongoing-financial-dues-crisis-at-zamalek-sc",
+        "https://www.ysscores.com/en/news/14100088/zamalek-pay-a-portion-of-players-dues-ahead-of-algeria-trip",
+        "https://www.ysscores.com/en/news/14098920/zamalek-move-to-pay-overdue-dues-to-moataz-gamal"
+      ],
+      "prima_notizia": "2026-11-13",
+      "ultima_notizia": "2026-12-03",
+      "controllato_il": "2026-12-09T16:07:48+01:00",
+      "id_flashscore": null,
+      "nome_flashscore": null,
+      "ricerche_fatte": [
+        {
+          "tema": "soldi",
+          "query": "الزمالك مستحقات اللاعبين",
+          "lingua": "ar",
+          "esito": "vecchia",
+          "url": "https://www.alkhaleej.ae/2026-11-24/رياضة/رياضة-عربية/لاعبو-الزمالك-يشكون-المستحقات-المتأخرة-ونقص-أدوات-التدريب",
+          "data_articolo": "2026-11-24",
+          "giro": "mattino"
+        },
+        {
+          "tema": "altro",
+          "query": "Zamalek vs Al Masry match time December 9 2026",
+          "lingua": "en",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null,
+          "giro": "mattino"
+        },
+        {
+          "tema": "altro",
+          "query": "Zamalek Al Masry kick-off time",
+          "lingua": "en",
+          "esito": "vecchia",
+          "url": "https://www.fotmob.com/livescores/3208869",
+          "data_articolo": "2025-09-13",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "altro",
+          "query": "الزمالك المصري موعد المباراة",
+          "lingua": "ar",
+          "esito": "vecchia",
+          "url": "https://www.youm7.com/story/2026/3/23/موعد-مباراة-الزمالك-القادمة-أمام-المصرى-فى-دورى-نايل/7350102",
+          "data_articolo": "2026-03-23",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "infortuni",
+          "query": "Zamalek injuries Al Masry",
+          "lingua": "en",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null,
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "soldi",
+          "query": "Zamalek unpaid dues players",
+          "lingua": "en",
+          "esito": "bloccata",
+          "url": null,
+          "data_articolo": null,
+          "giro": "pomeriggio"
+        }
+      ]
     },
     {
-     "tema": "altro",
-     "query": "Corinthians próximo jogo dezembro 2026 tabela Brasileirão",
-     "lingua": "pt",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "soldi",
-     "query": "Corinthians elenco protesto salários reapresentação 26 de dezembro 2026",
-     "lingua": "pt",
-     "esito": "vecchia",
-     "url": "https://www.oliberal.com/esportes/jogadores-do-corinthians-cobram-salarios-da-diretoria-em-video-apagado-das-redes-sociais-1.1201065",
-     "data_articolo": "2026-12-03",
-     "giro": "pomeriggio"
+      "id": "corinthians",
+      "squadra": "Corinthians",
+      "paese": "Brasile",
+      "campionato": "Série A",
+      "tipo": "stipendi",
+      "livello": "alto",
+      "stato": "attiva",
+      "problema_in_corso": true,
+      "motivo": "Stipendi di giocatori e staff tecnico in ritardo dall'aprile 2026; debiti e ritardi accumulati dal club.",
+      "andamento": "Controllo 8/12 pomeriggio: il 3/12 un video dei giocatori che reclamavano lo stipendio è stato pubblicato e poi cancellato dal club. Il nuovo presidente Sergio Janikian (eletto da circa una settimana) cerca risorse per saldare i ritardi entro dicembre; reapresentazione fissata al 26/12, parte dei debiti potrebbe restare a inizio 2027. Nessun pagamento confermato alla data del controllo. Controllo 9/12 pomeriggio: nessun pagamento né nuova notizia datata; nessuna partita confermata entro 7 giorni.",
+      "novita": "Nessuna partita del Corinthians confermata nei prossimi 7 giorni: l'ultima di campionato risulta il 2/12 (Remo–Corinthians). Ripresa indicata per il 26/12.",
+      "assenze": {
+        "difesa": null,
+        "attacco": null
+      },
+      "da_verificare": "Calendario del Corinthians dopo il 2/12 non confermato da fonte datata (ripresa indicata 26/12). Nove contratti in scadenza al 31/12 e richiesta di rescissione di Yuri Alberto (fonti 3/12).",
+      "fonti": [
+        "https://www.oliberal.com/esportes/jogadores-do-corinthians-cobram-salarios-da-diretoria-em-video-apagado-das-redes-sociais-1.1201065",
+        "https://www.folhape.com.br/esportes/jogadores-do-corinthians-cobram-salarios-da-diretoria-em-video/527761/",
+        "https://tribunadejundiai.com.br/mais/esportes/corinthians-atrasa-pagamentos-a-jogadores-e-supera-r-50-milhoes-em-pendencias/"
+      ],
+      "prima_notizia": "2026-11-09",
+      "ultima_notizia": "2026-12-03",
+      "controllato_il": "2026-12-09T16:07:48+01:00",
+      "id_flashscore": null,
+      "nome_flashscore": null,
+      "ricerche_fatte": [
+        {
+          "tema": "soldi",
+          "query": "Corinthians salários atrasados",
+          "lingua": "pt",
+          "esito": "vecchia",
+          "url": "https://www.oliberal.com/esportes/corinthians-paga-comissao-tecnica-e-time-feminino-jogadores-ainda-tem-salarios-atrasados-1.1193578",
+          "data_articolo": "2026-11-12",
+          "giro": "mattino"
+        },
+        {
+          "tema": "altro",
+          "query": "Corinthians próximo jogo dezembro 2026 data horário",
+          "lingua": "pt",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null,
+          "giro": "mattino"
+        },
+        {
+          "tema": "altro",
+          "query": "Corinthians jogo 26 de dezembro 2026 calendário",
+          "lingua": "pt",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null,
+          "giro": "mattino"
+        },
+        {
+          "tema": "altro",
+          "query": "Corinthians próximo jogo dezembro 2026",
+          "lingua": "pt",
+          "esito": "vecchia",
+          "url": "https://revistaoeste.com/esporte/noticias-corinthians-hoje-01-12-2026/",
+          "data_articolo": "2026-12-01",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "soldi",
+          "query": "Corinthians salários atrasados Janikian",
+          "lingua": "pt",
+          "esito": "vecchia",
+          "url": "https://www.oliberal.com/esportes/vai-cair-corinthians-atrasa-salarios-e-abre-brecha-para-rescisoes-1.1192248",
+          "data_articolo": "2026-11-09",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "infortuni",
+          "query": "Corinthians desfalques lesionados",
+          "lingua": "pt",
+          "esito": "vecchia",
+          "url": "https://www.band.com.br/esportes/escalacao-do-corinthians-diniz-deve-ter-seis-desfalques-contra-o-remo-202607222203",
+          "data_articolo": "2026-07-22",
+          "giro": "pomeriggio"
+        }
+      ]
     }
-   ]
-  }
- ],
- "partite": [
-  {
-   "id_partita": "2026-12-09_zamalek_al-masry",
-   "data": "2026-12-09T21:00:00+01:00",
-   "data_utc": "2026-12-09T20:00:00Z",
-   "segnalata_in_casa": true,
-   "casa": "Zamalek",
-   "trasferta": "Al Masry",
-   "avversaria": {
-    "nome": "Al Masry",
-    "nome_flashscore": null,
-    "id_flashscore": null
-   },
-   "squadra_segnalata": "zamalek",
-   "competizione": "Egyptian Premier League",
-   "favorita_stimata": "incerta",
-   "nota": "Orario da confermare: fonti discordanti (13:00 e 20:00 italiane)."
-  }
- ],
- "criterio": "Si segnalano le squadre con problemi (soldi, spogliatoio, società, difesa decimata, attacco sterile), soprattutto quelle di peso, anche se le quote le danno sfavorite. Obiettivo principale: l'avversaria non perde (vince o pareggia). Obiettivo secondario, se la quota è interessante: l'avversaria segna almeno un gol. La quota serve solo come informazione.",
- "regole_freschezza": "Entra una squadra con notizia originale fino a 21 giorni prima, purché ci sia una notizia di conferma negli ultimi 7 giorni. Colore dell'ultima notizia: verde fino a 7 giorni, arancione da 8 a 14, rosso oltre 14. Esce dopo 21 giorni senza notizie.",
- "squadre_rimosse": [
-  {
-   "id": "anadia",
-   "squadra": "Anadia",
-   "data_rimozione": "2026-12-02",
-   "motivo": "stipendi: oltre 14 giorni dall'ultima notizia sul problema (16/11); nessuna fonte degli ultimi 7 giorni conferma problema_in_corso; ricerca del 2/12 senza esiti nuovi",
-   "ultima_notizia": "2026-11-16"
-  },
-  {
-   "id": "paju-frontier",
-   "squadra": "Paju Frontier",
-   "data_rimozione": "2026-11-28",
-   "motivo": "stipendi: oltre 14 giorni dall'ultima notizia sul problema (13/11). L'ultimo articolo datato (17/11) è fuori dalla finestra di 7 giorni e non basta per problema_in_corso; nessun calendario verificato entro 7 giorni.",
-   "ultima_notizia": "2026-11-13",
-   "ricerche_fatte": [
+  ],
+  "partite": [
     {
-     "tema": "soldi",
-     "query": "Paju Frontier unpaid salaries players K League 2 November 2026",
-     "lingua": "en",
-     "esito": "vecchia",
-     "url": "https://www.starnewskorea.com/en/sports/2026/11/13/2026111318494312494",
-     "data_articolo": "2026-11-13"
-    },
-    {
-     "tema": "altro",
-     "query": "Paju Frontier next match K League 2 schedule December 2026",
-     "lingua": "en",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null
-    },
-    {
-     "tema": "soldi",
-     "query": "파주 프런티어 임금 체불 선수단 2026년 11월",
-     "lingua": "ko",
-     "esito": "vecchia",
-     "url": "https://www.koreadaily.com/article/20261117212321267",
-     "data_articolo": "2026-11-17"
+      "id_partita": "2026-12-09_zamalek_al-masry",
+      "data": "2026-12-09T21:00:00+01:00",
+      "data_utc": "2026-12-09T20:00:00Z",
+      "segnalata_in_casa": true,
+      "casa": "Zamalek",
+      "trasferta": "Al Masry",
+      "avversaria": {
+        "nome": "Al Masry",
+        "nome_flashscore": null,
+        "id_flashscore": null
+      },
+      "squadra_segnalata": "zamalek",
+      "competizione": "Egyptian Premier League",
+      "favorita_stimata": "incerta",
+      "nota": "Orario da confermare: fonti discordanti (13:00 e 20:00 italiane)."
     }
-   ]
+  ],
+  "criterio": "Si segnalano le squadre con problemi (soldi, spogliatoio, società, difesa decimata, attacco sterile), soprattutto quelle di peso, anche se le quote le danno sfavorite. Obiettivo principale: l'avversaria non perde (vince o pareggia). Obiettivo secondario, se la quota è interessante: l'avversaria segna almeno un gol. La quota serve solo come informazione.",
+  "regole_freschezza": "Entra una squadra con notizia originale fino a 21 giorni prima, purché ci sia una notizia di conferma negli ultimi 7 giorni. Colore dell'ultima notizia: verde fino a 7 giorni, arancione da 8 a 14, rosso oltre 14. Esce dopo 21 giorni senza notizie.",
+  "squadre_rimosse": [
+    {
+      "id": "anadia",
+      "squadra": "Anadia",
+      "data_rimozione": "2026-12-02",
+      "motivo": "stipendi: oltre 14 giorni dall'ultima notizia sul problema (16/11); nessuna fonte degli ultimi 7 giorni conferma problema_in_corso; ricerca del 2/12 senza esiti nuovi",
+      "ultima_notizia": "2026-11-16"
+    },
+    {
+      "id": "paju-frontier",
+      "squadra": "Paju Frontier",
+      "data_rimozione": "2026-11-28",
+      "motivo": "stipendi: oltre 14 giorni dall'ultima notizia sul problema (13/11). L'ultimo articolo datato (17/11) è fuori dalla finestra di 7 giorni e non basta per problema_in_corso; nessun calendario verificato entro 7 giorni.",
+      "ultima_notizia": "2026-11-13",
+      "ricerche_fatte": [
+        {
+          "tema": "soldi",
+          "query": "Paju Frontier unpaid salaries players K League 2 November 2026",
+          "lingua": "en",
+          "esito": "vecchia",
+          "url": "https://www.starnewskorea.com/en/sports/2026/11/13/2026111318494312494",
+          "data_articolo": "2026-11-13"
+        },
+        {
+          "tema": "altro",
+          "query": "Paju Frontier next match K League 2 schedule December 2026",
+          "lingua": "en",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null
+        },
+        {
+          "tema": "soldi",
+          "query": "파주 프런티어 임금 체불 선수단 2026년 11월",
+          "lingua": "ko",
+          "esito": "vecchia",
+          "url": "https://www.koreadaily.com/article/20261117212321267",
+          "data_articolo": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "independiente",
+      "squadra": "Independiente",
+      "data_rimozione": "2026-11-25",
+      "motivo": "Oltre 14 giorni senza notizia nuova (ultima 2026-11-10); nessuna fonte degli ultimi 7 giorni conferma problema_in_corso. Ricerche del 25/11 (sottoagenti): solo articoli vecchi o nulla. Dato il calendario, il giro pomeridiano 24/11 l'aveva già segnalata al 14° giorno.",
+      "ultima_notizia": "2026-11-10"
+    },
+    {
+      "id": "penarol",
+      "squadra": "Peñarol",
+      "data_rimozione": "2026-11-25",
+      "motivo": "Oltre 14 giorni senza notizia nuova (ultima 2026-11-10); nessuna fonte degli ultimi 7 giorni conferma problema_in_corso. Ricerche del 25/11 (sottoagenti): solo articoli vecchi o nulla. Dato il calendario, il giro pomeridiano 24/11 l'aveva già segnalata al 14° giorno.",
+      "ultima_notizia": "2026-11-10"
+    },
+    {
+      "id": "monterrey",
+      "squadra": "CF Monterrey",
+      "data_rimozione": "2026-11-30",
+      "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-19); ricerche del 30/11 con sole notizie del 4/11 o senza data; nessuna fonte degli ultimi 7 giorni conferma problema_in_corso",
+      "ultima_notizia": "2026-11-19"
+    }
+  ],
+  "giro": {
+    "tipo": "pomeriggio",
+    "iniziato": "2026-12-09T16:01:34+01:00",
+    "squadre_controllate": 2,
+    "ricerche_totali": 143,
+    "ricerche_bloccate": 1,
+    "limiti": "9/12 pomeriggio: 143 WebSearch stimate, 1 bloccata (Zamalek, 'unpaid dues players'; motivo non dichiarato dal sottoagente). Nessun rifiuto per budget esaurito. Squadre ricontrollate: Zamalek (3 ricerche + 1 bloccata) e Corinthians (3). Gruppi eseguiti (un sottoagente per riga, con tetto): da_recuperare DR1-DR4; Asia B1-B3; Africa/Medio Oriente C1-C3; Americhe D1-D4; Europa E1-E3; club F1 (A7) e F2 (A10). Nessuna squadra nuova: candidati trovati ma non inseriti perché con data illeggibile, fonte unica o senza partita confermata (Northampton Town, V-Varen Nagasaki, Deportes Santa Cruz, Al Ahly, FC Barcelona, Gateshead FC). Paesi ancora non coperti secondo la regola (≥3 ricerche con una in lingua locale): Ungheria, Ucraina, Russia, Kazakistan, Cipro, Israele, Grecia, Irlanda, Polonia, Rep. Ceca, Slovacchia, Finlandia, Qatar, EAU, Libia, Marocco, Panama, Giamaica, Costa Rica, Honduras, Guatemala, Canada; Africa subsahariana e Asia (India, Sud-Est, Corea, Giappone, Cina, Australia, NZ, Uzbekistan) coperte solo come gruppo con 1-3 ricerche per paese."
   },
-  {
-   "id": "manchester-united",
-   "squadra": "Manchester United",
-   "data_rimozione": "2026-11-24",
-   "motivo": "allenatore Carrick esonerato 12/11; successore Pochettino da fonti 12-13/11: problema di panchina dichiarato chiuso dalle fonti lette",
-   "ultima_notizia": "2026-11-18"
-  },
-  {
-   "id": "burnley",
-   "squadra": "Burnley",
-   "data_rimozione": "2026-11-24",
-   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-09)",
-   "ultima_notizia": "2026-11-09"
-  },
-  {
-   "id": "vitoria",
-   "squadra": "Vitória",
-   "data_rimozione": "2026-11-24",
-   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-10)",
-   "ultima_notizia": "2026-11-10"
-  },
-  {
-   "id": "newcastle",
-   "squadra": "Newcastle",
-   "data_rimozione": "2026-11-24",
-   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-09)",
-   "ultima_notizia": "2026-11-09"
-  },
-  {
-   "id": "napoli",
-   "squadra": "Napoli",
-   "data_rimozione": "2026-11-24",
-   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-09)",
-   "ultima_notizia": "2026-11-09"
-  },
-  {
-   "id": "djurgarden",
-   "squadra": "Djurgården",
-   "data_rimozione": "2026-11-24",
-   "motivo": "spogliatoio: oltre 10 giorni senza notizia; nuovo allenatore ad interim non verificato (ultima 2026-11-11)",
-   "ultima_notizia": "2026-11-11"
-  },
-  {
-   "id": "al-ahli-jeddah",
-   "squadra": "Al-Ahli Saudi (Jeddah)",
-   "data_rimozione": "2026-11-24",
-   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-11)",
-   "ultima_notizia": "2026-11-11"
-  },
-  {
-   "id": "independiente",
-   "squadra": "Independiente",
-   "data_rimozione": "2026-11-25",
-   "motivo": "Oltre 14 giorni senza notizia nuova (ultima 2026-11-10); nessuna fonte degli ultimi 7 giorni conferma problema_in_corso. Ricerche del 25/11 (sottoagenti): solo articoli vecchi o nulla. Dato il calendario, il giro pomeridiano 24/11 l'aveva già segnalata al 14° giorno.",
-   "ultima_notizia": "2026-11-10"
-  },
-  {
-   "id": "penarol",
-   "squadra": "Peñarol",
-   "data_rimozione": "2026-11-25",
-   "motivo": "Oltre 14 giorni senza notizia nuova (ultima 2026-11-10); nessuna fonte degli ultimi 7 giorni conferma problema_in_corso. Ricerche del 25/11 (sottoagenti): solo articoli vecchi o nulla. Dato il calendario, il giro pomeridiano 24/11 l'aveva già segnalata al 14° giorno.",
-   "ultima_notizia": "2026-11-10"
-  },
-  {
-   "id": "monterrey",
-   "squadra": "CF Monterrey",
-   "data_rimozione": "2026-11-30",
-   "motivo": "spogliatoio: oltre 10 giorni senza notizia sul problema (ultima 2026-11-19); ricerche del 30/11 con sole notizie del 4/11 o senza data; nessuna fonte degli ultimi 7 giorni conferma problema_in_corso",
-   "ultima_notizia": "2026-11-19"
-  }
- ],
- "giro": {
-  "tipo": "pomeriggio",
-  "iniziato": "2026-12-08T16:01:26+01:00",
-  "squadre_controllate": 2,
-  "ricerche_totali": 30,
-  "ricerche_bloccate": 0,
-  "limiti": "8/12 pomeriggio: 30 WebSearch (5 mie: 3 su Zamalek, 2 su Corinthians; 25 da 6 sottoagenti haiku, da 4 ciascuno, uno a 5). Nessuna ricerca rifiutata per budget; 4 sottoagenti hanno riportato 'budget_esaurito' a fine lavoro, ma avevano già completato il proprio tetto. Riammesso il Corinthians (notizia del 3/12, entro 7 giorni). Non coperti: Croazia–Romania, Ungheria–Russia, Grecia/Turchia/Cipro/Israele, Cile–Giordania, Asia (India, Sud-Est, Corea, Giappone, Cina, Australia, NZ, Uzbekistan), Africa e Medio Oriente, Argentina/Uruguay/Paraguay/Colombia/Ecuador/Perù/Cile/Venezuela/Messico/USA/Centro America. Coperto: Brasile (3 ricerche, di cui pt su O Liberal). Gruppo f (lista_club, club A1-A8) non eseguito per budget ridotto da me; gruppi b-e coperti da un solo agente ciascuno, senza verifica squadra per squadra."
- },
- "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
- "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
- "osservazione_3_12_pomeriggio": "3/12 pomeriggio: nessuna squadra nuova. Ponte Preta (Série B, stipendi, allenamenti sospesi) e alcuni club colombiani/uruguaiani restano candidati non inseriti: date o partite non verificate. Paju Frontier resta rimossa: l'ultima notizia (22/11) ha data ricavata dall'URL e non supera i 7 giorni.",
- "osservazione_4_12": "4/12 mattina: giro completo (1 squadra in lista, 12 gruppi di ricerca, tutti registrati). Nessuna squadra nuova con notizia datata entro 72 ore. Zamalek ricontrollata: nessuna novità datata 1-4 dicembre su pagamenti o assenze; partita 4/12 MC Alger–Zamalek (CAF Champions League) confermata dai sottoagenti senza nuovi rinvii. Tre gruppi hanno riportato il blocco 'too_many_requests' dopo poche ricerche (A4 Germania/Francia, A6 Turchia/Grecia/Nord, Bundesliga); le restanti ricerche sono state eseguite.",
- "osservazione_4_12_pomeriggio": "4/12 pomeriggio: esiti chiusi 2 (Al-Ahli 3-1 Al-Nassr; Internacional 2-5 Vitória). Zamalek ricontrollata: nessuna novità datata, partita 4/12 ancora da confermare. Nessuna squadra nuova. Due gruppi non eseguiti per budget (Spagna/Germania/Francia/Portogallo, Olanda/Belgio/Turchia/Grecia/Nord/Est Europa).",
- "osservazione_6_12": "6/12 mattina (domenica): nessuna squadra nuova. Candidati non inseriti: Barcellona (assenze, infortunio di Lamine Yamal con articolo del 3/12, prossima partita non verificata), Gateshead FC (acquisizione completata il 4/12, pagamenti non confermati, nessuna partita verificata), Northampton Town (allenatore esonerato il 2/12, fonte solo di quote, nessuna partita verificata).",
- "osservazione_6_12_pomeriggio": "6/12 pomeriggio (domenica): 4 sottoagenti di ricerca larga (Europa occidentale, Africa/Medio Oriente, Asia/Oceania, Americhe) con 8 WebSearch ciascuno, nessuna rifiutata: nessuna squadra nuova. Candidati non inseriti: V-Varen Nagasaki (J1, allenatore dimissionario dal 1/12, fonte J.League 2/12, nessuna partita verificata entro 7 giorni); East Bengal (boicottaggio allenamenti per stipendi, articolo senza data leggibile); Al Ahly (esonero di Ammouta, data non leggibile).",
- "osservazione_8_12_pomeriggio": "8/12 pomeriggio: Corinthians riammesso (stipendi, livello alto) con notizia del 3/12 sul video dei giocatori e sui pagamenti in ritardo, problema in corso. Zamalek controllato senza novità: partita del 9/12 contro Al Masry ancora non confermata. Partite di stasera e domani: nessuna trovata con fonte datata per le squadre della lista. Gruppi Europa, Asia-Oceania, Africa-Medio Oriente e Americhe: nessun candidato valido."
+  "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
+  "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
+  "osservazione_3_12_pomeriggio": "3/12 pomeriggio: nessuna squadra nuova. Ponte Preta (Série B, stipendi, allenamenti sospesi) e alcuni club colombiani/uruguaiani restano candidati non inseriti: date o partite non verificate. Paju Frontier resta rimossa: l'ultima notizia (22/11) ha data ricavata dall'URL e non supera i 7 giorni.",
+  "osservazione_4_12": "4/12 mattina: giro completo (1 squadra in lista, 12 gruppi di ricerca, tutti registrati). Nessuna squadra nuova con notizia datata entro 72 ore. Zamalek ricontrollata: nessuna novità datata 1-4 dicembre su pagamenti o assenze; partita 4/12 MC Alger–Zamalek (CAF Champions League) confermata dai sottoagenti senza nuovi rinvii. Tre gruppi hanno riportato il blocco 'too_many_requests' dopo poche ricerche (A4 Germania/Francia, A6 Turchia/Grecia/Nord, Bundesliga); le restanti ricerche sono state eseguite.",
+  "osservazione_4_12_pomeriggio": "4/12 pomeriggio: esiti chiusi 2 (Al-Ahli 3-1 Al-Nassr; Internacional 2-5 Vitória). Zamalek ricontrollata: nessuna novità datata, partita 4/12 ancora da confermare. Nessuna squadra nuova. Due gruppi non eseguiti per budget (Spagna/Germania/Francia/Portogallo, Olanda/Belgio/Turchia/Grecia/Nord/Est Europa).",
+  "osservazione_6_12": "6/12 mattina (domenica): nessuna squadra nuova. Candidati non inseriti: Barcellona (assenze, infortunio di Lamine Yamal con articolo del 3/12, prossima partita non verificata), Gateshead FC (acquisizione completata il 4/12, pagamenti non confermati, nessuna partita verificata), Northampton Town (allenatore esonerato il 2/12, fonte solo di quote, nessuna partita verificata).",
+  "osservazione_6_12_pomeriggio": "6/12 pomeriggio (domenica): 4 sottoagenti di ricerca larga (Europa occidentale, Africa/Medio Oriente, Asia/Oceania, Americhe) con 8 WebSearch ciascuno, nessuna rifiutata: nessuna squadra nuova. Candidati non inseriti: V-Varen Nagasaki (J1, allenatore dimissionario dal 1/12, fonte J.League 2/12, nessuna partita verificata entro 7 giorni); East Bengal (boicottaggio allenamenti per stipendi, articolo senza data leggibile); Al Ahly (esonero di Ammouta, data non leggibile).",
+  "osservazione_8_12_pomeriggio": "8/12 pomeriggio: Corinthians riammesso (stipendi, livello alto) con notizia del 3/12 sul video dei giocatori e sui pagamenti in ritardo, problema in corso. Zamalek controllato senza novità: partita del 9/12 contro Al Masry ancora non confermata. Partite di stasera e domani: nessuna trovata con fonte datata per le squadre della lista. Gruppi Europa, Asia-Oceania, Africa-Medio Oriente e Americhe: nessun candidato valido.",
+  "osservazione_9_12_pomeriggio": "9/12 pomeriggio: nessuna squadra nuova né tolta. Zamalek–Al Masry (stasera) ancora senza orario confermato da fonte datata. Corinthians: nessuna partita confermata entro 7 giorni (ripresa indicata 26/12). Nessun esito chiuso: non ci sono partite della lista già giocate."
 }
