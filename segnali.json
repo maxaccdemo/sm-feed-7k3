@@ -1,7 +1,7 @@
 {
   "versione": 3,
-  "aggiornato": "2026-12-10T09:07:36+01:00",
-  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 9/12 pomeriggio: nessuna squadra nuova; Zamalek e Corinthians ricontrollate senza novità datate; orario di Zamalek–Al Masry ancora non confermato.",
+  "aggiornato": "2026-12-10T16:05:17+01:00",
+  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 10/12 pomeriggio: nessuna squadra nuova né tolta; Zamalek ricontrollata senza novità datate; risultato di Zamalek–Al Masry (9/12) ancora da verificare.",
   "esiti_precedenti": [
     {
       "id_partita": "2026-11-26_atletico-mg_corinthians",
@@ -133,13 +133,13 @@
       "stato": "attiva",
       "problema_in_corso": true,
       "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti. Sanzioni FIFA con blocchi di mercato legati ai debiti.",
-      "andamento": "Controllo 10/12 mattina: nessuna notizia datata nuova su pagamenti o assenze; l'ultimo articolo sul tema resta del 3/12. Risultato della partita del 9/12 contro Al Masry non trovato in fonti datate: esito da verificare.",
+      "andamento": "Controllo 10/12 mattina: nessuna notizia datata nuova su pagamenti o assenze; l'ultimo articolo sul tema resta del 3/12. Risultato della partita del 9/12 contro Al Masry non trovato in fonti datate: esito da verificare. Controllo 10/12 pomeriggio: nessun risultato datato di Zamalek–Al Masry (9/12) e nessuna novità datata su pagamenti; prossima partita non confermata.",
       "novita": "Partita del 9/12 contro Al Masry: risultato non ancora verificato. Nessuna partita successiva confermata da fonte datata.",
       "assenze": {
         "difesa": null,
         "attacco": null
       },
-      "da_verificare": "Risultato Zamalek–Al Masry (9/12) da confermare su fonte ufficiale. Pagamento arretrati non confermato.",
+      "da_verificare": "Risultato Zamalek–Al Masry (9/12) da confermare su fonte ufficiale di lega o club: nessuna fonte datata trovata nemmeno nel controllo del pomeriggio 10/12. Pagamento arretrati non confermato.",
       "fonti": [
         "https://www.ysscores.com/en/news/14112525/zamalek-players-expected-to-take-official-step-to-demand-their-dues",
         "https://koraplus.com/article/139725/%D8%AD%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%88%D9%87-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%B5%D8%B1%D9%81-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
@@ -149,37 +149,10 @@
       ],
       "prima_notizia": "2026-11-13",
       "ultima_notizia": "2026-12-03",
-      "controllato_il": "2026-12-10T09:07:36+01:00",
+      "controllato_il": "2026-12-10T16:05:17+01:00",
       "id_flashscore": null,
       "nome_flashscore": null,
       "ricerche_fatte": [
-        {
-          "tema": "altro",
-          "query": "Zamalek Al Masry result December 9 2026",
-          "lingua": "en",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "الزمالك المصري نتيجة مباراة ديسمبر 2026",
-          "lingua": "ar",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "soldi",
-          "query": "الزمالك مستحقات اللاعبين",
-          "lingua": "ar",
-          "esito": "vecchia",
-          "url": "https://www.alkhaleej.ae/2026-11-24/رياضة/رياضة-عربية/لاعبو-الزمالك-يشكون-المستحقات-المتأخرة-ونقص-أدوات-التدريب",
-          "data_articolo": "2026-11-24",
-          "giro": "mattino"
-        },
         {
           "tema": "altro",
           "query": "Zamalek vs Al Masry match time December 9 2026",
@@ -196,6 +169,42 @@
           "esito": "vecchia",
           "url": "https://www.fotmob.com/livescores/3208869",
           "data_articolo": "2025-09-13",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "altro",
+          "query": "Zamalek Al Masry 9 December 2026 result",
+          "lingua": "en",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null,
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "altro",
+          "query": "الزمالك المصري نتيجة 9 ديسمبر 2026",
+          "lingua": "ar",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null,
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "soldi",
+          "query": "Zamalek news December 2026 salaries coach next match",
+          "lingua": "en",
+          "esito": "vecchia",
+          "url": "https://english.ahram.org.eg/News/583549.aspx",
+          "data_articolo": null,
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "soldi",
+          "query": "الزمالك مستحقات اللاعبين المتأخرة المدرب المباراة القادمة ديسمبر 2026",
+          "lingua": "ar",
+          "esito": "vecchia",
+          "url": "https://gate.ahram.org.eg/News/5988427.aspx",
+          "data_articolo": "2026-11-20",
           "giro": "pomeriggio"
         }
       ]
@@ -325,12 +334,12 @@
     }
   ],
   "giro": {
-    "tipo": "mattino",
-    "iniziato": "2026-12-10T09:07:36+01:00",
-    "squadre_controllate": 2,
-    "ricerche_totali": 27,
+    "tipo": "pomeriggio",
+    "iniziato": "2026-12-10T16:01:28+01:00",
+    "squadre_controllate": 1,
+    "ricerche_totali": 140,
     "ricerche_bloccate": 0,
-    "limiti": "10/12 mattina (giro ridotto, scelta deliberata sui costi): 27 WebSearch in totale (3 mie per esiti e ricontrolli, 3 sottoagenti da 8 ciascuno). Controllate Zamalek e Corinthians. Non eseguiti i gruppi A1-A10 e il binario B delle altre rotazioni. Nessun rifiuto per budget. Nessuna squadra nuova né tolta. Candidati non inseriti: União de Leiria (data illeggibile), Hamilton Academical (ultima notizia del 27/5/2026). Paesi non coperti (meno di 3 ricerche con una in lingua locale): Messico, USA, Canada, Costa Rica, Honduras, Salvador, Guatemala, Panama, Giamaica, Portogallo, Olanda, Belgio, Scozia, Irlanda, Ungheria, Ucraina, Russia, Kazakistan, Cipro, Israele, Grecia, Polonia, Repubblica Ceca, Slovacchia, Finlandia."
+    "limiti": "10/12 pomeriggio: 140 WebSearch in totale (17 sottoagenti da 8 ciascuno, più 4 miei per l'esito e il ricontrollo di Zamalek). Nessuna ricerca bloccata, nessun gruppo saltato per budget. Controllata solo Zamalek: Corinthians non ricontrollata nel pomeriggio. Gruppi eseguiti: Asia B1-B3, Africa C1-C3, Americhe D1-D4, Europa E1-E3, da recuperare (Canada/Centro America, Portogallo/Olanda/Belgio/Scozia/Irlanda), club di lista F1-F2. Paesi ancora scoperti o solo in inglese: vedi da_recuperare in fonti.json."
   },
   "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
   "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
@@ -341,5 +350,6 @@
   "osservazione_6_12_pomeriggio": "6/12 pomeriggio (domenica): 4 sottoagenti di ricerca larga (Europa occidentale, Africa/Medio Oriente, Asia/Oceania, Americhe) con 8 WebSearch ciascuno, nessuna rifiutata: nessuna squadra nuova. Candidati non inseriti: V-Varen Nagasaki (J1, allenatore dimissionario dal 1/12, fonte J.League 2/12, nessuna partita verificata entro 7 giorni); East Bengal (boicottaggio allenamenti per stipendi, articolo senza data leggibile); Al Ahly (esonero di Ammouta, data non leggibile).",
   "osservazione_8_12_pomeriggio": "8/12 pomeriggio: Corinthians riammesso (stipendi, livello alto) con notizia del 3/12 sul video dei giocatori e sui pagamenti in ritardo, problema in corso. Zamalek controllato senza novità: partita del 9/12 contro Al Masry ancora non confermata. Partite di stasera e domani: nessuna trovata con fonte datata per le squadre della lista. Gruppi Europa, Asia-Oceania, Africa-Medio Oriente e Americhe: nessun candidato valido.",
   "osservazione_9_12_pomeriggio": "9/12 pomeriggio: nessuna squadra nuova né tolta. Zamalek–Al Masry (stasera) ancora senza orario confermato da fonte datata. Corinthians: nessuna partita confermata entro 7 giorni (ripresa indicata 26/12). Nessun esito chiuso: non ci sono partite della lista già giocate.",
-  "osservazione_10_12_mattina": "10/12 mattina (giro ridotto): nessuna squadra nuova né tolta. Zamalek–Al Masry (9/12) segnato da verificare, senza risultato datato. Corinthians: nessuna notizia nuova dopo il 3/12. Gruppi di oggi (Nord e Centro America, Portogallo/Olanda/Belgio/Scozia/Irlanda, Europa centro-est da recuperare) eseguiti con 8 ricerche ciascuno: nessun candidato valido. I gruppi A1-A10 e B non sono stati eseguiti in questo giro."
+  "osservazione_10_12_mattina": "10/12 mattina (giro ridotto): nessuna squadra nuova né tolta. Zamalek–Al Masry (9/12) segnato da verificare, senza risultato datato. Corinthians: nessuna notizia nuova dopo il 3/12. Gruppi di oggi (Nord e Centro America, Portogallo/Olanda/Belgio/Scozia/Irlanda, Europa centro-est da recuperare) eseguiti con 8 ricerche ciascuno: nessun candidato valido. I gruppi A1-A10 e B non sono stati eseguiti in questo giro.",
+  "osservazione_10_12_pomeriggio": "10/12 pomeriggio: giro completo sui gruppi (17 sottoagenti da 8 ricerche, più 4 per esito e ricontrollo Zamalek: 140 WebSearch, nessuna bloccata). Nessuna squadra nuova. Candidati con notizie datate non ammessi per fonte unica o assenza di conferme negli ultimi 7 giorni: Shabab Al Ahli (esonero allenatore 2/12), Oakland Roots SC (cessazione attività annunciata 4/12), Deportivo Mixco (premi Copa Centroamericana non pagati, 5/12), Pakhtakor (stipendi arretrati, 3/12), FC Volendam (esonero allenatore 1/12), Remo (ritardi sui diritti d'immagine, 2/12), UD União de Leiria (stipendi arretrati, poi pagati, 7/12). Esito Zamalek–Al Masry (9/12): nessun risultato datato, resta da_verificare. Nessuna partita della lista già giocata da chiudere. Corinthians non ricontrollata nel pomeriggio: resta il controllo del mattino."
 }
