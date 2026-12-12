@@ -116,10 +116,10 @@
       "campionato": "Egyptian Premier League",
       "tipo": "stipendi",
       "livello": "medio",
-      "stato": "in_calo",
+      "stato": "controllo_incompleto",
       "problema_in_corso": false,
       "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti. Sanzioni FIFA con blocchi di mercato legati ai debiti.",
-      "andamento": "Controllo 12/12 mattina: nessuna notizia nuova datata 4-12 dicembre su pagamenti o assenze. Risultato Zamalek-Al Masry (9/12) non trovato; derby con l'Al Ahly senza data confermata da fonte datata. Ultima notizia datata: 3/12.",
+      "andamento": "CONTROLLO INCOMPLETO 12/12 mattina: tutte le ricerche senza esito datato (nulla). Stato non abbassato. Controllo 12/12 mattina: nessuna notizia nuova datata 4-12 dicembre su pagamenti o assenze. Risultato Zamalek-Al Masry (9/12) non trovato; derby con l'Al Ahly senza data confermata da fonte datata. Ultima notizia datata: 3/12.",
       "novita": "Nessuna novita' datata sul problema stipendi. Nessuna partita confermata nei prossimi 7 giorni da fonte datata.",
       "assenze": {
         "difesa": null,
@@ -175,10 +175,10 @@
       "campionato": "Série A",
       "tipo": "stipendi",
       "livello": "medio",
-      "stato": "in_calo",
+      "stato": "controllo_incompleto",
       "problema_in_corso": false,
       "motivo": "Stipendi di giocatori e staff tecnico in ritardo dall'aprile 2026; debiti e ritardi accumulati dal club.",
-      "andamento": "Controllo 12/12 mattina: nessuna notizia nuova datata 4-12 dicembre su pagamenti o calendario. Le fonti trovate non hanno data leggibile. Ultima notizia datata: 3/12 (video dei giocatori sugli stipendi, poi cancellato dal club).",
+      "andamento": "CONTROLLO INCOMPLETO 12/12 mattina: tutte le ricerche senza esito datato (nulla). Stato non abbassato. Controllo 12/12 mattina: nessuna notizia nuova datata 4-12 dicembre su pagamenti o calendario. Le fonti trovate non hanno data leggibile. Ultima notizia datata: 3/12 (video dei giocatori sugli stipendi, poi cancellato dal club).",
       "novita": "Nessuna partita del Corinthians confermata nei prossimi 7 giorni. Ripresa indicata per il 26/12 (fonti precedenti).",
       "assenze": {
         "difesa": null,
@@ -284,7 +284,7 @@
     "squadre_controllate": 2,
     "ricerche_totali": 123,
     "ricerche_bloccate": 5,
-    "limiti": "12/12 mattina: circa 123 WebSearch in tutto (6 per le squadre in lista, 79 per i gruppi A1-A10, 24 per i gruppi B1-B3 di sabato, 12 di recupero su Serbia, Croazia, Ungheria, Ucraina, Russia, Kazakistan; 2 verifiche proprie). 5 bloccate: 2 in A1, 2 in A4 (domini non accessibili), 1 in A6 (aftonbladet.se rifiutato). Budget globale non esaurito. Nessun esito da chiudere: nessuna partita in lista gia' giocata. Zamalek-Al Masry (9/12) resta da verificare. Paesi del calendario di sabato (India, Bangladesh, Thailandia, Indonesia, Malesia, Vietnam, Corea del Sud, Giappone, Cina, Hong Kong, Australia, Nuova Zelanda, Uzbekistan) e paesi di recupero (Serbia, Croazia, Ungheria, Ucraina, Russia, Kazakistan) non coperti secondo la regola dei 3 ricerche per paese: finiscono in da_recuperare. Non ammessi (freschezza o fonte unica): Chelsea, Napoli, Borussia Dortmund, Crvena zvezda; in fonti.json, candidati_da_verificare."
+    "limiti": "12/12 mattina: circa 123 WebSearch in tutto (6 per le squadre in lista, 79 per i gruppi A1-A10, 24 per i gruppi B1-B3 di sabato, 12 di recupero su Serbia, Croazia, Ungheria, Ucraina, Russia, Kazakistan; 2 verifiche proprie). 5 bloccate: 2 in A1, 2 in A4 (domini non accessibili), 1 in A6 (aftonbladet.se rifiutato). Budget globale non esaurito. Nessun esito da chiudere: nessuna partita in lista gia' giocata. Zamalek-Al Masry (9/12) resta da verificare. Paesi del calendario di sabato (India, Bangladesh, Thailandia, Indonesia, Malesia, Vietnam, Corea del Sud, Giappone, Cina, Hong Kong, Australia, Nuova Zelanda, Uzbekistan) e paesi di recupero (Serbia, Croazia, Ungheria, Ucraina, Russia, Kazakistan) non coperti secondo la regola dei 3 ricerche per paese: finiscono in da_recuperare. Non ammessi (freschezza o fonte unica): Chelsea, Napoli, Borussia Dortmund, Crvena zvezda; in fonti.json, candidati_da_verificare. Zamalek e Corinthians: tutte le ricerche 'nulla', quindi stato 'controllo_incompleto' (livello non abbassato)."
   },
   "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
   "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
