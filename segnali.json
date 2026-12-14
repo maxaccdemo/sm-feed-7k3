@@ -1,7 +1,7 @@
 {
   "versione": 3,
-  "aggiornato": "2026-12-14T09:18:02+01:00",
-  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 14/12 mattina: nessuna squadra nuova ne' tolta. Zamalek-Al Masry (9/12, 1-1) verificata con due fonti datate. Zamalek e Corinthians senza notizie nuove nelle ultime 72 ore: scendono di un gradino (basso, in calo). Nessuna partita in lista nei prossimi 7 giorni.",
+  "aggiornato": "2026-12-14T16:07:00+01:00",
+  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 14/12 mattina: nessuna squadra nuova ne' tolta. Zamalek-Al Masry (9/12, 1-1) verificata con due fonti datate. Zamalek e Corinthians senza notizie nuove nelle ultime 72 ore: scendono di un gradino (basso, in calo). Nessuna partita in lista nei prossimi 7 giorni. Pomeriggio 14/12: ricontrollate Zamalek e Corinthians; nessuna squadra nuova né tolta; nessun esito da chiudere (nessuna partita della lista già giocata).",
   "esiti_precedenti": [
     {
       "id_partita": "2026-12-04_mc-alger_zamalek",
@@ -119,7 +119,7 @@
       "stato": "in_calo",
       "problema_in_corso": false,
       "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti. Sanzioni FIFA con blocchi di mercato legati ai debiti.",
-      "andamento": "14/12 mattina: nessuna notizia datata dopo il 6/12 sul pagamento degli arretrati. Le ultime notizie sul problema sono del 24-25/11 (giocatori che denunciano stipendi e bonus non pagati: Al Khaleej, AllAfrica). Dichiarazione del vicepresidente Hesham Nasr del 6/12: gran parte degli arretrati entro fine dicembre. Nessun pagamento confermato.",
+      "andamento": "14/12 pomeriggio: ricontrollata; nessuna notizia datata dopo il 6/12 sul pagamento degli arretrati. Ultimo comunicato dei giocatori datato 25/11. Nessun pagamento confermato. Orario di Pyramids–Zamalek (28/12) solo da fonte non ufficiale. Scadenza: senza notizia nuova entro il 20/12 la squadra esce dall'elenco (14 giorni), salvo problema_in_corso con fonte datata.",
       "novita": "Prossima: Pyramids-Zamalek, 28/12, orario non ufficiale (19:00 ora italiana, da confermare). Nessuna partita nei prossimi 7 giorni. Zamalek-Al Masry (9/12) chiusa: 1-1.",
       "assenze": {
         "difesa": null,
@@ -137,7 +137,7 @@
       ],
       "prima_notizia": "2026-11-13",
       "ultima_notizia": "2026-12-06",
-      "controllato_il": "2026-12-14T09:18:02+01:00",
+      "controllato_il": "2026-12-14T16:07:00+01:00",
       "id_flashscore": null,
       "nome_flashscore": null,
       "ricerche_fatte": [
@@ -167,6 +167,33 @@
           "url": "https://www.alkhaleej.ae/2026-11-24/رياضة/رياضة-عربية/لاعبو-الزمالك-يشكون-المستحقات-المتأخرة-ونقص-أدوات-التدريب",
           "data_articolo": "2026-11-24",
           "giro": "mattino"
+        },
+        {
+          "tema": "altro",
+          "query": "Pyramids Zamalek 28 December 2026 kick-off time",
+          "lingua": "en",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null,
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "soldi",
+          "query": "Zamalek unpaid salaries players protest December 2026",
+          "lingua": "en",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null,
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "soldi",
+          "query": "الزمالك مستحقات اللاعبين ديسمبر 2026",
+          "lingua": "ar",
+          "esito": "vecchia",
+          "url": "https://www.alkhaleej.ae/2026-11-25/رياضة/رياضة-عربية/نريد-حقوقنا-بيان-من-لاعبي-الزمالك-ضد-إدارة-النادي-بسبب-المستحقات-المتأخرة",
+          "data_articolo": "2026-11-25",
+          "giro": "pomeriggio"
         }
       ]
     },
@@ -180,7 +207,7 @@
       "stato": "in_calo",
       "problema_in_corso": false,
       "motivo": "Stipendi di giocatori e staff tecnico in ritardo dall'aprile 2026; debiti e ritardi accumulati dal club.",
-      "andamento": "14/12 mattina: nessuna notizia datata dopo il 3/12 sul problema. L'unico articolo datato trovato e' del 12/11 (pagamento della comissao tecnica e del femminile, salari dei giocatori ancora in ritardo). Nessun pagamento confermato. Nessun dato su calendario e infortuni.",
+      "andamento": "14/12 pomeriggio: ricontrollato; nessuna notizia datata dopo il 3/12. Nessuna partita confermata entro 7 giorni; ripresa indicata 26/12 non verificata. Scadenza: senza notizia nuova entro il 17/12 la squadra esce dall'elenco (14 giorni), salvo problema_in_corso con fonte datata.",
       "novita": "Nessuna partita del Corinthians confermata nei prossimi 7 giorni. Ripresa indicata per il 26/12 (fonti precedenti non verificate).",
       "assenze": {
         "difesa": null,
@@ -194,7 +221,7 @@
       ],
       "prima_notizia": "2026-11-09",
       "ultima_notizia": "2026-12-03",
-      "controllato_il": "2026-12-14T09:18:02+01:00",
+      "controllato_il": "2026-12-14T16:07:00+01:00",
       "id_flashscore": null,
       "nome_flashscore": null,
       "ricerche_fatte": [
@@ -224,6 +251,33 @@
           "url": null,
           "data_articolo": null,
           "giro": "mattino"
+        },
+        {
+          "tema": "altro",
+          "query": "Corinthians próximo jogo dezembro 2026 data horário",
+          "lingua": "pt",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null,
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "soldi",
+          "query": "Corinthians salários atrasados jogadores dezembro 2026",
+          "lingua": "pt",
+          "esito": "vecchia",
+          "url": "https://www.oliberal.com/esportes/jogadores-do-corinthians-cobram-salarios-da-diretoria-em-video-apagado-das-redes-sociais-1.1201065",
+          "data_articolo": "2026-12-03",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "altro",
+          "query": "Corinthians jogo 26 de dezembro 2026 Brasileirão data horário",
+          "lingua": "pt",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null,
+          "giro": "pomeriggio"
         }
       ]
     }
@@ -248,12 +302,12 @@
     }
   ],
   "giro": {
-    "tipo": "mattino",
-    "iniziato": "2026-12-14T09:11:54+01:00",
+    "tipo": "pomeriggio",
+    "iniziato": "2026-12-14T16:01:38+01:00",
     "squadre_controllate": 2,
-    "ricerche_totali": 114,
+    "ricerche_totali": 142,
     "ricerche_bloccate": 0,
-    "limiti": "Mattina 14/12 (lunedi): 2 agenti sulle squadre in lista (Zamalek e Corinthians, 3 ricerche ciascuno); 10 agenti di gruppo del binario A (72 WebSearch); 3 agenti del binario B del giorno (Nord Europa 8, Svizzera/Austria/Germania minori 8, Polonia/Rep. Ceca/Slovacchia 7); 2 agenti di recupero (6 WebSearch ciascuno); 1 ricerca propria per l'esito Zamalek-Al Masry. Totale circa 114 WebSearch (conteggi dei sottoagenti e miei), nessuna registrata come bloccata. Due report (gruppi A4 e A8) riportavano 'budget esaurito' pur senza ricerche bloccate: segnalato, nessun effetto sul giro. Nessun candidato ammesso. Paesi coperti secondo la regola (ricerche di gruppo in lingua locale, almeno 3 per paese): Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Brasile, Argentina, Egitto, Turchia; Messico e Americhe coperti come gruppo A9 (7 ricerche). Restano in da_recuperare: calendario di lunedi (Norvegia, Svezia, Danimarca, Finlandia, Islanda; Svizzera, Austria, Germania 2. Bundesliga e 3. Liga; Polonia, Rep. Ceca, Slovacchia) con sole ricerche di gruppo, e i paesi di recupero (Israele, Cipro, Ungheria, Romania, Scozia, Irlanda, Nigeria, Sudafrica, Marocco, Arabia Saudita, Qatar, Ecuador) con 1 ricerca ciascuno. Lista club: tutti i dieci gruppi A eseguiti."
+    "limiti": "14/12 pomeriggio: 142 WebSearch in tutto (A1-A4 16, B1-B3 24, C1-C3 24, D1-D4 32, E1-E3 24, F1-F2 16, verifica Zamalek/Corinthians 6), tutte registrate dai sottoagenti. Ogni agente ha usato il proprio tetto; nessuna ricerca rifiutata per budget del turno. Esiti: nessuno da chiudere. Copertura secondo la regola (3 ricerche per paese, una in lingua locale su stampa locale): coperti Brasile (D1), Argentina (D2) e Italia (E1). Tutti gli altri paesi dei gruppi A-F sono in da_recuperare: con 1-2 ricerche di gruppo per paese non raggiungono la soglia. Ricerche per singolo club solo a campione (F1-F2): non verificati la maggior parte dei 28 club di lista. Nessuna partita di 14-15/12 verificata da fonte datata."
   },
   "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
   "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
@@ -272,5 +326,6 @@
   "osservazione_12_12_pomeriggio": "12/12 pomeriggio (sabato): 17 sottoagenti da 8 WebSearch ciascuno su paesi da recuperare, Asia-Oceania, Africa-Medio Oriente, Americhe, Europa (partite di stasera e domani) e club della lista, più 9 verifiche proprie. Nessuna ricerca bloccata. Nessuna squadra nuova ammessa: candidati valutati e non ammessi per fonte unica, notizia fuori finestra o prossima partita non verificata (Chelsea, Dortmund, Barcellona, Chivas, Westerlo, Llaneros, Deportes Santa Cruz, Pakhtakor, Bunyodkor, Paju Frontier, Alianza FC, Atletico Tucuman). Chelsea-Man City (12/12, 18:30 ora italiana): due difensori (James e Hato) indisponibili da Sky Sports 11/12, ma nessuna conferma datata sulla formazione ufficiale: resta da verificare. Zamalek e Corinthians ricontrollate; Zamalek-Al Masry (9/12) ancora da verificare.",
   "osservazione_13_12_mattina": "13/12 mattina (domenica): 12 sottoagenti di ricerca (2 squadre in lista, gruppi A1-A10) e 3 di binario B (Inghilterra leghe minori, Italia B-C e Spagna Segunda, Francia L2, Olanda Eerste Divisione, Belgio 2a) e 3 di recupero (12 paesi), 124 WebSearch in tutto, nessuna bloccata. Candidati valutati e non ammessi: Chivas (finale di ritorno Apertura 2026 contro Cruz Azul, 13/12 ore 20:07 Messico = 14/12 03:07 Italia; assenze di Govea e Ledezma, non una difesa decimata: non ammessa); Manchester United (crisi sportiva, unica notizia datata 3/12); Northampton Town (esonero 2/12, fuori finestra); Napoli (panchina, notizie di novembre); Juventus, Galatasaray, Al-Hilal, Al-Ahli, Al Ahly (notizie senza data o fuori finestra). Paesi di recupero (Israele, Cipro, Slovacchia, Finlandia, Ungheria, Norvegia, Svezia, Danimarca, Scozia, Irlanda, Polonia, Romania) coperti con 4 ricerche ciascuno, senza notizie datate valide: copertura incompleta.",
   "osservazione_13_12_pomeriggio": "13/12 pomeriggio (domenica): nessuna squadra nuova ne' tolta. Zamalek ricontrollata: nessuna novita' datata sul pagamento dopo il 6/12; risultato 1-1 con Al Masry (9/12) confermato da YSScores (10/12) ma ancora una sola fonte datata: resta da_verificare. Prossima partita Pyramids-Zamalek 28/12 (orario non ufficiale). Corinthians: controllo incompleto, nessuna notizia datata. Candidati valutati e non ammessi: Chivas-Cruz Azul (finale, 13/12 ore 20:07 Messico, assenze non da difesa decimata); Fluminense (11/12, pagamento degli stipendi di novembre: problema in via di chiusura, non segnalato); Csíkszereda (4/12, fonte unica, fuori finestra); Atletico Tucuman (sueldos, fonte non datata); Qatar (11/12, cambio di allenatore della nazionale, non un club); una notizia cinese del 11/12 su dimissioni di un allenatore con club non identificato. Chelsea-Man City: formazione non confermata da fonte datata, resta da verificare.",
-  "osservazione_14_12_mattina": "14/12 mattina (lunedi): giro completo con 17 agenti (2 squadre in lista, 10 gruppi A, 3 binario B, 2 recupero), circa 114 WebSearch. Nessun candidato ammesso. Zamalek-Al Masry verificata. Candidati valutati e non ammessi: Sparta Praga (esonero dell'allenatore, notizia del 25/11, fonte unica, nessuna conferma negli ultimi 7 giorni); Degerfors IF (esonero del tecnico 2/12, fonte unica, nuovo allenatore non annunciato); Bayern (Kimmich squalificato, una sola assenza, fonte unica: non e' difesa decimata); AC Bellinzona (licenza revocata, articoli senza data leggibile); Jeonbuk (addio dell'allenatore a fine stagione, 8/12: non e' un problema di squadra)."
+  "osservazione_14_12_mattina": "14/12 mattina (lunedi): giro completo con 17 agenti (2 squadre in lista, 10 gruppi A, 3 binario B, 2 recupero), circa 114 WebSearch. Nessun candidato ammesso. Zamalek-Al Masry verificata. Candidati valutati e non ammessi: Sparta Praga (esonero dell'allenatore, notizia del 25/11, fonte unica, nessuna conferma negli ultimi 7 giorni); Degerfors IF (esonero del tecnico 2/12, fonte unica, nuovo allenatore non annunciato); Bayern (Kimmich squalificato, una sola assenza, fonte unica: non e' difesa decimata); AC Bellinzona (licenza revocata, articoli senza data leggibile); Jeonbuk (addio dell'allenatore a fine stagione, 8/12: non e' un problema di squadra).",
+  "osservazione_14_12_pomeriggio": "14/12 pomeriggio (lunedi): 20 sottoagenti di ricerca (gruppi da_recuperare, Asia-Oceania, Africa-Medio Oriente, Americhe, Europa di stasera e domani, club della lista) più una verifica di Zamalek e Corinthians, 142 WebSearch in tutto, nessuna bloccata per budget. Nessuna squadra ammessa. Candidati valutati e non ammessi per fonte unica o notizia senza conferma negli ultimi 7 giorni: Persebaya Surabaya (esonero dell'allenatore 6/12, cnnindonesia), Pisa (esonero di Bianco 9/12, TMW), Virtus Entella (esonero di Chiappella 11/12, TMW), Atlético Tucumán (stipendi, contextotucuman 5/12, nessuna conferma dopo il 5/12), Pakhtakor (stipendi 3/12), Llaneros (stipendi 25/11), Warri Wolves (esonero 2/12, non un problema di stipendi), Le Havre (misure DNCG 8/12 da riassunto, data da confermare). Partite di stasera e domani: nessuna con fonte datata trovata; 'partite' resta vuoto. Nessun esito da chiudere."
 }
