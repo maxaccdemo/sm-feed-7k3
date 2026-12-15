@@ -1,7 +1,7 @@
 {
   "versione": 3,
-  "aggiornato": "2026-12-14T16:07:00+01:00",
-  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 14/12 mattina: nessuna squadra nuova ne' tolta. Zamalek-Al Masry (9/12, 1-1) verificata con due fonti datate. Zamalek e Corinthians senza notizie nuove nelle ultime 72 ore: scendono di un gradino (basso, in calo). Nessuna partita in lista nei prossimi 7 giorni. Pomeriggio 14/12: ricontrollate Zamalek e Corinthians; nessuna squadra nuova né tolta; nessun esito da chiudere (nessuna partita della lista già giocata).",
+  "aggiornato": "2026-12-15T09:17:36+01:00",
+  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 15/12 mattina: nessuna squadra nuova ne' tolta; Zamalek e Corinthians ricontrollati, nessuna notizia nuova nelle ultime 72 ore.",
   "esiti_precedenti": [
     {
       "id_partita": "2026-12-04_mc-alger_zamalek",
@@ -137,63 +137,33 @@
       ],
       "prima_notizia": "2026-11-13",
       "ultima_notizia": "2026-12-06",
-      "controllato_il": "2026-12-14T16:07:00+01:00",
+      "controllato_il": "2026-12-15T09:17:36+01:00",
       "id_flashscore": null,
       "nome_flashscore": null,
       "ricerche_fatte": [
         {
           "tema": "soldi",
-          "query": "Zamalek unpaid salaries players staff December 2026",
-          "lingua": "en",
-          "esito": "vecchia",
-          "url": "https://fr.allafrica.com/stories/202611260407.html",
-          "data_articolo": "2026-11-25",
-          "giro": "mattino"
-        },
-        {
-          "tema": "infortuni",
-          "query": "Zamalek team news injuries suspensions Pyramids 28 December 2026",
+          "query": "Zamalek salaries dues players December 2026",
           "lingua": "en",
           "esito": "nulla",
           "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "الزمالك لاعبين اعتصام تدريب مستحقات متأخرة ديسمبر 2026",
-          "lingua": "ar",
-          "esito": "vecchia",
-          "url": "https://www.alkhaleej.ae/2026-11-24/رياضة/رياضة-عربية/لاعبو-الزمالك-يشكون-المستحقات-المتأخرة-ونقص-أدوات-التدريب",
-          "data_articolo": "2026-11-24",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "Pyramids Zamalek 28 December 2026 kick-off time",
-          "lingua": "en",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
+          "data_articolo": null
         },
         {
           "tema": "soldi",
-          "query": "Zamalek unpaid salaries players protest December 2026",
+          "query": "Zamalek unpaid dues players",
           "lingua": "en",
           "esito": "nulla",
           "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
+          "data_articolo": null
         },
         {
           "tema": "soldi",
           "query": "الزمالك مستحقات اللاعبين ديسمبر 2026",
           "lingua": "ar",
           "esito": "vecchia",
-          "url": "https://www.alkhaleej.ae/2026-11-25/رياضة/رياضة-عربية/نريد-حقوقنا-بيان-من-لاعبي-الزمالك-ضد-إدارة-النادي-بسبب-المستحقات-المتأخرة",
-          "data_articolo": "2026-11-25",
-          "giro": "pomeriggio"
+          "url": "https://www.alkhaleej.ae/2026-11-24/رياضة/رياضة-عربية/لاعبو-الزمالك-يشكون-المستحقات-المتأخرة-ونقص-أدوات-التدريب",
+          "data_articolo": "2026-11-24"
         }
       ]
     },
@@ -221,63 +191,33 @@
       ],
       "prima_notizia": "2026-11-09",
       "ultima_notizia": "2026-12-03",
-      "controllato_il": "2026-12-14T16:07:00+01:00",
+      "controllato_il": "2026-12-15T09:17:36+01:00",
       "id_flashscore": null,
       "nome_flashscore": null,
       "ricerche_fatte": [
         {
           "tema": "soldi",
-          "query": "Corinthians salarios atrasados jogadores pagamento dezembro 2026",
+          "query": "Corinthians salários atrasados dezembro 2026",
           "lingua": "pt",
           "esito": "vecchia",
           "url": "https://www.oliberal.com/esportes/corinthians-paga-comissao-tecnica-e-time-feminino-jogadores-ainda-tem-salarios-atrasados-1.1193578",
-          "data_articolo": "2026-11-12",
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "Corinthians proximo jogo dezembro 2026 Brasileirao ou Copa do Brasil data adversario",
-          "lingua": "pt",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
+          "data_articolo": "2026-11-12"
         },
         {
           "tema": "infortuni",
-          "query": "Corinthians desfalques lesionados suspensos dezembro 2026",
+          "query": "Corinthians desfalques zagueiro lesionado dezembro 2026",
           "lingua": "pt",
           "esito": "nulla",
           "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
+          "data_articolo": null
         },
         {
           "tema": "altro",
-          "query": "Corinthians próximo jogo dezembro 2026 data horário",
+          "query": "Corinthians próximo jogo dezembro 2026 calendário",
           "lingua": "pt",
           "esito": "nulla",
           "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "soldi",
-          "query": "Corinthians salários atrasados jogadores dezembro 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://www.oliberal.com/esportes/jogadores-do-corinthians-cobram-salarios-da-diretoria-em-video-apagado-das-redes-sociais-1.1201065",
-          "data_articolo": "2026-12-03",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "altro",
-          "query": "Corinthians jogo 26 de dezembro 2026 Brasileirão data horário",
-          "lingua": "pt",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
+          "data_articolo": null
         }
       ]
     }
@@ -302,12 +242,12 @@
     }
   ],
   "giro": {
-    "tipo": "pomeriggio",
-    "iniziato": "2026-12-14T16:01:38+01:00",
+    "tipo": "mattino",
+    "iniziato": "2026-12-15T09:11:48+01:00",
     "squadre_controllate": 2,
-    "ricerche_totali": 142,
+    "ricerche_totali": 122,
     "ricerche_bloccate": 0,
-    "limiti": "14/12 pomeriggio: 142 WebSearch in tutto (A1-A4 16, B1-B3 24, C1-C3 24, D1-D4 32, E1-E3 24, F1-F2 16, verifica Zamalek/Corinthians 6), tutte registrate dai sottoagenti. Ogni agente ha usato il proprio tetto; nessuna ricerca rifiutata per budget del turno. Esiti: nessuno da chiudere. Copertura secondo la regola (3 ricerche per paese, una in lingua locale su stampa locale): coperti Brasile (D1), Argentina (D2) e Italia (E1). Tutti gli altri paesi dei gruppi A-F sono in da_recuperare: con 1-2 ricerche di gruppo per paese non raggiungono la soglia. Ricerche per singolo club solo a campione (F1-F2): non verificati la maggior parte dei 28 club di lista. Nessuna partita di 14-15/12 verificata da fonte datata."
+    "limiti": "15/12 mattina: 122 WebSearch dichiarate dai sottoagenti (A1-A10 e B1-B2 a 8 ciascuno = 96; B3 8; recupero nordico 12; verifica Zamalek e Corinthians 6). Nessuna ricerca bloccata, nessun budget esaurito prima della fine. Nessuna partita in 'partite': esiti non applicabili. Nessun candidato nuovo ammesso: tutte le notizie datate trovate sono fuori finestra o senza conferma dal 2026-12-08. Limiti: ricerche per club a campione; molti club della lista (Inter, Milan, Lazio, Fiorentina, Leverkusen, Stoccarda, Lipsia, Lione, Monaco, Lille, Real Sociedad, Villarreal, Ajax, PSV, Benfica, Porto, Sporting, Al-Hilal, Al-Ahli, Jeonbuk, Kawasaki) non hanno ricerca dedicata. Copertura: Turchia coperta; Norvegia e Svezia coperte; Danimarca, Finlandia, Islanda, Grecia, Romania, Russia, Kazakistan, Croazia, Slovenia, Bosnia, Bulgaria, Ucraina, Ungheria, Cipro, Israele sotto soglia: in da_recuperare."
   },
   "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
   "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
