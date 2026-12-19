@@ -1,7 +1,7 @@
 {
   "versione": 3,
-  "aggiornato": "2026-12-19T09:15:47+01:00",
-  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 19/12 mattina: ammesse Santos e San Lorenzo (stipendi, livello medio, fonte unica ciascuna). Zamalek confermata con notizia del 16/12. Nessuna partita nei prossimi 7 giorni per le squadre in lista.",
+  "aggiornato": "2026-12-19T16:04:24+01:00",
+  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 19/12 pomeriggio: aggiunte Club Athlétique Bizertin (Tunisia), Delfín SC (Ecuador) e Auckland FC (Nuova Zelanda), tutte con fonte unica o di un solo sito, livello medio. Nessuna squadra ricontrollata nel pomeriggio. Nessuna partita verificata nei prossimi 7 giorni per le squadre in lista.",
   "esiti_precedenti": [
     {
       "id_partita": "2026-12-09_zamalek_al-masry",
@@ -249,6 +249,140 @@
       "fonti": [
         "https://442.perfil.com/noticias/futbol/facundo-farias-intimo-a-san-lorenzo-por-una-deuda-de-us100000-y-podria-rescindir-su-contrato.phtml"
       ]
+    },
+    {
+      "id": "bizertin",
+      "squadra": "Club Athlétique Bizertin",
+      "alias": [
+        "CA Bizertin"
+      ],
+      "nome_flashscore": null,
+      "id_flashscore": null,
+      "paese": "Tunisia",
+      "campionato": "Ligue 1 Tunisie",
+      "tipo": "stipendi",
+      "livello": "medio",
+      "stato": "attiva",
+      "problema_in_corso": false,
+      "motivo": "Stipendi non pagati da circa quattro mesi: i giocatori sono tornati a boicottare gli allenamenti (notizia del 14/12, AllAfrica).",
+      "andamento": "19/12 pomeriggio: scoperta con la ricerca di gruppo Nord Africa (notizia del 14/12). Fonte unica, nessuna conferma successiva trovata. Nessuna partita verificata.",
+      "novita": "14/12: giocatori tornati a boicottare gli allenamenti per stipendi arretrati (fonte unica).",
+      "assenze": {
+        "difesa": null,
+        "attacco": null
+      },
+      "da_verificare": "Fonte unica (AllAfrica, 14/12). Prossima partita non trovata nei 7 giorni. Nessuna conferma di pagamento.",
+      "fonti": [
+        "https://fr.allafrica.com/stories/202612140792.html"
+      ],
+      "segnalata_dal": "2026-12-19",
+      "prima_notizia": "2026-12-14",
+      "ultima_notizia": "2026-12-14",
+      "controllato_il": "2026-12-19T16:04:24+01:00",
+      "ricerche_fatte": [
+        {
+          "tema": "soldi",
+          "query": "Tunisie Ligue 1 salaires impayés décembre 2026",
+          "lingua": "francese",
+          "esito": "nuova",
+          "url": "https://fr.allafrica.com/stories/202612140792.html",
+          "data_articolo": "2026-12-14",
+          "giro": "pomeriggio"
+        }
+      ]
+    },
+    {
+      "id": "delfin",
+      "squadra": "Delfín SC",
+      "alias": [
+        "Delfin SC",
+        "Delfín"
+      ],
+      "nome_flashscore": null,
+      "id_flashscore": null,
+      "paese": "Ecuador",
+      "campionato": "LigaPro",
+      "tipo": "stipendi",
+      "livello": "medio",
+      "stato": "attiva",
+      "problema_in_corso": false,
+      "motivo": "Giocatori denunciano tre mesi di stipendi non pagati più dicembre e l'abbandono della dirigenza; chiedono l'intervento della LigaPro (El Comercio).",
+      "andamento": "19/12 pomeriggio: notizia della ricerca di gruppo Sud America. Fonte unica. Le pagine danno date diverse (18/12 El Comercio, 12/12 altre pagine): per questo la data resta 18/12 come da articolo citato.",
+      "novita": "18/12: giocatori denunciano tre mesi di stipendi arretrati e chiedono l'intervento della LigaPro (fonte unica, data incoerente).",
+      "assenze": {
+        "difesa": null,
+        "attacco": null
+      },
+      "da_verificare": "Data della notizia incoerente tra le fonti (12 o 18/12). Fonte unica. Prossima partita non trovata nei 7 giorni.",
+      "fonti": [
+        "https://www.elcomercio.com/deportes/futbol/loor-delfin-jugadores-sueldos-ligapro-procedimiento/"
+      ],
+      "segnalata_dal": "2026-12-19",
+      "prima_notizia": "2026-12-18",
+      "ultima_notizia": "2026-12-18",
+      "controllato_il": "2026-12-19T16:04:24+01:00",
+      "ricerche_fatte": [
+        {
+          "tema": "soldi",
+          "query": "Liga Pro Ecuador jugadores sueldos impagos diciembre 2026",
+          "lingua": "spagnolo",
+          "esito": "nuova",
+          "url": "https://www.elcomercio.com/deportes/futbol/loor-delfin-jugadores-sueldos-ligapro-procedimiento/",
+          "data_articolo": "2026-12-18",
+          "giro": "pomeriggio"
+        }
+      ]
+    },
+    {
+      "id": "auckland-fc",
+      "squadra": "Auckland FC",
+      "alias": [
+        "Auckland FC"
+      ],
+      "nome_flashscore": null,
+      "id_flashscore": null,
+      "paese": "Nuova Zelanda",
+      "campionato": "A-League Men",
+      "tipo": "spogliatoio",
+      "livello": "medio",
+      "stato": "attiva",
+      "problema_in_corso": true,
+      "motivo": "Esonerato l'allenatore Pedro Moreira a due giorni dal derby con il Wellington Phoenix (annuncio tra il 16 e il 17/12, fonti discordanti); Luke Casserly allenatore ad interim; due vittorie in sette giornate con Moreira.",
+      "andamento": "19/12 pomeriggio: articolo del 19/12 conferma la gestione ad interim di Casserly dopo una settimana difficile. Il 18/12 risultano tre centrali indisponibili per il derby (dato di fonte unica, partita e data del derby non verificate).",
+      "novita": "19/12: Casserly ad interim dopo l'esonero di Moreira (friendsoffootballnz).",
+      "assenze": {
+        "difesa": "Pijnaker (stiramento), Calver e Vicelich indisponibili per il derby (articolo del 18/12, fonte unica; data della partita non verificata)",
+        "attacco": null
+      },
+      "da_verificare": "Data del derby con il Wellington Phoenix (19 o 20/12) e relativo risultato non verificati: da controllare prima di ogni uso. Data dell'esonero discordante (16 o 17/12).",
+      "fonti": [
+        "https://www.friendsoffootballnz.com/2026/12/19/casserly-hails-auckland-fcs-response-to-challenging-week-for-club",
+        "https://www.friendsoffootballnz.com/2026/12/18/squads-named-for-mens-a-league-derby-between-phoenix-and-auckland-fc-2/"
+      ],
+      "segnalata_dal": "2026-12-19",
+      "prima_notizia": "2026-12-16",
+      "ultima_notizia": "2026-12-19",
+      "controllato_il": "2026-12-19T16:04:24+01:00",
+      "ricerche_fatte": [
+        {
+          "tema": "panchina",
+          "query": "Auckland FC Pedro Moreira departure head coach",
+          "lingua": "inglese",
+          "esito": "nuova",
+          "url": "https://www.friendsoffootballnz.com/2026/12/19/casserly-hails-auckland-fcs-response-to-challenging-week-for-club",
+          "data_articolo": "2026-12-19",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "infortuni",
+          "query": "Wellington Phoenix Auckland FC derby team news defenders ruled out December 2026",
+          "lingua": "inglese",
+          "esito": "nuova",
+          "url": "https://www.friendsoffootballnz.com/2026/12/18/squads-named-for-mens-a-league-derby-between-phoenix-and-auckland-fc-2/",
+          "data_articolo": "2026-12-18",
+          "giro": "pomeriggio"
+        }
+      ]
     }
   ],
   "partite": [],
@@ -264,12 +398,12 @@
     }
   ],
   "giro": {
-    "tipo": "mattino",
-    "iniziato": "2026-12-19T09:11:51+01:00",
-    "squadre_controllate": 1,
-    "ricerche_totali": 117,
+    "tipo": "pomeriggio",
+    "iniziato": "2026-12-19T16:01:28+01:00",
+    "squadre_controllate": 0,
+    "ricerche_totali": 96,
     "ricerche_bloccate": 0,
-    "limiti": "19/12 mattina (sabato): 117 WebSearch in tutto (tetto 400 non raggiunto), 0 bloccate. Gruppi eseguiti: A1-A10 (10 agenti, 79 ricerche), binario B Sud-Est asiatico e India (8), B Asia orientale (8), B Australia/NZ/Uzbekistan (8), recupero Europa centro-est (11), ricontrollo Zamalek (3). Ammesse: Santos e San Lorenzo, entrambe con fonte unica; nessuna partita verificata nei prossimi 7 giorni. Limiti dichiarati: Santos (2) e San Lorenzo (1) hanno meno di 3 ricerche registrate team-specific, perché la ricerca era di gruppo: non ho aggiunto voci inventate. Copertura incompleta per Sud-Est asiatico, Asia orientale, Oceania/Uzbekistan e Europa centro-orientale (vedi fonti.json, da_recuperare). Candidati non ammessi: Auckland FC (esonero allenatore 17/12, nessuna partita verificata), Napoli (notizia del 7/12), Union Saint-Gilloise (partita del 13/12 già giocata), Elche e Málaga (esoneri 6-10/12, fuori finestra), Ferencváros (fonte unica, nessun problema di stipendi), FK Csíkszereda (4/12, fonte unica), Borussia Dortmund (7/12, nessuna conferma), Chivas Femenil (squadra femminile, esclusa), Corinthians (ultima notizia 6/12, rimossa il 18/12), Paju Frontier (novembre), East Bengal (ottobre), PSBS Biak (maggio), KL City (ottobre), Kelantan TRW e PDRM (gennaio), PFC Beroe (maggio), Croazia e Ungheria (notizie di febbraio/marzo/agosto)."
+    "limiti": "19/12 pomeriggio (sabato): 12 sottoagenti haiku, 8 WebSearch ciascuno, 96 in tutto, 0 bloccate, tetto 400 non raggiunto. Gruppi eseguiti: Sud-Est asiatico e India; Asia orientale; Australia, NZ e Uzbekistan; Nord Africa ed Egitto; Africa subsahariana; Medio Oriente; Brasile, Argentina, Uruguay, Paraguay; Colombia, Ecuador, Perù, Bolivia, Cile, Venezuela; Messico, USA, Canada, Centro America; partite serali Inghilterra, Scozia, Italia; partite serali Spagna, Germania, Francia, Portogallo; Olanda, Belgio, Turchia, Grecia, Est Europa. Ammesse: Club Athlétique Bizertin (stipendi, fonte unica 14/12), Delfín SC (stipendi, fonte unica 18/12, data incoerente), Auckland FC (esonero allenatore, conferma 19/12). Nessuna squadra ricontrollata (le tre del mattino restano con il controllo del mattino). Nessuna partita verificata: i calendari trovati non avevano fonti datate. Copertura incompleta: nessun paese raggiunge la regola dei 3 ricerche per paese, perché ogni gruppo ha coperto più paesi con 8 ricerche in tutto. Restano da recuperare per paese (vedi fonti.json, da_recuperare). Candidati non ammessi per fonte d'opinione o data non verificata: Pohang Steelers e Jeonbuk Hyundai (colonna del 14/12, nessuna data di esonero), allenatore cinese da 下课 (Sina, 18-19/12, non identificato), club argentini indebitati (iProfesional, 17/12, articolo generale senza squadra verificata). Ricerche registrate nelle schede: solo quelle che hanno prodotto le tre nuove squadre, quindi meno di tre per squadra, dichiarato qui."
   },
   "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
   "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
