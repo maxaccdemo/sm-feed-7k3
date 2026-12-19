@@ -1,22 +1,8 @@
 {
   "versione": 3,
-  "aggiornato": "2026-12-18T16:07:19+01:00",
-  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 18/12 mattina: Zamalek confermata con notizia del 16/12 (pagamento promesso entro fine dicembre, nessun pagamento confermato); Corinthians rimossa per silenzio oltre 14 giorni (ultima notizia 3/12). Nessuna squadra nuova. Nessuna partita della lista nei prossimi 7 giorni: Pyramids-Zamalek (27 o 28/12) fuori finestra, non inserita.",
+  "aggiornato": "2026-12-19T09:15:47+01:00",
+  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 19/12 mattina: ammesse Santos e San Lorenzo (stipendi, livello medio, fonte unica ciascuna). Zamalek confermata con notizia del 16/12. Nessuna partita nei prossimi 7 giorni per le squadre in lista.",
   "esiti_precedenti": [
-    {
-      "id_partita": "2026-12-04_mc-alger_zamalek",
-      "data": "2026-12-04T20:00:00+01:00",
-      "partita": "MC Alger – Zamalek",
-      "squadra_segnalata": "Zamalek",
-      "tipo": "stipendi",
-      "avversaria": "MC Alger",
-      "era_favorita": null,
-      "risultato": "1-0 per Zamalek",
-      "gol_avversaria": false,
-      "esito_segnale": "smentito",
-      "commento": "Zamalek 1-0 MC Alger (4/12, Douera, gol di Sherif su rigore al 51'): la segnalata ha vinto, l'avversaria è stata a secco. Confermato da CAF e Foot Africa.",
-      "avversaria_non_perde": false
-    },
     {
       "id_partita": "2026-12-09_zamalek_al-masry",
       "data": "2026-12-09T21:00:00+01:00",
@@ -119,7 +105,7 @@
       "stato": "attiva",
       "problema_in_corso": true,
       "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti. Sanzioni FIFA con blocchi di mercato legati ai debiti.",
-      "andamento": "18/12 mattina: ricontrollo con 3 ricerche. Nuova notizia datata 16/12 (YSScores): il club punta a saldare parte degli arretrati entro fine dicembre, nessun pagamento confermato. Problema aperto con fonte datata degli ultimi 7 giorni, quindi problema_in_corso resta true. Nessuna partita confermata entro il 25/12. Pyramids-Zamalek fuori dalla finestra di 7 giorni (le fonti indicano 27 o 28/12). Ricerca sul calendario in arabo senza risultati datati.",
+      "andamento": "19/12 mattina: ricontrollo con 3 ricerche, nessuna notizia nuova nelle ultime 72 ore. Ultima notizia confermata resta quella del 16/12 (YSScores: il club punta a saldare parte degli arretrati entro fine dicembre, nessun pagamento confermato). Problema aperto. Pyramids-Zamalek fuori dalla finestra di 7 giorni (le fonti indicano 27 o 28/12).",
       "novita": "16/12: articolo sui pagamenti in ritardo ai giocatori; il club dice di fare il possibile per saldare i crediti (scadenza non letta sulla pagina).",
       "assenze": {
         "difesa": null,
@@ -131,64 +117,137 @@
       ],
       "prima_notizia": "2026-11-13",
       "ultima_notizia": "2026-12-16",
-      "controllato_il": "2026-12-18T16:07:19+01:00",
+      "controllato_il": "2026-12-19T09:15:47+01:00",
       "id_flashscore": null,
       "nome_flashscore": null,
       "ricerche_fatte": [
         {
           "tema": "soldi",
-          "query": "Zamalek salaries unpaid players December 2026",
+          "query": "Zamalek unpaid salaries players payments",
           "lingua": "en",
-          "esito": "nuova",
-          "url": "https://www.ysscores.com/en/news/14124965/deadline-for-zamalek-players-overdue-payments",
-          "data_articolo": "2026-12-16",
+          "esito": "vecchia",
+          "url": "https://www.filgoal.com/articles/126314/Unrest-at-Zamalek-as-12-players-file-complaint",
+          "data_articolo": null,
           "giro": "mattino"
         },
         {
           "tema": "infortuni",
-          "query": "Zamalek injuries suspensions squad December 2026",
+          "query": "Zamalek squad injuries suspensions Pyramids",
           "lingua": "en",
           "esito": "vecchia",
           "url": "https://english.ahram.org.eg/News/585404.aspx",
           "data_articolo": null,
           "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "الزمالك مباراة موعد ديسمبر 2026",
-          "lingua": "ar",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "mattino"
-        },
-        {
-          "tema": "altro",
-          "query": "Zamalek next match fixture December 2026",
-          "lingua": "en",
-          "esito": "vecchia",
-          "url": "https://english.ahram.org.eg/News/585404.aspx",
-          "data_articolo": "2026-12-08",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "infortuni",
-          "query": "الزمالك إصابات مباراة",
-          "lingua": "ar",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
         },
         {
           "tema": "soldi",
-          "query": "Zamalek unpaid salaries players payment December 2026",
+          "query": "الزمالك رواتب مستحقات اللاعبين",
+          "lingua": "ar",
+          "esito": "vecchia",
+          "url": "https://www.alkhaleej.ae/2026-11-24/رياضة/رياضة-عربية/لاعبو-الزمالك-يشكون-المستحقات-المتأخرة-ونقص-أدوات-التدريب",
+          "data_articolo": "2026-11-24",
+          "giro": "mattino"
+        },
+        {
+          "tema": "soldi",
+          "query": "Zamalek unpaid salaries players December 2026",
           "lingua": "en",
           "esito": "nuova",
           "url": "https://www.ysscores.com/en/news/14124965/deadline-for-zamalek-players-overdue-payments",
           "data_articolo": "2026-12-16",
           "giro": "pomeriggio"
         }
+      ]
+    },
+    {
+      "id": "santos",
+      "squadra": "Santos",
+      "alias": [
+        "Santos FC"
+      ],
+      "nome_flashscore": null,
+      "id_flashscore": null,
+      "paese": "Brasile",
+      "campionato": "Brasileirão Série A",
+      "tipo": "stipendi",
+      "livello": "medio",
+      "stato": "attiva",
+      "problema_in_corso": true,
+      "motivo": "Stipendi non pagati al plantel: il club non ha ancora versato lo stipendio di novembre (in carteira), il 13º e le ferie di alcuni giocatori; pendenze anche sui direitos de imagem. Il club cerca risorse per saldare entro fine dicembre.",
+      "andamento": "19/12 mattina: controllo di 2 ricerche registrate. Notizia del 17/12/2026 (Tribuna do Sertão, che riprende un giornalista di ge): il club prende misure per quitar i salari arretrati. Nessuna conferma di pagamento trovata. Nessuna partita verificata nei prossimi 7 giorni.",
+      "novita": "17/12: il club cerca risorse per saldare arretrati di novembre, 13º e ferie entro fine dicembre (fonte unica).",
+      "assenze": {
+        "difesa": null,
+        "attacco": null
+      },
+      "da_verificare": "Fonte unica: articolo del 17/12 che riporta un giornalista di ge. Nessuna partita verificata nei prossimi 7 giorni: la squadra è in lista senza partite.",
+      "segnalata_dal": "2026-12-19",
+      "prima_notizia": "2026-12-17",
+      "ultima_notizia": "2026-12-17",
+      "controllato_il": "2026-12-19T09:15:47+01:00",
+      "ricerche_fatte": [
+        {
+          "tema": "soldi",
+          "query": "salários atrasados jogadores dezembro 2026",
+          "lingua": "pt",
+          "esito": "nuova",
+          "url": "https://www.tribunadosertao.com.br/esportes/2026/12/17/1047897-santos-toma-medida-para-quitar-salarios-atrasados-apura-jornalista",
+          "data_articolo": "2026-12-17",
+          "giro": "mattino"
+        },
+        {
+          "tema": "soldi",
+          "query": "Santos atrasa salário elenco dezembro 2026 13º férias",
+          "lingua": "pt",
+          "esito": "nuova",
+          "url": "https://www.tribunadosertao.com.br/esportes/2026/12/17/1047897-santos-toma-medida-para-quitar-salarios-atrasados-apura-jornalista",
+          "data_articolo": "2026-12-17",
+          "giro": "mattino"
+        }
+      ],
+      "fonti": [
+        "https://www.tribunadosertao.com.br/esportes/2026/12/17/1047897-santos-toma-medida-para-quitar-salarios-atrasados-apura-jornalista"
+      ]
+    },
+    {
+      "id": "san-lorenzo",
+      "squadra": "San Lorenzo",
+      "alias": [
+        "San Lorenzo de Almagro"
+      ],
+      "nome_flashscore": null,
+      "id_flashscore": null,
+      "paese": "Argentina",
+      "campionato": "Liga Profesional",
+      "tipo": "stipendi",
+      "livello": "medio",
+      "stato": "attiva",
+      "problema_in_corso": true,
+      "motivo": "Il giocatore Facundo Farías ha intimato il club per un debito di circa US$100.000 di stipendi arretrati, con 48 ore per il pagamento e possibile rescissione del contratto. Il club contesta intimazioni collettive: situazione individuale e non confermata dal club.",
+      "andamento": "19/12 mattina: controllo di 1 ricerca registrata. Notizia del 16/12/2026 (442, Perfil). Nessun pagamento o chiusura del caso trovato. Nessuna partita verificata nei prossimi 7 giorni.",
+      "novita": "16/12: Farías intima il club per circa US$100.000 di arretrati, 48 ore per saldare, minaccia di rescindere.",
+      "assenze": {
+        "difesa": null,
+        "attacco": null
+      },
+      "da_verificare": "Il club nega intimazioni collettive; esito dell'intimazione non noto. Fonte unica datata. Nessuna partita verificata: squadra in lista senza partite.",
+      "segnalata_dal": "2026-12-19",
+      "prima_notizia": "2026-12-16",
+      "ultima_notizia": "2026-12-16",
+      "controllato_il": "2026-12-19T09:15:47+01:00",
+      "ricerche_fatte": [
+        {
+          "tema": "soldi",
+          "query": "Boca River Racing San Lorenzo Independiente salarios atrasados plantel diciembre 2026",
+          "lingua": "es",
+          "esito": "nuova",
+          "url": "https://442.perfil.com/noticias/futbol/facundo-farias-intimo-a-san-lorenzo-por-una-deuda-de-us100000-y-podria-rescindir-su-contrato.phtml",
+          "data_articolo": "2026-12-16",
+          "giro": "mattino"
+        }
+      ],
+      "fonti": [
+        "https://442.perfil.com/noticias/futbol/facundo-farias-intimo-a-san-lorenzo-por-una-deuda-de-us100000-y-podria-rescindir-su-contrato.phtml"
       ]
     }
   ],
@@ -205,12 +264,12 @@
     }
   ],
   "giro": {
-    "tipo": "pomeriggio",
-    "iniziato": "2026-12-18T16:01:42+01:00",
+    "tipo": "mattino",
+    "iniziato": "2026-12-19T09:11:51+01:00",
     "squadre_controllate": 1,
-    "ricerche_totali": 139,
-    "ricerche_bloccate": 1,
-    "limiti": "18/12 pomeriggio: 139 WebSearch in tutto (tetto 400 non raggiunto), 1 bloccata (dominio idnes.cz non accessibile, non budget). Controllata solo Zamalek (3 ricerche; conferma del 16/12). Nessuna partita in calendario per le squadre in lista nei prossimi 7 giorni. Gruppi eseguiti: da_recuperare (Israele, Svizzera, Austria, Repubblica Ceca: 16), Asia e Oceania (3 agenti, 24), Africa e Medio Oriente (3 agenti, 24), Americhe (4 agenti, 32), Europa stasera/domani (3 agenti, 24), lista club (2 agenti, 16). Nessun gruppo saltato per budget. Candidati non inseriti perché il dato non era leggibile o il criterio non era soddisfatto: CA Bizertin (Tunisia, 14/12, allenamenti saltati per stipendi: articolo non letto), Real Madrid (un solo difensore infortunato: sotto soglia), Paju Frontier (notizia del 24/11, vecchia), Stripfing (2. Liga austriaca, senza data), Deportes Santa Cruz (Cile, 7/12, fuori dalla finestra di 7 giorni), Corinthians (rimossa, notizia 3/12 fuori finestra)."
+    "ricerche_totali": 117,
+    "ricerche_bloccate": 0,
+    "limiti": "19/12 mattina (sabato): 117 WebSearch in tutto (tetto 400 non raggiunto), 0 bloccate. Gruppi eseguiti: A1-A10 (10 agenti, 79 ricerche), binario B Sud-Est asiatico e India (8), B Asia orientale (8), B Australia/NZ/Uzbekistan (8), recupero Europa centro-est (11), ricontrollo Zamalek (3). Ammesse: Santos e San Lorenzo, entrambe con fonte unica; nessuna partita verificata nei prossimi 7 giorni. Limiti dichiarati: Santos (2) e San Lorenzo (1) hanno meno di 3 ricerche registrate team-specific, perché la ricerca era di gruppo: non ho aggiunto voci inventate. Copertura incompleta per Sud-Est asiatico, Asia orientale, Oceania/Uzbekistan e Europa centro-orientale (vedi fonti.json, da_recuperare). Candidati non ammessi: Auckland FC (esonero allenatore 17/12, nessuna partita verificata), Napoli (notizia del 7/12), Union Saint-Gilloise (partita del 13/12 già giocata), Elche e Málaga (esoneri 6-10/12, fuori finestra), Ferencváros (fonte unica, nessun problema di stipendi), FK Csíkszereda (4/12, fonte unica), Borussia Dortmund (7/12, nessuna conferma), Chivas Femenil (squadra femminile, esclusa), Corinthians (ultima notizia 6/12, rimossa il 18/12), Paju Frontier (novembre), East Bengal (ottobre), PSBS Biak (maggio), KL City (ottobre), Kelantan TRW e PDRM (gennaio), PFC Beroe (maggio), Croazia e Ungheria (notizie di febbraio/marzo/agosto)."
   },
   "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
   "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
