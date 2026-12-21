@@ -1,6 +1,6 @@
 {
  "versione": 3,
- "aggiornato": "2026-12-21T09:17:26+01:00",
+ "aggiornato": "2026-12-21T16:04:10+01:00",
  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 19/12 pomeriggio: aggiunte Club Athlétique Bizertin (Tunisia), Delfín SC (Ecuador) e Auckland FC (Nuova Zelanda), tutte con fonte unica o di un solo sito, livello medio. Nessuna squadra ricontrollata nel pomeriggio. Nessuna partita verificata nei prossimi 7 giorni per le squadre in lista. Giro del 20/12 pomeriggio: Zamalek–Pyramids inserita (27/12); Santos e Paju FC confermate dal 18/12; nessuna squadra nuova.",
  "esiti_precedenti": [
   {
@@ -106,18 +106,18 @@
    "problema_in_corso": true,
    "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti. Sanzioni FIFA con blocchi di mercato legati ai debiti.",
    "andamento": "20/12 pomeriggio: confermato dal comunicato del 14/12 (YSScores, letto) che Pyramids–Zamalek si gioca domenica 27/12, spostata dal 28/12. Orario non trovato. Nessuna notizia nuova su stipendi nelle ultime 72 ore; l'ultima conferma resta quella del 16/12 (pagamenti in ritardo). | 21/12 mattina: nessuna notizia nuova su stipendi (articoli trovati del 24-25/11 e 8/12). Orario di Pyramids–Zamalek ancora non trovato.",
-   "novita": "16/12: articolo sui pagamenti in ritardo ai giocatori; il club dice di fare il possibile per saldare i crediti (scadenza non letta sulla pagina).",
+   "novita": "21/12 pomeriggio: Pyramids–Zamalek confermata per domenica 27/12 (comunicato del 14/12, YSScores). Orario non trovato. Ultimo articolo sugli stipendi: 16/12 (pagamenti in ritardo).",
    "assenze": {
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Promessa del vicepresidente (6/12) di saldare gran parte dei debiti entro fine dicembre: nessuna conferma datata. Prossima partita non in calendario: fonte dell'8/12 indica Pyramids il 28/12, orario non confermato, fuori finestra di 7 giorni.",
+   "da_verificare": "Orario di Pyramids–Zamalek del 27/12 non trovato (nell'elenco partite l'ora è un segnaposto). Promessa del vicepresidente (6/12) di saldare gran parte dei debiti entro fine dicembre: nessuna conferma datata.",
    "fonti": [
     "https://www.ysscores.com/en/news/14124965/deadline-for-zamalek-players-overdue-payments"
    ],
    "prima_notizia": "2026-11-13",
    "ultima_notizia": "2026-12-16",
-   "controllato_il": "2026-12-21T09:17:26+01:00",
+   "controllato_il": "2026-12-21T16:04:10+01:00",
    "id_flashscore": null,
    "nome_flashscore": null,
    "ricerche_fatte": [
@@ -144,6 +144,33 @@
      "esito": "vecchia",
      "url": "https://english.ahram.org.eg/News/585404.aspx",
      "data_articolo": "2026-12-08"
+    },
+    {
+     "tema": "soldi",
+     "query": "Zamalek salaries December 2026",
+     "lingua": "en",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "altro",
+     "query": "Pyramids FC Zamalek kick-off 27 December 2026",
+     "lingua": "en",
+     "esito": "vecchia",
+     "url": "https://www.ysscores.com/en/news/14123013/officially-change-of-date-for-zamalek-vs-pyramids-in-egyptian-league",
+     "data_articolo": "2026-12-14",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "soldi",
+     "query": "الزمالك رواتب المستحقات المتأخرة ديسمبر 2026",
+     "lingua": "ar",
+     "esito": "vecchia",
+     "url": "https://www.alkhaleej.ae/2026-11-24/رياضة/رياضة-عربية/لاعبو-الزمالك-يشكون-المستحقات-المتأخرة-ونقص-أدوات-التدريب",
+     "data_articolo": "2026-11-24",
+     "giro": "pomeriggio"
     }
    ],
    "verif": "Orario di Pyramids–Zamalek (27/12) da confermare. Promessa del vicepresidente (6/12) di saldare gran parte dei debiti entro fine dicembre: nessuna conferma datata."
@@ -169,11 +196,11 @@
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Fonte unica: articolo del 17/12 che riporta un giornalista di ge. Nessuna partita verificata nei prossimi 7 giorni: la squadra è in lista senza partite.",
+   "da_verificare": "Fonte unica per i ritardi (Tribuna do Sertão, 17-18/12). Nessuna partita trovata nei prossimi 7 giorni: squadra in lista senza partite.",
    "segnalata_dal": "2026-12-19",
    "prima_notizia": "2026-12-17",
    "ultima_notizia": "2026-12-18",
-   "controllato_il": "2026-12-21T09:17:26+01:00",
+   "controllato_il": "2026-12-21T16:04:10+01:00",
    "ricerche_fatte": [
     {
      "tema": "soldi",
@@ -198,6 +225,33 @@
      "esito": "vecchia",
      "url": "https://www.tribunadosertao.com.br/esportes/2026/12/17/1047897-santos-toma-medida-para-quitar-salarios-atrasados-apura-jornalista",
      "data_articolo": "2026-12-17"
+    },
+    {
+     "tema": "soldi",
+     "query": "Santos salários atrasados dezembro 2026",
+     "lingua": "pt",
+     "esito": "vecchia",
+     "url": "https://www.tribunadosertao.com.br/esportes/2026/12/17/1047897-santos-toma-medida-para-quitar-salarios-atrasados-apura-jornalista",
+     "data_articolo": "2026-12-17",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "altro",
+     "query": "Santos próximo jogo dezembro 2026",
+     "lingua": "pt",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "soldi",
+     "query": "Santos pagamento salários 13º elenco quitado dezembro 2026",
+     "lingua": "pt",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
     }
    ],
    "fonti": [
@@ -227,11 +281,11 @@
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Il club nega intimazioni collettive; esito dell'intimazione non noto. Fonte unica datata. Nessuna partita verificata: squadra in lista senza partite.",
+   "da_verificare": "Esito dell'intimazione di Farías non noto (nessun articolo datato dopo il 16/12). Club: nessuna intimazione collettiva. Nessuna partita trovata nei 7 giorni.",
    "segnalata_dal": "2026-12-19",
    "prima_notizia": "2026-12-16",
    "ultima_notizia": "2026-12-16",
-   "controllato_il": "2026-12-21T09:17:26+01:00",
+   "controllato_il": "2026-12-21T16:04:10+01:00",
    "ricerche_fatte": [
     {
      "tema": "soldi",
@@ -256,6 +310,33 @@
      "esito": "vecchia",
      "url": "https://www.sitioandino.com.ar/andino-sports/maxima-tension-san-lorenzo-un-enorme-conflicto-sacude-la-institucion-n5689261",
      "data_articolo": "2026-08-05"
+    },
+    {
+     "tema": "soldi",
+     "query": "San Lorenzo Facundo Farías intimación 48 horas US$100.000 sueldos",
+     "lingua": "es",
+     "esito": "vecchia",
+     "url": "https://442.perfil.com/noticias/futbol/facundo-farias-intimo-a-san-lorenzo-por-una-deuda-de-us100000-y-podria-rescindir-su-contrato.phtml",
+     "data_articolo": "2026-12-16",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "soldi",
+     "query": "Facundo Farías San Lorenzo pago deuda rescisión diciembre 2026",
+     "lingua": "es",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "altro",
+     "query": "San Lorenzo próximo partido Liga Profesional fecha horario diciembre 2026",
+     "lingua": "es",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
     }
    ],
    "fonti": [
@@ -284,14 +365,14 @@
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Fonte unica (AllAfrica, 14/12). Prossima partita non trovata nei 7 giorni. Nessuna conferma di pagamento.",
+   "da_verificare": "Fonte unica (AllAfrica/La Presse, 14/12). Prossima partita non trovata nei 7 giorni. Nessuna conferma di pagamento.",
    "fonti": [
     "https://fr.allafrica.com/stories/202612140792.html"
    ],
    "segnalata_dal": "2026-12-19",
    "prima_notizia": "2026-12-14",
    "ultima_notizia": "2026-12-14",
-   "controllato_il": "2026-12-21T09:17:26+01:00",
+   "controllato_il": "2026-12-21T16:04:10+01:00",
    "ricerche_fatte": [
     {
      "tema": "soldi",
@@ -316,6 +397,33 @@
      "esito": "vecchia",
      "url": "https://www.lapresse.tn/2026/12/14/club-athletique-bizertin-nouvelle-greve-des-entrainements-pour-reclamer-les-salaires-impayes/",
      "data_articolo": "2026-12-14"
+    },
+    {
+     "tema": "soldi",
+     "query": "Club Athlétique Bizertin salaires impayés joueurs boycott entraînement",
+     "lingua": "fr",
+     "esito": "vecchia",
+     "url": "https://fr.allafrica.com/stories/202612140792.html",
+     "data_articolo": "2026-12-14",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "altro",
+     "query": "Club Athlétique Bizertin match Ligue 1 décembre 2026 programme",
+     "lingua": "fr",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "soldi",
+     "query": "CAB Bizertin salaires impayés joueurs décembre 2026 paiement grève",
+     "lingua": "fr",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
     }
    ],
    "verif": "Fonte unica datata (14/12). Prossima partita non trovata nei 7 giorni. Nessuna conferma di pagamento."
@@ -342,7 +450,7 @@
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Stato attuale dei pagamenti e risposta della LigaPro: nessuna fonte datata dopo l'11/12.",
+   "da_verificare": "Stato attuale dei pagamenti e risposta della LigaPro: nessuna fonte datata dopo l'11/12. Se entro il 25/12 non arriva una notizia nuova, va tolta.",
    "fonti": [
     "https://www.primicias.ec/deportes/ligapro/delfin/jugadores-comunicado-problemas-economicos-crisis-manta-deudas-ariel-grazziani-139281/",
     "https://www.elcomercio.com/deportes/futbol/loor-delfin-jugadores-sueldos-ligapro-procedimiento/"
@@ -350,7 +458,7 @@
    "segnalata_dal": "2026-12-19",
    "prima_notizia": "2026-12-11",
    "ultima_notizia": "2026-12-11",
-   "controllato_il": "2026-12-21T09:17:26+01:00",
+   "controllato_il": "2026-12-21T16:04:10+01:00",
    "ricerche_fatte": [
     {
      "tema": "soldi",
@@ -375,6 +483,33 @@
      "esito": "vecchia",
      "url": "https://www.eldiario.ec/centro/delfin-enfrenta-reclamos-salariales-en-medio-de-crisis-institucional-27032026/",
      "data_articolo": "2026-03-27"
+    },
+    {
+     "tema": "soldi",
+     "query": "Delfín SC sueldos impagos LigaPro diciembre 2026",
+     "lingua": "es",
+     "esito": "vecchia",
+     "url": "https://www.primicias.ec/deportes/ligapro/delfin/jugadores-comunicado-problemas-economicos-crisis-manta-deudas-ariel-grazziani-139281/",
+     "data_articolo": "2026-12-11",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "soldi",
+     "query": "Delfín SC LigaPro jugadores sueldos Graziani Loor pago diciembre 2026",
+     "lingua": "es",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "altro",
+     "query": "Delfín próximo partido LigaPro fecha hora diciembre 2026",
+     "lingua": "es",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
     }
    ]
   },
@@ -399,7 +534,7 @@
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Data del derby con il Wellington Phoenix (19 o 20/12) e relativo risultato non verificati: da controllare prima di ogni uso. Data dell'esonero discordante (16 o 17/12).",
+   "da_verificare": "Risultato del derby con Wellington Phoenix (19 o 20/12) non trovato in fonti datate. Prossima partita dopo il derby non trovata. Successore di Moreira non nominato nelle fonti datate.",
    "fonti": [
     "https://www.1news.co.nz/2026/12/17/auckland-fc-fire-head-coach-days-out-from-nz-derby/",
     "https://www.friendsoffootballnz.com/2026/12/19/casserly-hails-auckland-fcs-response-to-challenging-week-for-club",
@@ -408,7 +543,7 @@
    "segnalata_dal": "2026-12-19",
    "prima_notizia": "2026-12-16",
    "ultima_notizia": "2026-12-19",
-   "controllato_il": "2026-12-21T09:17:26+01:00",
+   "controllato_il": "2026-12-21T16:04:10+01:00",
    "ricerche_fatte": [
     {
      "tema": "panchina",
@@ -433,6 +568,33 @@
      "esito": "vecchia",
      "url": "https://www.1news.co.nz/2026/04/10/auckland-fcs-double-dream-tested-by-mounting-injury-toll",
      "data_articolo": "2026-04-10"
+    },
+    {
+     "tema": "altro",
+     "query": "Wellington Phoenix Auckland FC derby result December 2026",
+     "lingua": "en",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "panchina",
+     "query": "Auckland FC Pedro Moreira sacked Luke Casserly interim coach",
+     "lingua": "en",
+     "esito": "vecchia",
+     "url": "https://www.1news.co.nz/2026/12/17/auckland-fc-fire-head-coach-days-out-from-nz-derby/",
+     "data_articolo": "2026-12-17",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "altro",
+     "query": "A-League Auckland FC next fixture after Wellington Phoenix derby",
+     "lingua": "en",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
     }
    ],
    "allenatore_esonerato": null,
@@ -457,11 +619,11 @@
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Data della protesta, partita casalinga e prossima partita non confermate.",
+   "da_verificare": "Richiesta di prestito da parte del club non confermata; nessun pagamento datato. Prossima partita non trovata. Data della protesta non confermata.",
    "segnalata_dal": "2026-12-20",
    "prima_notizia": "2026-12-18",
    "ultima_notizia": "2026-12-18",
-   "controllato_il": "2026-12-21T09:17:26+01:00",
+   "controllato_il": "2026-12-21T16:04:10+01:00",
    "problema_in_corso": true,
    "ricerche_fatte": [
     {
@@ -487,6 +649,33 @@
      "esito": "nuova",
      "url": "https://www.starnewskorea.com/en/sports/2026/12/18/2026121817412862331",
      "data_articolo": "2026-12-18"
+    },
+    {
+     "tema": "soldi",
+     "query": "파주 시민구단 임금 체불 K리그2 연맹 대여",
+     "lingua": "ko",
+     "esito": "vecchia",
+     "url": "https://www.xportsnews.com/article/2219635",
+     "data_articolo": "2026-12-14",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "soldi",
+     "query": "Paju FC salary unpaid K League 2 loan December 2026",
+     "lingua": "en",
+     "esito": "vecchia",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900190",
+     "data_articolo": "2026-12-18",
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "altro",
+     "query": "파주프런티어FC 다음 경기 일정 12월 연맹 대여 요청 임금",
+     "lingua": "ko",
+     "esito": "nulla",
+     "url": "",
+     "data_articolo": "",
+     "giro": "pomeriggio"
     }
    ],
    "fonti": [
@@ -526,12 +715,12 @@
   }
  ],
  "giro": {
-  "tipo": "mattino",
-  "iniziato": "2026-12-21T09:11:56+01:00",
+  "tipo": "pomeriggio",
+  "iniziato": "2026-12-21T16:01:33+01:00",
   "squadre_controllate": 7,
-  "ricerche_totali": 116,
-  "ricerche_bloccate": 1,
-  "limiti": "21/12 mattina (lunedì): 21 sottoagenti haiku, 116 WebSearch dichiarate dai sottoagenti (tetto 380, non raggiunto). 1 bloccata (ricerca in arabo su stampa egiziana per Zamalek non eseguita). Nessun rifiuto per budget. Il gruppo A10 ha dichiarato 7 ricerche contro un tetto di 6. Nessuna squadra nuova: candidati esaminati e non ammessi (Athletic Club: un solo difensore fuori; Napoli, Inter, Fiorentina: notizie fuori finestra o senza data). Coperti oggi: binario B lunedì (Norvegia, Svezia, Danimarca, Finlandia, Islanda; Svizzera, Austria, Germania 2 e 3; Polonia, Rep. Ceca, Slovacchia). Gruppi A coperti con ricerche larghe di 6 ciascuno, profondità limitata. Da recuperare: Venezuela, Championship, Libia e Tunisia L2 sono stati coperti; restano in da_recuperare Inghilterra minori, Italia B/C, Spagna 2, Francia L2, Olanda e Belgio 2, Uruguay, Paraguay, Iran/Iraq/Giordania, Africa subsahariana, Sud-Est asiatico, Cina/Giappone/Hong Kong."
+  "ricerche_totali": 53,
+  "ricerche_bloccate": 0,
+  "limiti": "21/12 pomeriggio (lunedì): 11 sottoagenti haiku, circa 53 WebSearch dichiarate dai sottoagenti (tetto 380, non raggiunto), 0 bloccate, nessun rifiuto per budget. Squadre ricontrollate: 21 ricerche (3 ciascuna). Coverage da_recuperare: 32 ricerche in 4 gruppi larghi (non per singolo paese, quindi nessun paese passa a coperto con la regola dei 3 per paese): nessun candidato datato. Non coperti oggi in modo completo: Inghilterra minori, Italia B/C, Spagna 2, Francia L2, Olanda e Belgio 2, Uruguay, Paraguay, Iran/Iraq/Giordania, Africa subsahariana, Sud-Est asiatico, Cina/Giappone/Hong Kong. Nessuna partita europea di stasera o domani nel gruppo e: non cercata per budget (gruppo e non eseguito, da fare nel prossimo giro). Gruppi Americhe e Asia-Oceania non eseguiti: vanno in da_recuperare."
  },
  "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
  "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
@@ -557,5 +746,6 @@
  "osservazione_17_12_pomeriggio": "17/12 pomeriggio (giovedì): 7 sottoagenti haiku (Asia-Oceania, Africa-Medio Oriente, Sud America, Nord e Centro America, Europa occidentale A e B, Balcani ed Est) con 8 WebSearch ciascuno più 7 ricerche di ricontrollo (Zamalek 4, Corinthians 3). Nessuna squadra ammessa. Candidati valutati e non ammessi: Delfín SC (stipendi, articolo senza data leggibile, partita non verificata); Mohammedan Sporting (ritiro dall'IFL per stipendi, fonte unica, nessuna partita); PSBS Biak (stipendi, 4/12, fuori finestra 7 giorni); Municipal Liberia, Victoria, Juticalpa (vicende legali di settembre/agosto, nessun problema salariale datato); USL (trattativa contrattuale, non stipendi non pagati); Wisła Kraków, Vojvodina, NK Šibenik, UTA Arad, Górnik Zabrze (date non leggibili, fonte unica); Jeonbuk (cambio allenatore consensuale, non un problema). Nessun gruppo bloccato per budget. Copertura parziale: vedi fonti.json, da_recuperare.",
  "osservazione_18_12_mattina": "18/12 mattina (venerdì): 120 WebSearch in tutto, nessuna bloccata. Binario A (10 gruppi), binario B (Egitto/Maghreb, Africa subsahariana, Arabia/Golfo/Iraq) e recupero (Bosnia, Russia, Kazakistan, Cipro). Candidati valutati e non ammessi: Club Athlétique Bizertin (Tunisia, stipendi e sciopero degli allenamenti; notizia del 14/12 fuori dalla finestra di 72 ore, problema originale del 27/10 oltre i 21 giorni); Bayern (portiere titolare fuori, fonti 3-11/12); Galatasaray (Osimhen, fonte 11/12); Napoli (Allegri, fonte 10/12); Al-Shabab, Al-Quwa Al-Jawiya, Al-Talaba, Al-Minaa (fonti fuori finestra).",
  "osservazione_18_12_pomeriggio": "Giro pomeriggio: 139 ricerche in 20 sottoagenti. Confermata Zamalek (stipendi, alto). Nessuna partita in calendario nei prossimi 7 giorni per le squadre in lista, quindi la pagina non mostra partite nuove.",
- "osservazione_20_12_pomeriggio": "Giro pomeriggio: 24 sottoagenti haiku, 157 WebSearch. Inserita Pyramids–Zamalek (27/12, orario da confermare). Santos e Paju FC confermate con notizie del 18/12. Nessuna squadra nuova: Mohammedan SC (30/11, nessuna conferma in 7 giorni), Pakhtakor (03/12, nessuna conferma in 7 giorni), Treasure Beach (16/12, dettagli stipendi assenti) non ammesse."
+ "osservazione_20_12_pomeriggio": "Giro pomeriggio: 24 sottoagenti haiku, 157 WebSearch. Inserita Pyramids–Zamalek (27/12, orario da confermare). Santos e Paju FC confermate con notizie del 18/12. Nessuna squadra nuova: Mohammedan SC (30/11, nessuna conferma in 7 giorni), Pakhtakor (03/12, nessuna conferma in 7 giorni), Treasure Beach (16/12, dettagli stipendi assenti) non ammesse.",
+ "osservazione_21_12_pomeriggio": "21/12 pomeriggio: 7 squadre ricontrollate (Zamalek, Auckland FC, Santos, San Lorenzo, Bizertin, Paju FC, Delfín), nessuna con partita nelle 36 ore. Zamalek: Pyramids–Zamalek del 27/12 confermata, orario ancora da trovare. Auckland: esonero confermato dal 17/12, derby e successore non trovati. Nessuna novità datata oltre il 18/12 per le altre. Nessuna squadra nuova, nessuna tolta. Coverage largo di 11 paesi/gruppi (Italia B/C, Spagna 2, Uruguay, Paraguay, Francia L2, Olanda, Belgio 2, Africa subsahariana, Iran/Iraq/Giordania, Sud-Est asiatico, Cina/Giappone/Hong Kong): nessun candidato datato."
 }
