@@ -1,7 +1,7 @@
 {
   "versione": 3,
-  "aggiornato": "2026-12-22T16:07:58+01:00",
-  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 22/12 pomeriggio: Auckland FC tolta (il derby del 19/12 è stato vinto dal tecnico ad interim Casserly); Santos e Paju FC confermate da fonti del 19/12; nessuna squadra nuova ammessa. Nessuna partita trovata nei prossimi 7 giorni per le squadre in lista, salvo Pyramids–Zamalek del 27/12 (orario da confermare).",
+  "aggiornato": "2026-12-23T16:05:29+01:00",
+  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dal 25/10 ora solare (+01:00). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 23/12 pomeriggio: riammessa Corinthians (notizia del 22/12); nuove Ipswich Town e Arca Çorum FK (spogliatoio, notizie del 21/12 e 16/12); Zamalek, Santos, Paju FC, Bizertin e Delfín ricontrollate senza novità decisive. Nessuna partita trovata nei prossimi 7 giorni per le squadre in lista, salvo Pyramids–Zamalek del 27/12 (orario da confermare).",
   "esiti_precedenti": [
     {
       "id_partita": "2026-12-09_zamalek_al-masry",
@@ -105,7 +105,7 @@
       "stato": "attiva",
       "problema_in_corso": true,
       "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti. Sanzioni FIFA con blocchi di mercato legati ai debiti.",
-      "andamento": "22/12 pomeriggio: nessuna novità sugli stipendi dopo il 16/12 (YSScores). Pyramids–Zamalek del 27/12 confermata come data (comunicato del 14/12), orario ancora non trovato. Blocco di mercato FIFA e dubbi su Banza ed El-Saed (fonti del 3/12): non riconfermati, quindi assenze non indicate. Promessa di saldare i debiti entro fine dicembre: nessuna conferma datata.",
+      "andamento": "23/12 pomeriggio: nessuna novità sugli stipendi dopo il 16/12. Il comunicato del 14/12 conferma Pyramids–Zamalek per domenica 27/12; orario non trovato. Blocco di mercato FIFA e assenze non riconfermati.",
       "novita": "21/12 pomeriggio: Pyramids–Zamalek confermata per domenica 27/12 (comunicato del 14/12, YSScores). Orario non trovato. Ultimo articolo sugli stipendi: 16/12 (pagamenti in ritardo).",
       "assenze": {
         "difesa": null,
@@ -117,38 +117,37 @@
       ],
       "prima_notizia": "2026-11-13",
       "ultima_notizia": "2026-12-16",
-      "controllato_il": "2026-12-22T16:07:58+01:00",
+      "controllato_il": "2026-12-23T16:05:29+01:00",
       "id_flashscore": null,
       "nome_flashscore": null,
       "ricerche_fatte": [
         {
           "tema": "soldi",
-          "query": "الزمالك مستحقات اللاعبين رواتب",
+          "query": "الزمالك مستحقات اللاعبين ديسمبر 2026",
           "lingua": "ar",
           "esito": "vecchia",
-          "url": "https://www.alkhaleej.ae/2026-11-24/رياضة/رياضة-عربية/لاعبو-الزمالك-يشكون-المستحقات-المتأخرة-ونقص-أدوات-التدريب",
-          "data_articolo": "2026-11-24"
+          "url": "https://www.ysscores.com/en/news/14115019/hisham-nasr-by-the-end-of-december-we-will-solve-a-large-part-of-the-dues-crisis",
+          "data_articolo": "2026-12-06"
         },
         {
           "tema": "infortuni",
-          "query": "Zamalek injuries suspensions Pyramids",
-          "lingua": "en",
-          "esito": "vecchia",
-          "url": "https://english.ahram.org.eg/News/585404.aspx",
-          "data_articolo": "2026-12-08"
-        },
-        {
-          "tema": "soldi",
-          "query": "Zamalek salaries December 2026",
+          "query": "Pyramids FC vs Zamalek 27 December 2026 kickoff time injuries suspensions",
           "lingua": "en",
           "esito": "nulla",
-          "url": "",
-          "data_articolo": "",
-          "giro": "pomeriggio"
+          "url": null,
+          "data_articolo": null
         },
         {
           "tema": "altro",
-          "query": "Pyramids FC Zamalek 27 December 2026 kick-off time",
+          "query": "Zamalek news Ahram Youm7 December 2026 players salaries crisis",
+          "lingua": "en",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null
+        },
+        {
+          "tema": "altro",
+          "query": "Pyramids FC Zamalek 27 December 2026 kick-off",
           "lingua": "inglese",
           "esito": "vecchia",
           "url": "https://www.ysscores.com/en/news/14123013/officially-change-of-date-for-zamalek-vs-pyramids-in-egyptian-league",
@@ -157,20 +156,20 @@
         },
         {
           "tema": "soldi",
-          "query": "الزمالك مستحقات اللاعبين ديسمبر 2026",
-          "lingua": "arabo",
+          "query": "Zamalek salaries unpaid December 2026",
+          "lingua": "inglese",
           "esito": "vecchia",
-          "url": "https://www.alkhaleej.ae/2026-11-24/رياضة/رياضة-عربية/لاعبو-الزمالك-يشكون-المستحقات-المتأخرة-ونقص-أدوات-التدريب",
-          "data_articolo": "2026-11-24",
+          "url": "https://www.ysscores.com/en/news/14112525/zamalek-players-expected-to-take-official-step-to-demand-their-dues",
+          "data_articolo": "2026-12-03",
           "giro": "pomeriggio"
         },
         {
           "tema": "infortuni",
-          "query": "Zamalek injuries squad December 2026",
+          "query": "Zamalek injuries suspensions Pyramids FC match team news",
           "lingua": "inglese",
-          "esito": "vecchia",
-          "url": "https://english.ahram.org.eg/News/586196.aspx",
-          "data_articolo": "2026-12-18",
+          "esito": "nulla",
+          "url": "https://english.ahram.org.eg/News/585404.aspx",
+          "data_articolo": null,
           "giro": "pomeriggio"
         }
       ],
@@ -191,7 +190,7 @@
       "stato": "attiva",
       "problema_in_corso": true,
       "motivo": "Stipendi non pagati al plantel: il club non ha ancora versato lo stipendio di novembre (in carteira), il 13º e le ferie di alcuni giocatori; pendenze anche sui direitos de imagem. Il club cerca risorse per saldare entro fine dicembre.",
-      "andamento": "22/12 pomeriggio: O Liberal del 19/12 conferma il ritardo di stipendi e 13º dei giocatori; nessun pagamento datato né comunicato del club. Squadra in ferie con ripresa degli allenamenti il 2 gennaio (data dell'articolo non leggibile). Nessuna partita trovata nei prossimi 7 giorni: l'ultima ufficiale è del 2/12 contro il Botafogo.",
+      "andamento": "23/12 pomeriggio: Tribuna do Sertão (18/12) conferma il ritardo dello stipendio di dicembre e del 13º, senza data di pagamento. Nessuna partita trovata nei prossimi 7 giorni: la squadra è in ferie fino al 2 gennaio.",
       "novita": "19/12: Santos ritarda stipendi e 13º dei giocatori mentre rinnova Neymar (O Liberal, 19/12; già riportato da Tribuna do Sertão il 17/12).",
       "assenze": {
         "difesa": null,
@@ -201,11 +200,19 @@
       "segnalata_dal": "2026-12-19",
       "prima_notizia": "2026-12-17",
       "ultima_notizia": "2026-12-19",
-      "controllato_il": "2026-12-22T16:07:58+01:00",
+      "controllato_il": "2026-12-23T16:05:29+01:00",
       "ricerche_fatte": [
         {
-          "tema": "altro",
-          "query": "Santos próximo jogo Brasileirão dezembro 2026 desfalques",
+          "tema": "soldi",
+          "query": "Santos salários atrasados dezembro 2026",
+          "lingua": "pt",
+          "esito": "vecchia",
+          "url": "https://www.oliberal.com/esportes/em-meio-a-renovacoes-de-neymar-e-vingadores-santos-atrasa-salarios-e-13-de-jogadores-1.1205628",
+          "data_articolo": "2026-12-19"
+        },
+        {
+          "tema": "infortuni",
+          "query": "Santos elenco desfalques próximo jogo dezembro 2026",
           "lingua": "pt",
           "esito": "nulla",
           "url": null,
@@ -213,33 +220,15 @@
         },
         {
           "tema": "soldi",
-          "query": "Santos atraso salários Neymar dezembro",
+          "query": "Santos FC férias jogadores 2 de janeiro salários A Tribuna Diário do Litoral",
           "lingua": "pt",
           "esito": "vecchia",
           "url": "https://www.tribunadosertao.com.br/esportes/2026/12/17/1047897-santos-toma-medida-para-quitar-salarios-atrasados-apura-jornalista",
           "data_articolo": "2026-12-17"
         },
         {
-          "tema": "soldi",
-          "query": "Santos salários atrasados dezembro 2026",
-          "lingua": "pt",
-          "esito": "vecchia",
-          "url": "https://www.tribunadosertao.com.br/esportes/2026/12/17/1047897-santos-toma-medida-para-quitar-salarios-atrasados-apura-jornalista",
-          "data_articolo": "2026-12-17",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "soldi",
-          "query": "Santos salários atrasados dezembro 2026",
-          "lingua": "portoghese",
-          "esito": "nuova",
-          "url": "https://www.oliberal.com/esportes/em-meio-a-renovacoes-de-neymar-e-vingadores-santos-atrasa-salarios-e-13-de-jogadores-1.1205628",
-          "data_articolo": "2026-12-19",
-          "giro": "pomeriggio"
-        },
-        {
           "tema": "altro",
-          "query": "Santos próximo jogo dezembro 2026",
+          "query": "Corinthians Santos Goiás próximo jogo dezembro 2026 tabela data horário",
           "lingua": "portoghese",
           "esito": "nulla",
           "url": null,
@@ -247,16 +236,17 @@
           "giro": "pomeriggio"
         },
         {
-          "tema": "infortuni",
-          "query": "Santos desfalques dezembro 2026",
+          "tema": "soldi",
+          "query": "Santos em atraso salários 13º dezembro 2026",
           "lingua": "portoghese",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
+          "esito": "vecchia",
+          "url": "https://www.tribunadosertao.com.br/esportes/2026/12/18/1048521-em-meio-a-renovacoes-de-neymar-e-vingadores-santos-atrasa-salarios-e-13o-de-jogadores",
+          "data_articolo": "2026-12-18",
           "giro": "pomeriggio"
         }
       ],
       "fonti": [
+        "https://www.oliberal.com/esportes/em-meio-a-renovacoes-de-neymar-e-vingadores-santos-atrasa-salarios-e-13-de-jogadores-1.1205628",
         "https://www.oliberal.com/esportes/em-meio-a-renovacoes-de-neymar-e-vingadores-santos-atrasa-salarios-e-13-de-jogadores-1.1205628",
         "https://www.tribunadosertao.com.br/esportes/2026/12/18/1048521-em-meio-a-renovacoes-de-neymar-e-vingadores-santos-atrasa-salarios-e-13o-de-jogadores",
         "https://www.tribunadosertao.com.br/esportes/2026/12/17/1047897-santos-toma-medida-para-quitar-salarios-atrasados-apura-jornalista"
@@ -276,7 +266,7 @@
       "tipo": "stipendi",
       "livello": "medio",
       "stato": "attiva",
-      "problema_in_corso": true,
+      "problema_in_corso": false,
       "motivo": "Il giocatore Facundo Farías ha intimato il club per un debito di circa US$100.000 di stipendi arretrati, con 48 ore per il pagamento e possibile rescissione del contratto. Il club contesta intimazioni collettive: situazione individuale e non confermata dal club.",
       "andamento": "22/12 pomeriggio: nessun esito datato dell'intimazione di Farías (ultima notizia del 16/12, 442/Perfil). Diario Panorama che parla di debito risolto non ha data leggibile e non è usato. Nessuna partita trovata nei prossimi 7 giorni.",
       "novita": "16/12: Farías intima il club per circa US$100.000 di arretrati, 48 ore per saldare, minaccia di rescindere.",
@@ -284,15 +274,23 @@
         "difesa": null,
         "attacco": null
       },
-      "da_verificare": "Esito dell'intimazione di Farías non chiuso: Diario Panorama parla di debito risolto ma senza data leggibile e senza seconda fonte. Nessuna partita trovata nei 7 giorni.",
+      "da_verificare": "Fonti del 16/12 non concordi: 442 Perfil riporta l'intimazione a Farías (48 ore per US$100.000); Diario Panorama riporta il debito saldato (fonte unica, non confermata). Stato da verificare prima di tenerla in lista.",
       "segnalata_dal": "2026-12-19",
       "prima_notizia": "2026-12-16",
       "ultima_notizia": "2026-12-16",
-      "controllato_il": "2026-12-22T16:07:58+01:00",
+      "controllato_il": "2026-12-23T09:16:19+01:00",
       "ricerche_fatte": [
         {
-          "tema": "altro",
-          "query": "San Lorenzo lesionados suspendidos próximo partido diciembre 2026",
+          "tema": "soldi",
+          "query": "San Lorenzo salarios atrasados diciembre 2026",
+          "lingua": "es",
+          "esito": "vecchia",
+          "url": "https://442.perfil.com/noticias/futbol/facundo-farias-intimo-a-san-lorenzo-por-una-deuda-de-us100000-y-podria-rescindir-su-contrato.phtml",
+          "data_articolo": "2026-12-16"
+        },
+        {
+          "tema": "infortuni",
+          "query": "San Lorenzo próximo partido lesionados suspendidos",
           "lingua": "es",
           "esito": "nulla",
           "url": null,
@@ -300,47 +298,11 @@
         },
         {
           "tema": "soldi",
-          "query": "San Lorenzo sueldos atrasados plantel",
+          "query": "San Lorenzo Farías intimación plantel noticias Olé TyC Sports Infobae",
           "lingua": "es",
           "esito": "vecchia",
-          "url": "https://www.sitioandino.com.ar/andino-sports/maxima-tension-san-lorenzo-un-enorme-conflicto-sacude-la-institucion-n5689261",
-          "data_articolo": "2026-08-05"
-        },
-        {
-          "tema": "soldi",
-          "query": "San Lorenzo Facundo Farías intimación 48 horas US$100.000 sueldos",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://442.perfil.com/noticias/futbol/facundo-farias-intimo-a-san-lorenzo-por-una-deuda-de-us100000-y-podria-rescindir-su-contrato.phtml",
-          "data_articolo": "2026-12-16",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "soldi",
-          "query": "Facundo Farías San Lorenzo deuda",
-          "lingua": "spagnolo",
-          "esito": "vecchia",
-          "url": "https://442.perfil.com/noticias/futbol/facundo-farias-intimo-a-san-lorenzo-por-una-deuda-de-us100000-y-podria-rescindir-su-contrato.phtml",
-          "data_articolo": "2026-12-16",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "altro",
-          "query": "San Lorenzo próximo partido diciembre 2026",
-          "lingua": "spagnolo",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "infortuni",
-          "query": "San Lorenzo bajas lesionados diciembre 2026",
-          "lingua": "spagnolo",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
+          "url": "https://www.diariopanorama.com/noticia/576444/facundo-farias-intimo-san-lorenzo-continuidad-esta-riesgo",
+          "data_articolo": "2026-12-16"
         }
       ],
       "fonti": [
@@ -363,67 +325,57 @@
       "stato": "in_calo",
       "problema_in_corso": false,
       "motivo": "Stipendi non pagati da circa quattro mesi: i giocatori sono tornati a boicottare gli allenamenti (notizia del 14/12, AllAfrica).",
-      "andamento": "22/12 pomeriggio: nessuna notizia dopo il 14/12 (La Presse, AllAfrica); calendario non confermato (fonti in conflitto); nessuna conferma di pagamento. Resta in calo, livello basso. Se entro il 28/12 non arriva una notizia nuova, va tolta.",
+      "andamento": "23/12 mattina: nessuna notizia nuova. Ultimo boicottaggio degli allenamenti per stipendi non pagati segnalato il 14/12 (LaPresse). Prossima partita non trovata.",
       "novita": "14/12: giocatori tornati a boicottare gli allenamenti per stipendi arretrati (fonte unica).",
       "assenze": {
         "difesa": null,
         "attacco": null
       },
-      "da_verificare": "Fonte unica (AllAfrica/La Presse, 14/12). Prossima partita non trovata nei 7 giorni. Nessuna conferma di pagamento.",
+      "da_verificare": "Prossima partita non confermata: fonti in conflitto (25/12 in casa con il Sakiet Eddaier alle 14:00 secondo Tunisie Numérique; 26/12 in trasferta all'Espérance secondo FotMob e Sport Flash). Nessuna notizia sugli stipendi dopo il 14/12.",
       "fonti": [
         "https://fr.allafrica.com/stories/202612140792.html"
       ],
       "segnalata_dal": "2026-12-19",
       "prima_notizia": "2026-12-14",
       "ultima_notizia": "2026-12-14",
-      "controllato_il": "2026-12-22T16:07:58+01:00",
+      "controllato_il": "2026-12-23T16:05:29+01:00",
       "ricerche_fatte": [
         {
-          "tema": "altro",
-          "query": "Bizertin match calendrier Ligue 1 décembre 2026 blessés suspendus",
-          "lingua": "fr",
-          "esito": "nulla",
-          "url": "https://www.tunisienumerique.com/ligue-1-pro-programme-des-matchs-des-j11-et-j12",
-          "data_articolo": null
-        },
-        {
           "tema": "soldi",
-          "query": "Bizertin joueurs grève",
+          "query": "Bizertin salaires impayés entraînements suspendus décembre 2026",
           "lingua": "fr",
           "esito": "vecchia",
           "url": "https://www.lapresse.tn/2026/12/14/club-athletique-bizertin-nouvelle-greve-des-entrainements-pour-reclamer-les-salaires-impayes/",
           "data_articolo": "2026-12-14"
         },
         {
-          "tema": "soldi",
-          "query": "Club Athlétique Bizertin salaires impayés joueurs boycott entraînement",
+          "tema": "infortuni",
+          "query": "CA Bizertin prochain match Ligue 1 décembre 2026 programme absences",
           "lingua": "fr",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null
+        },
+        {
+          "tema": "altro",
+          "query": "Club Athlétique Bizertin actualité décembre 2026 Mosaique FM Kapitalis",
+          "lingua": "fr",
+          "esito": "vecchia",
+          "url": "https://fr.allafrica.com/stories/202612030361.html",
+          "data_articolo": "2026-12-03"
+        },
+        {
+          "tema": "soldi",
+          "query": "CA Bizertin grève entraînements salaires décembre 2026 match Sakiet Espérance",
+          "lingua": "francese",
           "esito": "vecchia",
           "url": "https://fr.allafrica.com/stories/202612140792.html",
           "data_articolo": "2026-12-14",
           "giro": "pomeriggio"
         },
         {
-          "tema": "soldi",
-          "query": "CA Bizertin salaires impayés grève entraînement décembre 2026",
-          "lingua": "francese",
-          "esito": "vecchia",
-          "url": "https://www.lapresse.tn/2026/12/14/club-athletique-bizertin-nouvelle-greve-des-entrainements-pour-reclamer-les-salaires-impayes/",
-          "data_articolo": "2026-12-14",
-          "giro": "pomeriggio"
-        },
-        {
           "tema": "altro",
-          "query": "CA Bizertin prochain match décembre 2026",
-          "lingua": "francese",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "altro",
-          "query": "CA Bizertin entraîneur décembre 2026",
+          "query": "Bizertin match prochain décembre 2026 salaires joueurs",
           "lingua": "francese",
           "esito": "nulla",
           "url": null,
@@ -449,7 +401,7 @@
       "stato": "in_calo",
       "problema_in_corso": false,
       "motivo": "Giocatori denunciano tre mesi di stipendi non pagati più dicembre e l'abbandono della dirigenza; chiedono l'intervento della LigaPro (El Comercio).",
-      "andamento": "22/12 pomeriggio: nessuna fonte datata dopo l'11/12 (Primicias). Il presidente della LigaPro ha detto che i diritti audiovisivi trattenuti potrebbero servire a pagare i giocatori che presentano reclamo, ma non risulta un provvedimento formale. Nessuna partita trovata nei prossimi 7 giorni. Resta in calo, livello basso. Se entro il 25/12 non arriva una notizia nuova, va tolta.",
+      "andamento": "23/12 mattina: nessuna notizia nuova datata. Ultimo comunicato dei giocatori del 12/12: tre mesi di stipendi arretrati più dicembre, richiesta di intervento alla LigaPro. Senza notizie nuove si avvicina il limite dei 14 giorni (25/12).",
       "novita": "11/12: giocatori denunciano tre mesi di stipendi non pagati e chiedono l'intervento della LigaPro (Primicias, fonte unica).",
       "assenze": {
         "difesa": null,
@@ -463,54 +415,35 @@
       "segnalata_dal": "2026-12-19",
       "prima_notizia": "2026-12-11",
       "ultima_notizia": "2026-12-11",
-      "controllato_il": "2026-12-22T16:07:58+01:00",
+      "controllato_il": "2026-12-23T16:05:29+01:00",
       "ricerche_fatte": [
         {
+          "tema": "soldi",
+          "query": "Delfín sueldos impagos diciembre 2026",
+          "lingua": "es",
+          "esito": "vecchia",
+          "url": "https://www.extra.ec/noticia/deportes/delfin-jugadores-denuncian-sueldos-impagos-abandono-dirigencial-170622.html",
+          "data_articolo": "2026-12-12"
+        },
+        {
           "tema": "infortuni",
-          "query": "Delfín próximo partido LigaPro diciembre 2026 bajas lesionados",
+          "query": "Delfín próximo partido lesionados suspendidos",
           "lingua": "es",
           "esito": "vecchia",
           "url": "https://www.eldiario.ec/deportes/delfin-sc-reporta-dos-bajas-por-lesion-antes-de-la-fecha-8-de-ligapro-09042026/",
           "data_articolo": "2026-04-09"
         },
         {
-          "tema": "panchina",
-          "query": "Delfín Manta crisis dirigencia",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://www.eldiario.ec/centro/delfin-enfrenta-reclamos-salariales-en-medio-de-crisis-institucional-27032026/",
-          "data_articolo": "2026-03-27"
-        },
-        {
-          "tema": "soldi",
-          "query": "Delfín SC sueldos impagos LigaPro diciembre 2026",
-          "lingua": "es",
-          "esito": "vecchia",
-          "url": "https://www.primicias.ec/deportes/ligapro/delfin/jugadores-comunicado-problemas-economicos-crisis-manta-deudas-ariel-grazziani-139281/",
-          "data_articolo": "2026-12-11",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "soldi",
-          "query": "Delfín jugadores sueldos impagos diciembre 2026",
-          "lingua": "spagnolo",
-          "esito": "vecchia",
-          "url": "https://www.primicias.ec/deportes/ligapro/delfin/jugadores-comunicado-problemas-economicos-crisis-manta-deudas-ariel-grazziani-139281/",
-          "data_articolo": "2026-12-11",
-          "giro": "pomeriggio"
-        },
-        {
           "tema": "altro",
-          "query": "Delfín SC próximo partido diciembre 2026",
-          "lingua": "spagnolo",
-          "esito": "nulla",
-          "url": null,
-          "data_articolo": null,
-          "giro": "pomeriggio"
+          "query": "Delfín SC El Diario de Manabí El Universo Expreso jugadores sueldos",
+          "lingua": "es",
+          "esito": "vecchia",
+          "url": "https://www.expreso.ec/deportes/deportes-ligapro/ligapro-delfin-crisis-restringido-denuncian-grave-situacion-economica-vive-cetaceo-288454.html",
+          "data_articolo": "2026-07-07"
         },
         {
           "tema": "soldi",
-          "query": "LigaPro Delfín reclamo jugadores 2026",
+          "query": "jugadores salarios impagos diciembre 2026 Ecuador LigaPro Delfín",
           "lingua": "spagnolo",
           "esito": "vecchia",
           "url": "https://www.primicias.ec/deportes/ligapro/delfin/jugadores-comunicado-problemas-economicos-crisis-manta-deudas-ariel-grazziani-139281/",
@@ -532,7 +465,7 @@
       "livello": "medio",
       "stato": "attiva",
       "motivo": "Stipendi non pagati da circa due mesi (novembre non pagato per intero, buco di bilancio di circa 1,5 miliardi di won). I giocatori hanno protestato davanti alla sede prima di una gara casalinga. Il 18/12 la lega ha deciso di prestare l'intero importo se il club lo chiede; il GM si è dimesso e l'iscrizione alla K League 2025/26 è in dubbio.",
-      "andamento": "22/12 pomeriggio: anewsa del 19/12 (data letta sulla pagina) conferma che la K League ha deciso di intervenire con un prestito per gli stipendi arretrati. Nessuna richiesta formale del club né pagamento datato. Dimissioni del GM non confermate dalle fonti del giro. Nessuna partita trovata.",
+      "andamento": "23/12 pomeriggio: Starnews/SBS (18/12) riporta che la federazione K League annuncia un prestito per coprire gli stipendi arretrati; il rappresentante del club si è dimesso e il futuro in K League 2 2027 è incerto. Nessuna partita trovata.",
       "novita": "19/12: la K League (consiglio del 18/12) interverrà con un prestito per coprire gli stipendi arretrati se il club lo chiede; possibili misure disciplinari successive (anewsa, 19/12).",
       "assenze": {
         "difesa": null,
@@ -542,67 +475,160 @@
       "segnalata_dal": "2026-12-20",
       "prima_notizia": "2026-12-18",
       "ultima_notizia": "2026-12-19",
-      "controllato_il": "2026-12-22T16:07:58+01:00",
+      "controllato_il": "2026-12-23T16:05:29+01:00",
       "problema_in_corso": true,
       "ricerche_fatte": [
         {
           "tema": "soldi",
-          "query": "파주 프론티어 구단 연봉 대출 프로축구연맹",
-          "lingua": "ko",
-          "esito": "nuova",
-          "url": "https://www.starnewskorea.com/en/sports/2026/12/18/2026121817412862331",
-          "data_articolo": "2026-12-18"
-        },
-        {
-          "tema": "soldi",
-          "query": "Paju Frontier wages K League loan",
+          "query": "Paju FC unpaid salaries December 2026",
           "lingua": "en",
-          "esito": "nuova",
+          "esito": "vecchia",
+          "url": "https://www.starnewskorea.com/en/sports/2026/12/18/2026121817412862331",
+          "data_articolo": "2026-12-18"
+        },
+        {
+          "tema": "infortuni",
+          "query": "Paju FC next match injuries suspensions",
+          "lingua": "en",
+          "esito": "nulla",
+          "url": null,
+          "data_articolo": null
+        },
+        {
+          "tema": "soldi",
+          "query": "파주 프런티어 연봉 체불",
+          "lingua": "ko",
+          "esito": "vecchia",
           "url": "https://www.starnewskorea.com/en/sports/2026/12/18/2026121817412862331",
           "data_articolo": "2026-12-18"
         },
         {
           "tema": "soldi",
-          "query": "파주 시민구단 임금 체불 K리그2 연맹 대여",
-          "lingua": "ko",
-          "esito": "vecchia",
-          "url": "https://www.xportsnews.com/article/2219635",
-          "data_articolo": "2026-12-14",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "soldi",
-          "query": "파주 시민구단 임금 체불 대출",
-          "lingua": "coreano",
-          "esito": "nuova",
-          "url": "https://m.anewsa.com/article_sub3.php?number=3230219",
-          "data_articolo": "2026-12-19",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "altro",
-          "query": "파주 프론티어 다음 경기 2026년 12월",
-          "lingua": "coreano",
-          "esito": "nulla",
-          "url": "https://www.kgnews.co.kr/mobile/article.html?no=898859",
-          "data_articolo": "2026-06-05",
-          "giro": "pomeriggio"
-        },
-        {
-          "tema": "altro",
-          "query": "파주 프론티어 구단 운영 12월 2026",
+          "query": "K리그 임금 체불 12월 2026",
           "lingua": "coreano",
           "esito": "vecchia",
-          "url": "https://www.xportsnews.com/article/2219635",
-          "data_articolo": "2026-12-14",
+          "url": "https://www.starnewskorea.com/en/sports/2026/12/18/2026121817412862331",
+          "data_articolo": "2026-12-18",
           "giro": "pomeriggio"
         }
       ],
       "fonti": [
         "https://www.starnewskorea.com/en/sports/2026/12/18/2026121817412862331",
+        "https://www.starnewskorea.com/en/sports/2026/12/18/2026121817412862331",
         "https://m.anewsa.com/article_sub3.php?number=3230219"
       ],
       "verif": "Non confermata la richiesta del club né il pagamento. Data della protesta, partita casalinga e prossima partita non trovate."
+    },
+    {
+      "id": "corinthians",
+      "squadra": "Corinthians",
+      "paese": "Brasile",
+      "campionato": "Brasileirão Série A",
+      "tipo": "stipendi",
+      "livello": "alto",
+      "stato": "attiva",
+      "problema_in_corso": true,
+      "motivo": "Stipendi, direitos de imagem, 13º e vale-alimentação in ritardo da mesi; i giocatori hanno avvisato che non torneranno al centro di allenamento a dicembre.",
+      "andamento": "23/12 pomeriggio: Mixvale (22/12) riporta i ritardi di salari, 13º e vale-alimentação e la reapresentação rinviata. Nessuna partita trovata: il Brasileirão 2026 si è concluso il 2/12.",
+      "novita": "22/12: ritardi di salari, 13º e vale-alimentação; giocatori che non tornano al CT a dicembre (Mixvale).",
+      "assenze": {
+        "difesa": null,
+        "attacco": null
+      },
+      "da_verificare": "Riammessa il 23/12: notizia del 22/12 entro 7 giorni (regola di riammissione). Nessuna partita nei prossimi 7 giorni; nessuna dichiarazione del club sui pagamenti.",
+      "fonti": [
+        "https://www.mixvale.com.br/2026/12/22/crise-no-corinthians-atrasa-salarios-13o-e-vale-alimentacao/"
+      ],
+      "prima_notizia": "2026-12-22",
+      "ultima_notizia": "2026-12-22",
+      "controllato_il": "2026-12-23T16:05:29+01:00",
+      "id_flashscore": null,
+      "nome_flashscore": null,
+      "ricerche_fatte": [
+        {
+          "tema": "soldi",
+          "query": "salários atrasados jogadores dezembro 2026",
+          "lingua": "portoghese",
+          "esito": "nuova",
+          "url": "https://www.mixvale.com.br/2026/12/22/crise-no-corinthians-atrasa-salarios-13o-e-vale-alimentacao/",
+          "data_articolo": "2026-12-22",
+          "giro": "pomeriggio"
+        }
+      ]
+    },
+    {
+      "id": "ipswich-town",
+      "squadra": "Ipswich Town",
+      "paese": "Inghilterra",
+      "campionato": "Premier League / Championship (fonti in conflitto)",
+      "tipo": "spogliatoio",
+      "livello": "medio",
+      "stato": "attiva",
+      "problema_in_corso": false,
+      "motivo": "Esonerato l'allenatore Gary O'Neil dopo sei mesi, dopo la sconfitta per 4-0 con il Brighton (ITV, 21/12).",
+      "andamento": "23/12 pomeriggio: nessun nuovo allenatore confermato dalle fonti; prossima partita non trovata.",
+      "novita": "21/12: esonero di Gary O'Neil (ITV).",
+      "assenze": {
+        "difesa": null,
+        "attacco": null
+      },
+      "da_verificare": "Campionato incerto: la richiesta indicava Championship, le fonti lo collocano in Premier League. Nuovo allenatore e prossima partita da verificare.",
+      "fonti": [
+        "https://www.itv.com/news/anglia/2026-12-21/ipswich-town-sack-manager-gary-oneil-after-six-months-in-charge"
+      ],
+      "prima_notizia": "2026-12-21",
+      "ultima_notizia": "2026-12-21",
+      "controllato_il": "2026-12-23T16:05:29+01:00",
+      "id_flashscore": null,
+      "nome_flashscore": null,
+      "ricerche_fatte": [
+        {
+          "tema": "panchina",
+          "query": "Ipswich Town sacked manager 21 December 2026 new manager",
+          "lingua": "inglese",
+          "esito": "nuova",
+          "url": "https://www.itv.com/news/anglia/2026-12-21/ipswich-town-sack-manager-gary-oneil-after-six-months-in-charge",
+          "data_articolo": "2026-12-21",
+          "giro": "pomeriggio"
+        }
+      ]
+    },
+    {
+      "id": "arca-corum",
+      "squadra": "Arca Çorum FK",
+      "paese": "Turchia",
+      "campionato": "Süper Lig",
+      "tipo": "spogliatoio",
+      "livello": "medio",
+      "stato": "attiva",
+      "problema_in_corso": false,
+      "motivo": "Separazione dall'allenatore Burak Yılmaz il 16/12, dopo il 4-0 interno con l'Amedspor; nove punti in nove gare sotto la sua guida e richieste di dimissioni dei tifosi.",
+      "andamento": "23/12 pomeriggio: nessun successore trovato dalle fonti; prossima partita non trovata.",
+      "novita": "16/12: separazione dall'allenatore (aspor.com.tr).",
+      "assenze": {
+        "difesa": null,
+        "attacco": null
+      },
+      "da_verificare": "Nuovo allenatore e prossima partita da verificare. Notizia unica (aspor.com.tr, 16/12), al limite dei 7 giorni per la riammissione.",
+      "fonti": [
+        "https://www.aspor.com.tr/corum-fk/2026/12/16/super-lig-ekibinde-ayrilik"
+      ],
+      "prima_notizia": "2026-12-16",
+      "ultima_notizia": "2026-12-16",
+      "controllato_il": "2026-12-23T16:05:29+01:00",
+      "id_flashscore": null,
+      "nome_flashscore": null,
+      "ricerche_fatte": [
+        {
+          "tema": "panchina",
+          "query": "Çorum FK Burak Yılmaz ayrıldı 16 Aralık 2026",
+          "lingua": "turco",
+          "esito": "vecchia",
+          "url": "https://www.aspor.com.tr/corum-fk/2026/12/16/super-lig-ekibinde-ayrilik",
+          "data_articolo": "2026-12-16",
+          "giro": "pomeriggio"
+        }
+      ]
     }
   ],
   "partite": [
@@ -628,13 +654,6 @@
   "regole_freschezza": "Entra una squadra con notizia originale fino a 21 giorni prima, purché ci sia una notizia di conferma negli ultimi 7 giorni. Colore dell'ultima notizia: verde fino a 7 giorni, arancione da 8 a 14, rosso oltre 14. Esce dopo 21 giorni senza notizie.",
   "squadre_rimosse": [
     {
-      "id": "corinthians",
-      "squadra": "Corinthians",
-      "data_rimozione": "2026-12-18",
-      "motivo": "nessuna notizia datata dopo il 2026-12-03 (oltre 14 giorni), nessuna partita verificata entro 7 giorni; uscita come previsto dal giro del 17/12",
-      "ultima_notizia": "2026-12-03"
-    },
-    {
       "id": "auckland-fc",
       "squadra": "Auckland FC",
       "data_rimozione": "2026-12-22",
@@ -644,11 +663,11 @@
   ],
   "giro": {
     "tipo": "pomeriggio",
-    "iniziato": "2026-12-22T16:01:36+01:00",
-    "squadre_controllate": 7,
-    "ricerche_totali": 154,
+    "iniziato": "2026-12-23T16:01:38+01:00",
+    "squadre_controllate": 8,
+    "ricerche_totali": 75,
     "ricerche_bloccate": 0,
-    "limiti": "22/12 pomeriggio (martedì): 25 sottoagenti haiku in due ondate (13 + 12), più nessuna ricerca propria. Stima: circa 154 WebSearch, di cui 21 per il ricontrollo delle 7 squadre (3 ciascuna). Nessuna ricerca rifiutata per budget, ricerche_bloccate 0. I gruppi hanno usato il tetto assegnato senza coprire tutti i paesi con almeno tre ricerche in lingua locale. Restano scoperti per budget: Croazia, Serbia, Slovenia, Bosnia, Bulgaria, Romania, Ungheria, Ucraina, Russia, Kazakistan, Grecia, Turchia, Cipro, Israele, Giappone, Cina, Hong Kong, Australia, Uzbekistan, Iran, Iraq, Emirati, Qatar, Giordania, Marocco, Algeria, Libia, Sudafrica, Ghana, Kenya, Costa d'Avorio, Colombia, Perù, Bolivia, Cile, Venezuela, Uruguay, Paraguay, Canada, USA, Scozia, Olanda, Belgio, Spagna, Germania, Francia, Portogallo, Italia (Serie B e Coppa Italia). Club della lista A1-A5 non cercati uno per uno (Atlético, Siviglia, Lipsia, Marsiglia, Lione, Monaco, Lille). Emirati, Qatar e Giordania con una sola query. Corinthians: nessuna notizia datata dal 15/12, resta rimossa."
+    "limiti": "23/12 pomeriggio (mercoledì): 10 sottoagenti haiku con tetto di 8 WebSearch ciascuno (Zamalek 3; a1 Serie B/Ipswich; a2 Grecia/Turchia/Uzbekistan; b1 India/Sud-Est asiatico; b2 Corea/Giappone/Cina/Australia; c1 Nord Africa; c2 Africa subsahariana/Medio Oriente; d1 Brasile/Argentina/Uruguay/Paraguay; d2 Ande/Cile/Messico/USA; e1 partite europee). Stima: circa 75 WebSearch, nessuna ricerca rifiutata per budget globale, ricerche_bloccate 0. Ogni sottoagente ha usato il proprio tetto di 8 senza WebFetch. Non eseguito per budget: il dettaglio dei campionati europei (Portogallo, Olanda, Belgio, Scozia, Spagna, Germania, Francia restano parzialmente coperti) e i club della lista A1–A10 uno per uno. Restano non coperti: vedi fonti.da_recuperare. Al-Nassr (assenze difensive, Supercoppa 23/12) non inserita: avversaria e orario non confermati, vedi fonti.da_provare."
   },
   "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
   "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
@@ -677,5 +696,6 @@
   "osservazione_20_12_pomeriggio": "Giro pomeriggio: 24 sottoagenti haiku, 157 WebSearch. Inserita Pyramids–Zamalek (27/12, orario da confermare). Santos e Paju FC confermate con notizie del 18/12. Nessuna squadra nuova: Mohammedan SC (30/11, nessuna conferma in 7 giorni), Pakhtakor (03/12, nessuna conferma in 7 giorni), Treasure Beach (16/12, dettagli stipendi assenti) non ammesse.",
   "osservazione_21_12_pomeriggio": "21/12 pomeriggio: 7 squadre ricontrollate (Zamalek, Auckland FC, Santos, San Lorenzo, Bizertin, Paju FC, Delfín), nessuna con partita nelle 36 ore. Zamalek: Pyramids–Zamalek del 27/12 confermata, orario ancora da trovare. Auckland: esonero confermato dal 17/12, derby e successore non trovati. Nessuna novità datata oltre il 18/12 per le altre. Nessuna squadra nuova, nessuna tolta. Coverage largo di 11 paesi/gruppi (Italia B/C, Spagna 2, Uruguay, Paraguay, Francia L2, Olanda, Belgio 2, Africa subsahariana, Iran/Iraq/Giordania, Sud-Est asiatico, Cina/Giappone/Hong Kong): nessun candidato datato.",
   "osservazione_22_12_mattina": "22/12 mattina: Santos confermata (O Liberal 19/12). Bizertin in calo (14/12). Zamalek, San Lorenzo, Auckland, Paju e Delfín ricontrollate con una ricerca ciascuna: nessuna notizia nuova. Candidati valutati e non ammessi: CSKA 1948, Beroe, CSKA Mosca, FK Csíkszereda.",
-  "osservazione_22_12_pomeriggio": "22/12 pomeriggio: 25 sottoagenti haiku in due ondate. Ricontrollate 7 squadre. Candidati esaminati e non ammessi: Katsina United (stipendi, articolo del 20/12 senza conferma separata), Remo (Série B, data non verificata), Al Nassr (assenze del 15/12, fuori dalla finestra di 3 giorni), Athletic Club (fonte unica, nessuna partita nella finestra), Pakhtakor (articolo del 3/12). Corinthians resta rimossa (nessuna notizia dal 15/12)."
+  "osservazione_22_12_pomeriggio": "22/12 pomeriggio: 25 sottoagenti haiku in due ondate. Ricontrollate 7 squadre. Candidati esaminati e non ammessi: Katsina United (stipendi, articolo del 20/12 senza conferma separata), Remo (Série B, data non verificata), Al Nassr (assenze del 15/12, fuori dalla finestra di 3 giorni), Athletic Club (fonte unica, nessuna partita nella finestra), Pakhtakor (articolo del 3/12). Corinthians resta rimossa (nessuna notizia dal 15/12).",
+  "osservazione_23_12_mattina": "23/12 mattina: nessuna squadra nuova ammessa. Zamalek (27/12, orario ancora non trovato), Santos e Paju con problema ancora aperto (fonti del 17–19/12). San Lorenzo: fonti in disaccordo (intimazione vs debito saldato), tolta la dicitura di problema in corso. Delfín e Bizertin in calo, senza notizie nuove."
 }
