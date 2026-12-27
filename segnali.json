@@ -1,6 +1,6 @@
 {
   "versione": 3,
-  "aggiornato": "2026-12-27T09:19:19+01:00",
+  "aggiornato": "2026-12-27T16:05:24+01:00",
   "nota": "Orari in ora italiana (ISO 8601 con fuso). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 26/12 pomeriggio: 5 squadre ricontrollate (Ipswich, Zamalek, CA Bizertin, Arca Çorum, Paju FC) e gruppi di ricerca larga su tutte le aree del mondo. Nessuna squadra nuova ammessa, nessuna tolta. Nessun esito da chiudere.",
   "esiti_precedenti": [
     {
@@ -104,13 +104,13 @@
       "stato": "attiva",
       "problema_in_corso": true,
       "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti. Sanzioni FIFA con blocchi di mercato legati ai debiti.",
-      "andamento": "26/12 pomeriggio: nessun orario ufficiale datato per Pyramids–Zamalek; nessun nuovo pagamento datato dopo il 24/12 (youm7 22/12: pagamento in preparazione, non confermato). Blocchi FIFA non riconfermati.",
+      "andamento": "27/12 pomeriggio: nessun pagamento confermato dopo il 24/12. Ysscores (14/12) riporta l'anticipo di Pyramids–Zamalek a domenica 27/12. Infortuni di Fattouh e Shehata (22/12) non recenti: non inseriti in assenze per il limite di freschezza.",
       "novita": "24/12 (Masrawy): riunione urgente del club il 23/12 sugli arretrati dei giocatori; 23/12 (Albawaba): nuovo pagamento dei dovuti in preparazione, promesso entro fine dicembre. Nessun saldo confermato.",
       "assenze": {
         "difesa": null,
         "attacco": null
       },
-      "da_verificare": "Orario di Pyramids–Zamalek: 27/12 ore 19:00 ora italiana secondo la maggior parte delle fonti (nessuna conferma ufficiale datata trovata nel pomeriggio); una fonte indica lunedì 28/12. Squalifiche in attacco (Ahmed Sharif, Chikobanza) non confermate, quindi non inserite. Promessa del vicepresidente di saldare gran parte dei debiti entro fine dicembre: nessuna conferma datata.",
+      "da_verificare": "Orario di Pyramids–Zamalek: 27/12 ore 19:00 italiane secondo l'annuncio del 14/12 (Ysscores); nessuna conferma ufficiale datata trovata oggi; una fonte indica lunedì 28/12. Idoneità di Fattouh e Shehata da verificare nella formazione ufficiale. Promessa di saldare gli arretrati entro fine dicembre: non confermata.",
       "fonti": [
         "https://www.masrawy.com/sports/sports_news/details/2026/12/24/3098518",
         "https://www.albawabhnews.com/5451423",
@@ -119,7 +119,7 @@
       ],
       "prima_notizia": "2026-11-13",
       "ultima_notizia": "2026-12-24",
-      "controllato_il": "2026-12-27T09:19:19+01:00",
+      "controllato_il": "2026-12-27T16:05:24+01:00",
       "id_flashscore": null,
       "nome_flashscore": null,
       "ricerche_fatte": [
@@ -146,6 +146,33 @@
           "esito": "vecchia",
           "url": "https://www.alkhaleej.ae/2026-11-24/رياضة/رياضة-عربية/لاعبو-الزمالك-يشكون-المستحقات-المتأخرة-ونقص-أدوات-التدريب",
           "data_articolo": "2026-11-24"
+        },
+        {
+          "tema": "infortuni",
+          "query": "Pyramids FC vs Zamalek match time lineup injuries December 2026",
+          "lingua": "inglese",
+          "esito": "vecchia",
+          "url": "https://www.ysscores.com/en/news/14123013/officially-change-of-date-for-zamalek-vs-pyramids-in-egyptian-league",
+          "data_articolo": "2026-12-14",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "soldi",
+          "query": "الزمالك رواتب مستحقات اللاعبين",
+          "lingua": "arabo",
+          "esito": "vecchia",
+          "url": "",
+          "data_articolo": "2026-12-16",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "soldi",
+          "query": "Zamalek salaries arrears players",
+          "lingua": "inglese",
+          "esito": "vecchia",
+          "url": "",
+          "data_articolo": "2026-12-16",
+          "giro": "pomeriggio"
         }
       ],
       "verif": "Orario di Pyramids–Zamalek: 27/12 ore 19:00 ora italiana secondo la maggior parte delle fonti; una fonte indica lunedì 28/12. Squalifiche in attacco (Ahmed Sharif, Chikobanza) citate da fonti arabe non datate: non confermate, quindi non inserite. Promessa del vicepresidente di saldare gran parte dei debiti entro fine dicembre: nessuna conferma datata. Blocco di mercato FIFA da fonti del 3/12: non riconfermato."
@@ -171,11 +198,11 @@
         "difesa": null,
         "attacco": null
       },
-      "da_verificare": "Prossime partite del club non trovate nelle ricerche di oggi: calendario da verificare.",
+      "da_verificare": "Prossima partita non trovata. Paulistão 1ª giornata vs Guarani (10/01/2027) indicata da Lance con orari discordanti: non confermata, non inserita.",
       "segnalata_dal": "2026-12-19",
       "prima_notizia": "2026-12-17",
       "ultima_notizia": "2026-12-19",
-      "controllato_il": "2026-12-27T09:19:19+01:00",
+      "controllato_il": "2026-12-27T16:05:24+01:00",
       "ricerche_fatte": [
         {
           "tema": "soldi",
@@ -200,6 +227,24 @@
           "esito": "vecchia",
           "url": "https://revistaoeste.com/esporte/noticias-do-santos-hoje-22-12-2026/",
           "data_articolo": "2026-12-22"
+        },
+        {
+          "tema": "altro",
+          "query": "Santos próximo jogo janeiro 2027",
+          "lingua": "portoghese",
+          "esito": "nulla",
+          "url": "https://www.lance.com.br/santos/fpf-desmembra-tabela-e-santos-conhece-datas-e-horarios-dos-jogos-no-paulistao-2027.html",
+          "data_articolo": "",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "soldi",
+          "query": "Santos salários atrasados",
+          "lingua": "portoghese",
+          "esito": "vecchia",
+          "url": "https://www.oliberal.com/esportes/em-meio-a-renovacoes-de-neymar-e-vingadores-santos-atrasa-salarios-e-13-de-jogadores-1.1205628",
+          "data_articolo": "2026-12-19",
+          "giro": "pomeriggio"
         }
       ],
       "fonti": [
@@ -398,7 +443,7 @@
         "difesa": null,
         "attacco": null
       },
-      "da_verificare": "Prossime partite del club non trovate nelle ricerche di oggi: calendario da verificare.",
+      "da_verificare": "Prossima partita non trovata nelle ricerche di oggi (nessuna fonte datata). Ultima notizia sugli stipendi: 22/12 (Times Brasil).",
       "fonti": [
         "https://www.oliberal.com/esportes/corinthians-chega-ao-quinto-mes-de-atraso-no-pagamento-dos-direitos-de-imagem-1.1206349",
         "https://timesbrasil.com.br/esportes/corinthians-acumula-atrasos-em-salarios-direitos-de-imagem-13o-e-vale-alimentacao-de-natal/",
@@ -406,7 +451,7 @@
       ],
       "prima_notizia": "2026-12-22",
       "ultima_notizia": "2026-12-22",
-      "controllato_il": "2026-12-27T09:19:19+01:00",
+      "controllato_il": "2026-12-27T16:05:24+01:00",
       "id_flashscore": null,
       "nome_flashscore": null,
       "ricerche_fatte": [
@@ -433,6 +478,24 @@
           "esito": "nulla",
           "url": null,
           "data_articolo": null
+        },
+        {
+          "tema": "altro",
+          "query": "Corinthians próximo jogo data horário",
+          "lingua": "portoghese",
+          "esito": "nulla",
+          "url": "",
+          "data_articolo": "",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "soldi",
+          "query": "Corinthians salários atrasados",
+          "lingua": "portoghese",
+          "esito": "vecchia",
+          "url": "https://timesbrasil.com.br/esportes/corinthians-acumula-atrasos-em-salarios-direitos-de-imagem-13o-e-vale-alimentacao-de-natal/",
+          "data_articolo": "2026-12-22",
+          "giro": "pomeriggio"
         }
       ]
     },
@@ -446,13 +509,13 @@
       "stato": "attiva",
       "problema_in_corso": true,
       "motivo": "Esonerato l'allenatore Gary O'Neil dopo sei mesi, dopo la sconfitta per 4-0 con il Brighton (ITV, 21/12).",
-      "andamento": "26/12 pomeriggio: ricerche su nuovo allenatore, formazione di oggi e notizie del 25-26/12 senza risultati datati. Nessun successore di O'Neil nelle fonti datate. Partita 26/12 ore 16:00 in corso.",
+      "andamento": "27/12 pomeriggio: nessuna nomina confermata dopo l'esonero di O'Neil (21/12, ITV). Sone Aluko ad interim (Yahoo Sports, 26/12).",
       "novita": "26/12 (Yahoo Sports): Sone Aluko in panchina ad interim dopo l'esonero di Gary O'Neil; pareggio 0-0 con il Brentford.",
       "assenze": {
         "difesa": null,
         "attacco": null
       },
-      "da_verificare": "Nuovo allenatore non confermato. Prossima partita di Premier League non trovata: da verificare nel calendario ufficiale.",
+      "da_verificare": "Nuovo allenatore non confermato: una fonte BBC senza data cita Vitor Pereira come possibile successore. Prossima partita di Premier League non trovata: da verificare nel calendario ufficiale.",
       "fonti": [
         "https://sports.yahoo.com/soccer/articles/ipswich-town-0-0-brentford-205230497.html",
         "https://www.espn.com/soccer/match/_/gameId/401879196",
@@ -460,7 +523,7 @@
       ],
       "prima_notizia": "2026-12-21",
       "ultima_notizia": "2026-12-26",
-      "controllato_il": "2026-12-27T09:19:19+01:00",
+      "controllato_il": "2026-12-27T16:05:24+01:00",
       "id_flashscore": null,
       "nome_flashscore": null,
       "ricerche_fatte": [
@@ -495,6 +558,24 @@
           "esito": "nulla",
           "url": null,
           "data_articolo": null
+        },
+        {
+          "tema": "altro",
+          "query": "Ipswich Town next match after Brentford December 2026 fixture time",
+          "lingua": "inglese",
+          "esito": "nulla",
+          "url": "",
+          "data_articolo": "",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "panchina",
+          "query": "Ipswich Town Gary O'Neil sacked new manager appointed",
+          "lingua": "inglese",
+          "esito": "vecchia",
+          "url": "https://www.itv.com/news/anglia/2026-12-21/ipswich-town-sack-manager-gary-oneil-after-six-months-in-charge",
+          "data_articolo": "2026-12-21",
+          "giro": "pomeriggio"
         }
       ]
     },
@@ -518,11 +599,11 @@
         "difesa": null,
         "attacco": null
       },
-      "da_verificare": "Prossima partita: Parma–Napoli, data e orario da confermare (3 o 4 gennaio 2027). Fonte unica dated: TMW.",
+      "da_verificare": "Prossima partita: Parma–Napoli, 3 gennaio 2027 (18:00 secondo il club), non confermata dal calendario ufficiale (fonti discordanti). Fonte del problema: TMW 23/12. L'articolo ilSussidiario del 27/12 su Allegri e il mercato non conferma il problema: contenuto non verificato, non usato per aggiornare l'ultima notizia.",
       "segnalata_dal": "2026-12-27",
       "prima_notizia": "2026-12-07",
       "ultima_notizia": "2026-12-23",
-      "controllato_il": "2026-12-27T09:19:19+01:00",
+      "controllato_il": "2026-12-27T16:05:24+01:00",
       "problema_in_corso": true,
       "ricerche_fatte": [
         {
@@ -548,6 +629,24 @@
           "esito": "nulla",
           "url": null,
           "data_articolo": null
+        },
+        {
+          "tema": "panchina",
+          "query": "Napoli Allegri De Laurentiis notizie dicembre 2026",
+          "lingua": "italiano",
+          "esito": "nuova",
+          "url": "https://www.ilsussidiario.net/news/calciomercato-napoli-news-allegri-ne-scarica-due-arriva-un-giovane-dallolanda-oggi-27-dicembre-2026/3032839/",
+          "data_articolo": "2026-12-27",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "altro",
+          "query": "Parma Napoli gennaio 2027 calendario Serie A orario",
+          "lingua": "italiano",
+          "esito": "nulla",
+          "url": "https://www.365scores.com/football/match/serie-a-17/napoli-parma-234-241-17",
+          "data_articolo": "",
+          "giro": "pomeriggio"
         }
       ],
       "fonti": [
@@ -574,11 +673,11 @@
         "difesa": null,
         "attacco": null
       },
-      "da_verificare": "Prossima partita non verificata (calendari discordanti: Fiorentina–Lazio ipotizzata 2/1/2027, casa/trasferta non confermata). Conferma del problema non trovata oltre il 20/12.",
+      "da_verificare": "Prossima partita Fiorentina–Lazio (Serie A 17ª giornata) ipotizzata tra 2 e 3 gennaio 2027: data, ora e casa/trasferta non confermate da fonte ufficiale, quindi non inserita tra le partite. Conferma del problema (La Nazione 20/12) non trovata oltre.",
       "segnalata_dal": "2026-12-27",
       "prima_notizia": "2026-12-20",
       "ultima_notizia": "2026-12-20",
-      "controllato_il": "2026-12-27T09:19:19+01:00",
+      "controllato_il": "2026-12-27T16:05:24+01:00",
       "problema_in_corso": true,
       "ricerche_fatte": [
         {
@@ -604,6 +703,33 @@
           "esito": "nulla",
           "url": null,
           "data_articolo": null
+        },
+        {
+          "tema": "altro",
+          "query": "Fiorentina Lazio 2 gennaio 2027 calendario Serie A orario",
+          "lingua": "italiano",
+          "esito": "nulla",
+          "url": "https://www.fantacalcio.it/serie-a/calendario/17/2026-27/fiorentina-lazio/18118",
+          "data_articolo": "",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "altro",
+          "query": "legaseriea.it calendario Serie A 2026-27 giornata 17 Fiorentina Lazio Parma Napoli",
+          "lingua": "italiano",
+          "esito": "nulla",
+          "url": "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata",
+          "data_articolo": "",
+          "giro": "pomeriggio"
+        },
+        {
+          "tema": "altro",
+          "query": "Fiorentina Lazio Artemio Franchi gennaio 2027 data ufficiale ore Lega Serie A",
+          "lingua": "italiano",
+          "esito": "nulla",
+          "url": "https://gidstats.com/football/serie-a/2027-01-02-1550251-fiorentina-vs-lazio/",
+          "data_articolo": "",
+          "giro": "pomeriggio"
         }
       ],
       "fonti": [
@@ -673,12 +799,12 @@
     }
   ],
   "giro": {
-    "tipo": "mattino",
-    "iniziato": "2026-12-27T09:12:02+01:00",
-    "squadre_controllate": 8,
-    "ricerche_totali": 160,
+    "tipo": "pomeriggio",
+    "iniziato": "2026-12-27T16:01:44+01:00",
+    "squadre_controllate": 6,
+    "ricerche_totali": 46,
     "ricerche_bloccate": 0,
-    "limiti": "27/12 mattina (domenica): circa 160 WebSearch (74 nel primo lotto con 7 ricontrolli e 5 gruppi A, 83 nel secondo lotto con 5 gruppi A, 3 binari B e recupero, 3 proprie). 0 bloccate per budget. Ricontrollate 8 squadre; Arca Çorum rimossa. Gruppi A1–A10 eseguiti; binario B: Inghilterra fino a League Two, Italia Serie B/C, Spagna Segunda/RFEF, Francia Ligue 2/National, Paesi Bassi Eerste, Belgio 2ª divisione; recupero Perù, Cile, Venezuela, Canada, Costa Rica, Panamá con 2 ricerche ciascuno. Sotto soglia (3 ricerche) restano in da_recuperare: Belgio seconda divisione, Paesi Bassi Eerste Divisie, Perù, Cile, Venezuela, Canada, Costa Rica, Panamá. Calendario dei 7 giorni non trovato per Santos, Corinthians, San Lorenzo, Bizertin, Paju, Ipswich e Fiorentina: da verificare."
+    "limiti": "27/12 pomeriggio (domenica): circa 46 WebSearch, 0 bloccate per budget. Controlli: Zamalek (3), Corinthians (2), Santos (2), Ipswich (2), Napoli (2), Fiorentina (3). Nessun candidato nuovo ammesso: le notizie datate di Croazia/Romania/Iran sono state scartate o non identificate, e le ricerche in Asia, Africa/Medio Oriente, Americhe ed Europa dell'Est hanno dato solo notizie vecchie o senza data. Corinthians, Santos, Ipswich, Napoli e Fiorentina hanno controllo parziale (2-3 ricerche, nessuna notizia nuova conferma il problema). Partita Fiorentina–Lazio non inserita: data non confermata."
   },
   "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
   "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
