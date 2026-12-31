@@ -1,6 +1,6 @@
 {
  "versione": 3,
- "aggiornato": "2026-12-30T16:08:45+01:00",
+ "aggiornato": "2026-12-31T09:19:04+01:00",
  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 30/12 mattina (ridotto): ricontrollate tutte le 9 squadre in lista; binario B di Brasile, Argentina/Uruguay/Paraguay e Sud America andino senza candidati datati; binario A non eseguito. Nessuna squadra nuova, nessuna tolta.",
  "esiti_precedenti": [
   {
@@ -117,13 +117,13 @@
    "stato": "attiva",
    "problema_in_corso": true,
    "motivo": "Stipendi arretrati non pagati da circa quattro mesi a giocatori, staff tecnico e amministrativo; il club ha avviato il pagamento di parte dei debiti. Sanzioni FIFA con blocchi di mercato legati ai debiti.",
-   "andamento": "30/12: nessuna notizia datata sul pagamento degli arretrati dopo il 28/12 (Youm7). Pyramids–Zamalek 27/12: 1-0 per il Pyramids (Masrawy, 27/12); da confermare con una seconda fonte datata.",
-   "novita": "28/12 (Youm7): i calciatori chiedono il pagamento urgente degli arretrati prima della gara con Wadi Degla; la dirigenza aveva promesso il saldo entro fine dicembre. Nessun pagamento confermato.",
+   "andamento": "31/12: il 28/12 i giocatori chiedono il pagamento urgente degli arretrati prima della gara con Wadi Degla; nessun pagamento confermato. Pyramids–Zamalek 27/12: 1-0 per il Pyramids, una sola fonte datata (Masrawy).",
+   "novita": "28/12 (Youm7): giocatori chiedono il pagamento degli arretrati; la dirigenza aveva promesso il saldo entro fine dicembre. Nessun pagamento confermato.",
    "assenze": {
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Pyramids–Zamalek 27/12: 1-0 per il Pyramids, una sola fonte datata. Zamalek–Wadi Degla 4/1/2027: orario non confermato dalla Lega (partita non inserita in 'partite' finché l'orario non è noto).",
+   "da_verificare": "Pyramids–Zamalek 27/12: 1-0 per il Pyramids, una sola fonte datata. Zamalek–Wadi Degla 4/1/2027: orario e data non confermati da fonti datate (partita non inserita in 'partite').",
    "fonti": [
     "https://www.youm7.com/story/2026/12/28/x/7671251",
     "https://www.masrawy.com/sports/sports_news/details/2026/12/24/3098518",
@@ -133,14 +133,23 @@
    ],
    "prima_notizia": "2026-11-13",
    "ultima_notizia": "2026-12-28",
-   "controllato_il": "2026-12-30T16:08:45+01:00",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
    "id_flashscore": null,
    "nome_flashscore": null,
    "ricerche_fatte": [
     {
      "tema": "soldi",
-     "query": "Zamalek players dues crisis Ahram Online news this week",
-     "lingua": "en",
+     "query": "الزمالك مستحقات اللاعبين المتأخرات",
+     "lingua": "arabo",
+     "esito": "nuova",
+     "url": "https://www.youm7.com/story/2026/12/28/x/7671251",
+     "data_articolo": "2026-12-28",
+     "giro": "mattino"
+    },
+    {
+     "tema": "altro",
+     "query": "الزمالك وادي دجلة موعد المباراة يناير 2027",
+     "lingua": "arabo",
      "esito": "nulla",
      "url": null,
      "data_articolo": null,
@@ -148,48 +157,12 @@
     },
     {
      "tema": "altro",
-     "query": "Pyramids Zamalek result 27 December 2026",
-     "lingua": "en",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "soldi",
-     "query": "الزمالك رواتب المتأخرات",
-     "lingua": "arabo",
-     "esito": "nulla",
-     "url": "https://gate.ahram.org.eg/News/5988427.aspx",
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "soldi",
-     "query": "الزمالك رواتب المتأخرات (Akhbarelyom, prestito con garanzia sui diritti di sponsorizzazione)",
+     "query": "بيراميدز الزمالك نتيجة 27 ديسمبر 2026",
      "lingua": "arabo",
      "esito": "vecchia",
-     "url": "https://m.akhbarelyom.com/news/NewDetails/4779478/1/الزمالك-يحصل-على-قرض-بضمان-حقوق-الرعاية-",
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "altro",
-     "query": "بيراميدز الزمالك نتيجة الدوري المصري 27 ديسمبر 2026",
-     "lingua": "arabo",
-     "esito": "nuova",
-     "url": "https://www.masrawy.com/sports/sports_news/details/2026/12/27/3100184/لحظة-بلحظة-الزمالك-ضد-بيراميدز-1-0-انتهاء-الشوط-الأول",
+     "url": "https://www.masrawy.com/sports/sports_news/details/2026/12/27/3100184/ملخص-مباراة-الزمالك-وبيراميدز-في-الدوري-المصري",
      "data_articolo": "2026-12-27",
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "altro",
-     "query": "الزمالك وادي دجلة موعد المباراة 4 يناير 2027",
-     "lingua": "arabo",
-     "esito": "nulla",
-     "url": "https://www.albawabhnews.com/5454071",
-     "data_articolo": null,
-     "giro": "pomeriggio"
+     "giro": "mattino"
     }
    ],
    "verif": "Orario di Pyramids–Zamalek: 27/12 ore 19:00 ora italiana secondo la maggior parte delle fonti; una fonte indica lunedì 28/12. Squalifiche in attacco (Ahmed Sharif, Chikobanza) citate da fonti arabe non datate: non confermate, quindi non inserite. Promessa del vicepresidente di saldare gran parte dei debiti entro fine dicembre: nessuna conferma datata. Blocco di mercato FIFA da fonti del 3/12: non riconfermato."
@@ -207,9 +180,9 @@
    "tipo": "stipendi",
    "livello": "basso",
    "stato": "in_calo",
-   "problema_in_corso": true,
+   "problema_in_corso": false,
    "motivo": "Stipendi non pagati al plantel: il club non ha ancora versato lo stipendio di novembre (in carteira), il 13º e le ferie di alcuni giocatori; pendenze anche sui direitos de imagem. Il club cerca risorse per saldare entro fine dicembre.",
-   "andamento": "30/12: nessuna notizia datata nuova dopo il 22/12 (Revista Oeste, citando UOL). Pagamento di novembre, 13º e férias non confermati come saldati.",
+   "andamento": "31/12: nessuna notizia datata dopo il 19/12 su stipendio di novembre, 13º e férias. Pagamento non confermato. Dal 2/1 la notizia supera 14 giorni: senza novità datate verrà tolta.",
    "novita": "19/12 (O Liberal): stipendio di novembre, 13º e ferie non pagati. Nessuna notizia nuova nelle ultime 72 ore.",
    "assenze": {
     "difesa": null,
@@ -219,30 +192,21 @@
    "segnalata_dal": "2026-12-19",
    "prima_notizia": "2026-12-17",
    "ultima_notizia": "2026-12-19",
-   "controllato_il": "2026-12-30T09:15:00+01:00",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
    "ricerche_fatte": [
     {
      "tema": "soldi",
-     "query": "Santos FC salários atrasados novembro 13º férias pagamento",
-     "lingua": "pt",
+     "query": "Santos salários atrasados 13º férias jogadores",
+     "lingua": "portoghese",
      "esito": "vecchia",
-     "url": "https://www.tribunadosertao.com.br/esportes/2026/12/17/1047897-santos-toma-medida-para-quitar-salarios-atrasados-apura-jornalista",
-     "data_articolo": "2026-12-17",
-     "giro": "mattino"
-    },
-    {
-     "tema": "soldi",
-     "query": "Santos quita salário novembro 13º elenco pagamento confirmado",
-     "lingua": "pt",
-     "esito": "vecchia",
-     "url": "https://revistaoeste.com/esporte/noticias-do-santos-hoje-22-12-2026/",
-     "data_articolo": "2026-12-22",
+     "url": "https://www.oliberal.com/esportes/em-meio-a-renovacoes-de-neymar-e-vingadores-santos-atrasa-salarios-e-13-de-jogadores-1.1205628",
+     "data_articolo": "2026-12-19",
      "giro": "mattino"
     },
     {
      "tema": "altro",
-     "query": "Santos notícias salários elenco 28 dezembro 2026",
-     "lingua": "pt",
+     "query": "Santos próximo jogo janeiro 2027 horário",
+     "lingua": "portoghese",
      "esito": "nulla",
      "url": null,
      "data_articolo": null,
@@ -250,12 +214,12 @@
     },
     {
      "tema": "soldi",
-     "query": "Santos salários atrasados pagamento dezembro 2026",
-     "lingua": "pt",
+     "query": "Santos FC salários atraso dezembro 2026 A Tribuna",
+     "lingua": "portoghese",
      "esito": "vecchia",
-     "url": "https://www.oliberal.com/esportes/em-meio-a-renovacoes-de-neymar-e-vingadores-santos-atrasa-salarios-e-13-de-jogadores-1.1205628",
-     "data_articolo": "2026-12-19",
-     "giro": "pomeriggio"
+     "url": "https://www.tribunadosertao.com.br/esportes/2026/12/17/1047897-santos-toma-medida-para-quitar-salarios-atrasados-apura-jornalista",
+     "data_articolo": "2026-12-17",
+     "giro": "mattino"
     }
    ],
    "fonti": [
@@ -278,25 +242,34 @@
    "paese": "Corea del Sud",
    "tipo": "stipendi",
    "livello": "basso",
-   "stato": "in_calo",
+   "stato": "attiva",
    "motivo": "Stipendi non pagati da circa due mesi (novembre non pagato per intero, buco di bilancio di circa 1,5 miliardi di won). I giocatori hanno protestato davanti alla sede prima di una gara casalinga. Il 18/12 la lega ha deciso di prestare l'intero importo se il club lo chiede; il GM si è dimesso e l'iscrizione alla K League 2025/26 è in dubbio.",
-   "andamento": "30/12: nessuna notizia datata dopo il 19/12 (Starnews Korea 18/12; Xportsnews 14/12). Prestito della lega non confermato da fonte datata.",
-   "novita": "18/12 (Star News Korea): la lega valuta il prestito dell'intero stipendio; GM dimissionario. Nessuna notizia nuova nelle ultime 72 ore.",
+   "andamento": "31/12: il 18/12 la lega ha deciso di prestare l'intero importo dei stipendi arretrati, se il club lo chiede; GM dimissionario; buco di circa 1,5 miliardi di won. Prestito non confermato da fonte letta. Campionato in pausa invernale.",
+   "novita": "29/12 (Khan Sports): titolo 'Paju rischia l'espulsione' (solo il titolo è stato verificato; contenuto non letto). Nessuna decisione della lega datata oltre il 18/12.",
    "assenze": {
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Decisione della lega sul prestito non confermata da fonte datata successiva al 18/12. Prossima partita non trovata (campionato in pausa invernale).",
+   "da_verificare": "Contenuto dell'articolo del 29/12 da verificare; decisione della lega sul prestito non confermata. Prossima partita non trovata (pausa invernale).",
    "segnalata_dal": "2026-12-20",
    "prima_notizia": "2026-12-18",
-   "ultima_notizia": "2026-12-19",
-   "controllato_il": "2026-12-30T09:15:00+01:00",
+   "ultima_notizia": "2026-12-29",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
    "problema_in_corso": false,
    "ricerche_fatte": [
     {
      "tema": "soldi",
-     "query": "Paju FC K League 2 salary unpaid loan league December 2026",
-     "lingua": "en",
+     "query": "파주 임금 체불",
+     "lingua": "coreano",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null,
+     "giro": "mattino"
+    },
+    {
+     "tema": "soldi",
+     "query": "Paju FC unpaid salaries league loan",
+     "lingua": "inglese",
      "esito": "vecchia",
      "url": "https://www.starnewskorea.com/en/sports/2026/12/18/2026121817412862331",
      "data_articolo": "2026-12-18",
@@ -304,43 +277,16 @@
     },
     {
      "tema": "soldi",
-     "query": "파주 프로축구 임금 체불 연맹 대여 2026년 12월",
-     "lingua": "ko",
-     "esito": "vecchia",
-     "url": "https://www.xportsnews.com/article/2219635",
-     "data_articolo": "2026-12-14",
-     "giro": "mattino"
-    },
-    {
-     "tema": "soldi",
-     "query": "파주 프런티어 선수단 급여 지급 대여 신청 12월 28일",
-     "lingua": "ko",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "mattino"
-    },
-    {
-     "tema": "altro",
-     "query": "Paju Frontier K League 2 next match schedule January 2027",
-     "lingua": "en",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "mattino"
-    },
-    {
-     "tema": "soldi",
-     "query": "임금 체불 선수 K리그 2026년 12월",
+     "query": "파주 구단 연맹 대출 임금 12월",
      "lingua": "coreano",
-     "esito": "vecchia",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900190",
-     "data_articolo": "2026-12-18",
-     "giro": "pomeriggio"
+     "esito": "nuova",
+     "url": "https://sports.khan.co.kr/article/202612291233003",
+     "data_articolo": "2026-12-29",
+     "giro": "mattino"
     }
    ],
    "fonti": [
-    "https://www.starnewskorea.com/en/sports/2026/12/18/2026121817412862331",
+    "https://sports.khan.co.kr/article/202612291233003",
     "https://www.starnewskorea.com/en/sports/2026/12/18/2026121817412862331",
     "https://m.anewsa.com/article_sub3.php?number=3230219"
    ],
@@ -354,9 +300,9 @@
    "tipo": "stipendi",
    "livello": "medio",
    "stato": "in_calo",
-   "problema_in_corso": true,
+   "problema_in_corso": false,
    "motivo": "Stipendi, direitos de imagem, 13º e vale-alimentação in ritardo da mesi; dal 26/12 i giocatori rifiutano di tornare agli allenamenti e l'inizio della preparazione è rinviato al 2/1/2027.",
-   "andamento": "30/12: nessuna notizia datata nuova dopo il 23/12 (abola.pt, tportal). Ripresa dei lavori fissata al 2/1/2027 (fonti del 22/12). Debiti su salari, direitos de imagem e 13º non confermati come saldati.",
+   "andamento": "31/12: nessuna notizia datata dopo il 23/12. Ripresa dei lavori fissata al 2/1/2027 (fonti del 22-23/12). Pagamenti arretrati non confermati. Prima partita 2027: Paulistão 8/9 gennaio, fuori dalla finestra di 7 giorni.",
    "novita": "23/12 (tportal.hr, abola.pt): giocatori rifiutano di tornare agli allenamenti dal 26/12 per stipendi e direitos de imagem in ritardo; preparazione rinviata al 2/1/2027. 22/12 (Times Brasil/Mixvale): ritardi su stipendi CLT, 13º e vale-alimentação.",
    "assenze": {
     "difesa": null,
@@ -372,45 +318,36 @@
    ],
    "prima_notizia": "2026-12-22",
    "ultima_notizia": "2026-12-22",
-   "controllato_il": "2026-12-30T09:15:00+01:00",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
    "id_flashscore": null,
    "nome_flashscore": null,
    "ricerche_fatte": [
     {
      "tema": "soldi",
-     "query": "Corinthians salários atrasados direitos de imagem 13º jogadores treino",
-     "lingua": "pt",
-     "esito": "vecchia",
-     "url": "https://www.folhape.com.br/esportes/corinthians-chega-ao-quinto-mes-de-atraso-no-pagamento-dos-direitos-de/531057/",
-     "data_articolo": null,
-     "giro": "mattino"
-    },
-    {
-     "tema": "altro",
-     "query": "Corinthians reapresentação 2 de janeiro 2027 jogadores pagamento direitos de imagem quitado",
-     "lingua": "pt",
-     "esito": "vecchia",
-     "url": "https://m.imirante.com/esporte/brasil/2026/12/22/corinthians-define-reapresentacao-elenco-2027",
-     "data_articolo": "2026-12-22",
-     "giro": "mattino"
-    },
-    {
-     "tema": "soldi",
-     "query": "Corinthians jogadores recusam treinar salários atrasados motim dezembro 2026",
-     "lingua": "pt",
+     "query": "Corinthians salários atrasados treino jogadores recusam",
+     "lingua": "portoghese",
      "esito": "vecchia",
      "url": "https://www.abola.pt/noticias/motim-no-corinthians-jogadores-recusam-se-a-treinar-devido-a-salarios-em-atraso-2026122310075916962",
      "data_articolo": "2026-12-23",
      "giro": "mattino"
     },
     {
+     "tema": "altro",
+     "query": "Corinthians jogo janeiro 2027 Paulistão data horário",
+     "lingua": "portoghese",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null,
+     "giro": "mattino"
+    },
+    {
      "tema": "soldi",
-     "query": "Corinthians salários jogadores treino dezembro 2026",
-     "lingua": "pt",
+     "query": "Corinthians pagamento salários direitos de imagem dezembro 2026",
+     "lingua": "portoghese",
      "esito": "vecchia",
-     "url": "https://www.lance.com.br/corinthians/corinthians-atrasa-direitos-de-imagem-salarios-13o-e-vale-alimentacao-de-natal.html",
-     "data_articolo": "2026-12-22",
-     "giro": "pomeriggio"
+     "url": "https://www.oliberal.com/esportes/corinthians-chega-ao-quinto-mes-de-atraso-no-pagamento-dos-direitos-de-imagem-1.1206349",
+     "data_articolo": "2026-12-21",
+     "giro": "mattino"
     }
    ]
   },
@@ -424,7 +361,7 @@
    "stato": "attiva",
    "problema_in_corso": true,
    "motivo": "Esonerato l'allenatore Gary O'Neil dopo sei mesi, dopo la sconfitta per 4-0 con il Brighton (ITV, 21/12).",
-   "andamento": "30/12: ricerche su allenatore e assenze senza risultati datati nel periodo; nessun nuovo allenatore confermato; Sone Aluko ad interim (ultima fonte datata 26/12).",
+   "andamento": "31/12: nessuna notizia datata dopo il 26/12. Sone Aluko ad interim (ultima fonte datata 26/12). Nuovo allenatore non confermato. Esonero di O'Neil: fonte datata 21/12 (ITV).",
    "novita": "26/12 (Yahoo Sports): Sone Aluko in panchina ad interim dopo l'esonero di Gary O'Neil; pareggio 0-0 con il Brentford.",
    "assenze": {
     "difesa": null,
@@ -438,63 +375,36 @@
    ],
    "prima_notizia": "2026-12-21",
    "ultima_notizia": "2026-12-26",
-   "controllato_il": "2026-12-30T16:08:45+01:00",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
    "id_flashscore": null,
    "nome_flashscore": null,
    "ricerche_fatte": [
     {
-     "tema": "infortuni",
-     "query": "Arsenal vs Ipswich Town 2 January 2027 team news injuries suspensions Furlong Palacios",
-     "lingua": "en",
-     "esito": "vecchia",
-     "url": "https://www.sportsmole.co.uk/football/ipswich-town/top-four-race/team-news/ipswich-vs-arsenal-injury-suspension-list-predicted-xis_570598.html",
-     "data_articolo": null,
-     "giro": "mattino"
-    },
-    {
      "tema": "panchina",
-     "query": "Ipswich Town manager sacked December 2026 O'Neil",
-     "lingua": "en",
-     "esito": "vecchia",
-     "url": "https://www.itv.com/news/anglia/2026-12-21/ipswich-town-sack-manager-gary-oneil-after-six-months-in-charge",
-     "data_articolo": "2026-12-21",
-     "giro": "mattino"
-    },
-    {
-     "tema": "infortuni",
-     "query": "Ipswich Town injury news Furlong Palacios team news December 2026",
-     "lingua": "en",
-     "esito": "nuova",
-     "url": "https://news.bet365.com/en-gb/article/ipswich-v-brentford-confirmed-lineups-and-team-news/2026122613311791003",
-     "data_articolo": "2026-12-26",
-     "giro": "mattino"
-    },
-    {
-     "tema": "panchina",
-     "query": "Ipswich Town new head coach appointed after Gary O'Neil sacked Sone Aluko interim",
+     "query": "Ipswich Town head coach appointed Aluko interim",
      "lingua": "inglese",
      "esito": "nulla",
      "url": null,
      "data_articolo": null,
-     "giro": "pomeriggio"
+     "giro": "mattino"
     },
     {
      "tema": "infortuni",
-     "query": "Arsenal injury news Furlong Palacios Ipswich Town January 2027",
+     "query": "Ipswich Arsenal preview injuries team news January 2027",
      "lingua": "inglese",
-     "esito": "vecchia",
-     "url": "https://dailycannon.com/2026/09/ipswich-injuries-arsenal-league-cup/",
+     "esito": "nulla",
+     "url": null,
      "data_articolo": null,
-     "giro": "pomeriggio"
+     "giro": "mattino"
     },
     {
-     "tema": "altro",
-     "query": "Ipswich Town news this week December 2026",
+     "tema": "panchina",
+     "query": "Ipswich Town news East Anglian Daily Times Ipswich Star manager",
      "lingua": "inglese",
      "esito": "vecchia",
-     "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Ipswich+Town/Transfer+News?type=ln",
-     "data_articolo": "2026-09-03",
-     "giro": "pomeriggio"
+     "url": "https://www.itv.com/news/anglia/2026-12-21/ipswich-town-sack-manager-gary-oneil-after-six-months-in-charge",
+     "data_articolo": "2026-12-21",
+     "giro": "mattino"
     }
    ]
   },
@@ -509,165 +419,52 @@
    "paese": "Italia",
    "campionato": "Serie A",
    "tipo": "spogliatoio",
-   "livello": "medio",
-   "stato": "attiva",
+   "livello": "basso",
+   "stato": "in_calo",
    "motivo": "Spogliatoio diviso dopo sette sconfitte in quattordici gare: il presidente De Laurentiis ha criticato pubblicamente Allegri e alcuni giocatori (TMW, 23/12).",
-   "andamento": "30/12: nessuna notizia datata dopo il 23/12 (TMW). Le dichiarazioni su Allegri 'nel 2027' (DAZN) e sulla difesa di Marin e Lang non hanno data leggibile: non usate.",
+   "andamento": "31/12: 8 giorni dall'ultima notizia (23/12, TMW). Nessuna notizia datata dopo il 23/12. Prossimo controllo: al 10º giorno (2/1) il limite per lo spogliatoio porta alla rimozione se non arrivano notizie datate.",
    "novita": "23/12 (TMW): De Laurentiis spacca lo spogliatoio; Allegri sotto accusa pubblica. Dettagli riportati da fonti non verificate (ilsussidiario non leggibile).",
    "assenze": {
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Prossima partita: Parma–Napoli, domenica 3 gennaio 2027 (18:00 italiane indicato dal club; orario ufficiale Lega non trovato). Assenze per la partita non confermate da fonte datata.",
+   "da_verificare": "Parma–Napoli 3/1/2027: orario non confermato dalla Lega (fonti diverse: 15:00, 17:00, 18:00 GMT, 12:30 CET). Assenze per la partita non confermate da fonte datata.",
    "segnalata_dal": "2026-12-27",
    "prima_notizia": "2026-12-07",
    "ultima_notizia": "2026-12-23",
-   "controllato_il": "2026-12-30T16:08:45+01:00",
-   "problema_in_corso": true,
+   "controllato_il": "2026-12-31T09:19:04+01:00",
+   "problema_in_corso": false,
    "ricerche_fatte": [
     {
      "tema": "altro",
-     "query": "Napoli Allegri notizie 28 dicembre 2026",
-     "lingua": "it",
-     "esito": "nuova",
-     "url": "https://www.ilsussidiario.net/news/calciomercato-napoli-news-allegri-ne-scarica-due-arriva-un-giovane-dallolanda-oggi-27-dicembre-2026/3032839/",
-     "data_articolo": "2026-12-27",
+     "query": "Napoli spogliatoio De Laurentiis Allegri",
+     "lingua": "italiano",
+     "esito": "vecchia",
+     "url": "https://www.fantacalcio.it/news/calcio-italia/07_11_2026/de-laurentiis-conferenza-di-allegri-cancellata-l-ho-deciso-io-500421",
+     "data_articolo": "2026-11-07",
      "giro": "mattino"
     },
     {
      "tema": "altro",
-     "query": "Parma Napoli 3 gennaio 2027 orario",
-     "lingua": "it",
+     "query": "Parma Napoli 3 gennaio 2027 orario Lega Serie A",
+     "lingua": "italiano",
      "esito": "nulla",
      "url": null,
      "data_articolo": null,
      "giro": "mattino"
-    },
-    {
-     "tema": "panchina",
-     "query": "Napoli De Laurentiis Allegri spogliatoio ultime notizie",
-     "lingua": "it",
-     "esito": "vecchia",
-     "url": "https://tuttomercatoweb.com/serie-a/napoli-de-laurentiis-spacca-spogliatoio-diviso-tocca-allegri-2306673",
-     "data_articolo": "2026-12-23",
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "panchina",
-     "query": "Napoli Allegri De Laurentiis spogliatoio diviso notizie dicembre 2026",
-     "lingua": "italiano",
-     "esito": "vecchia",
-     "url": "https://observador.pt/2026/12/21/um-tweet-uma-chamada-para-a-televisao-uma-garantia-o-caos-do-napoles-tem-de-laurentiis-como-protagonista/",
-     "data_articolo": "2026-12-21",
-     "giro": "pomeriggio"
     },
     {
      "tema": "infortuni",
-     "query": "Napoli infortuni squalifiche Parma gennaio 2027 formazione Allegri",
+     "query": "Napoli infortunati squalificati Parma",
      "lingua": "italiano",
      "esito": "vecchia",
-     "url": "https://www.fantacalcio.it/news/calcio-italia/06_11_2026/napoli-tanti-assenti-con-la-lazio-un-solo-dubbio-per-allegri-500348",
-     "data_articolo": "2026-11-06",
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "altro",
-     "query": "Parma-Napoli orario ufficiale Lega Serie A 3 gennaio 2027",
-     "lingua": "italiano",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "pomeriggio"
+     "url": "https://www.90min.com/it/le-probabili-formazioni-di-parma-napoli-serie-a-12-04-2026",
+     "data_articolo": "2026-04-12",
+     "giro": "mattino"
     }
    ],
    "fonti": [
     "https://tuttomercatoweb.com/serie-a/napoli-de-laurentiis-spacca-spogliatoio-diviso-tocca-allegri-2306673"
-   ]
-  },
-  {
-   "id": "fiorentina",
-   "squadra": "Fiorentina",
-   "nome_flashscore": null,
-   "id_flashscore": null,
-   "alias": [
-    "ACF Fiorentina"
-   ],
-   "paese": "Italia",
-   "campionato": "Serie A",
-   "tipo": "spogliatoio",
-   "livello": "basso",
-   "stato": "in_calo",
-   "motivo": "Allenatore Vanoli in bilico dopo la sconfitta col Bologna (20/12): il DS Paratici definisce la situazione inaccettabile ma conferma il tecnico (La Nazione, 20/12).",
-   "andamento": "30/12: nessuna notizia datata dopo il 20/12 su esonero o conferma di Vanoli. Limite spogliatoio: 10 giorni dall'ultima notizia (20/12): da togliere dal 31/12 se non arrivano notizie datate.",
-   "novita": "20/12 (La Nazione): DS Paratici definisce inaccettabile il rendimento; Vanoli confermato.",
-   "assenze": {
-    "difesa": null,
-    "attacco": null
-   },
-   "da_verificare": "Prossima partita non confermata: fonti in conflitto e non datate (Lazio in casa 2/1 per Virgilio Sport; Milan 6/1 per La Nazione). Verificare su sito ACF o Lega Serie A.",
-   "segnalata_dal": "2026-12-27",
-   "prima_notizia": "2026-12-20",
-   "ultima_notizia": "2026-12-20",
-   "controllato_il": "2026-12-30T16:08:45+01:00",
-   "problema_in_corso": false,
-   "ricerche_fatte": [
-    {
-     "tema": "panchina",
-     "query": "Fiorentina Vanoli dicembre 2026 Bologna Paratici fiducia",
-     "lingua": "it",
-     "esito": "vecchia",
-     "url": "https://www.fantacalcio.it/news/calcio-italia/15_12_2026/fiorentina-confermata-la-fiducia-a-vanoli-le-ultime-502060",
-     "data_articolo": "2026-12-15",
-     "giro": "mattino"
-    },
-    {
-     "tema": "panchina",
-     "query": "Fiorentina Vanoli ultime notizie 29 dicembre 2026",
-     "lingua": "it",
-     "esito": "vecchia",
-     "url": null,
-     "data_articolo": "2026-12-26",
-     "giro": "mattino"
-    },
-    {
-     "tema": "panchina",
-     "query": "Fiorentina Vanoli esonero notizie dicembre 2026",
-     "lingua": "it",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "panchina",
-     "query": "Vanoli Fiorentina esonero",
-     "lingua": "italiano",
-     "esito": "vecchia",
-     "url": "https://tg24.sky.it/sport/2026/09/07/fiorentina-vanoli-allenatore",
-     "data_articolo": "2026-09-07",
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "altro",
-     "query": "Fiorentina prossima partita gennaio 2027 calendario",
-     "lingua": "italiano",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "infortuni",
-     "query": "Fiorentina infortunati squalificati gennaio 2027",
-     "lingua": "italiano",
-     "esito": "vecchia",
-     "url": "https://sport.sky.it/calcio/serie-a/2026/01/13/serie-a-indisponibili-infortunati-squalificati-giornata-21",
-     "data_articolo": "2026-01-13",
-     "giro": "pomeriggio"
-    }
-   ],
-   "fonti": [
-    "https://www.lanazione.it/sport/fiorentina-paratici-xlqjxg7t"
    ]
   },
   {
@@ -691,68 +488,41 @@
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Prossima partita non trovata nelle ricerche; campionato da verificare. Da riprendere al prossimo giro: pagamento dei crediti e ripresa degli allenamenti.",
+   "da_verificare": "Prossima partita non trovata; campionato da verificare. Pagamento dei crediti e ripresa degli allenamenti non confermati.",
    "fonti": [
     "https://aftabnews.ir/fa/news/1084970/عصبانیت-بازیکنان-صنعت-نفت-از-وضعیت-مالی",
     "https://www.mehrnews.com/news/7053198"
    ],
    "prima_notizia": "2026-12-21",
    "ultima_notizia": "2026-12-25",
-   "controllato_il": "2026-12-30T16:08:45+01:00",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
    "ricerche_fatte": [
     {
      "tema": "soldi",
-     "query": "صنعت نفت آبادان بازیکنان تمرین مطالبات دی ۱۴۰۵",
-     "lingua": "fa",
+     "query": "صنعت نفت آبادان مطالبات بازیکنان",
+     "lingua": "persiano",
+     "esito": "vecchia",
+     "url": "https://www.mehrnews.com/news/7053198",
+     "data_articolo": "2026-12-25",
+     "giro": "mattino"
+    },
+    {
+     "tema": "soldi",
+     "query": "Sanat Naft Abadan salary unpaid players training",
+     "lingua": "inglese",
      "esito": "vecchia",
      "url": "https://aftabnews.ir/fa/news/1084970/عصبانیت-بازیکنان-صنعت-نفت-از-وضعیت-مالی",
      "data_articolo": "2026-12-21",
      "giro": "mattino"
     },
     {
-     "tema": "soldi",
-     "query": "Sanat Naft Abadan players training boycott wages December 2026",
-     "lingua": "en",
-     "esito": "nulla",
-     "url": null,
-     "data_articolo": null,
-     "giro": "mattino"
-    },
-    {
-     "tema": "soldi",
-     "query": "صنعت نفت آبادان دستمزد بازیکنان دی ۱۴۰۵ تمرین",
-     "lingua": "fa",
-     "esito": "vecchia",
-     "url": "https://www.mehrnews.com/news/7053198",
-     "data_articolo": "2026-12-25",
-     "giro": "mattino"
-    },
-    {
-     "tema": "soldi",
-     "query": "سنت نفت آبادان حقوق بازیکنان",
-     "lingua": "persiano",
-     "esito": "vecchia",
-     "url": "https://aftabnews.ir/fa/news/1084970/",
-     "data_articolo": "2026-12-21",
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "panchina",
-     "query": "Sanat Naft Abadan players unpaid salaries refuse training Pourmousavi",
-     "lingua": "inglese/persiano",
-     "esito": "vecchia",
-     "url": "https://www.mehrnews.com/news/7053198",
-     "data_articolo": "2026-12-25",
-     "giro": "pomeriggio"
-    },
-    {
      "tema": "altro",
-     "query": "برنامه هفته نیم‌فصل دوم لیگ برتر ایران صنعت نفت آبادان دیدار",
+     "query": "صنعت نفت آبادان برنامه هفته بعد",
      "lingua": "persiano",
      "esito": "nulla",
      "url": null,
      "data_articolo": null,
-     "giro": "pomeriggio"
+     "giro": "mattino"
     }
    ]
   },
@@ -765,7 +535,7 @@
    "campionato": "Superliga (Liga 1)",
    "tipo": "stipendi",
    "livello": "alto",
-   "stato": "attiva",
+   "stato": "controllo_incompleto",
    "problema_in_corso": true,
    "motivo": "Club in insolvenza dall'agosto 2026 (ProSport, 25/12). Stipendio di novembre, scadente il 25/12, pagato solo in parte: secondo una fonte anonima nessuno avrebbe ricevuto più di 3.000 euro. Protesta dei giocatori alla vigilia di Natale. Dopo il pareggio 1-1 con il Corvinul Hunedoara l'allenatore Marius Șumudică si è dimesso.",
    "andamento": "30/12: nessuna notizia datata nuova nella finestra. Una segnalazione senza data leggibile indica come nuovo allenatore Sandro Perkovic: non confermata, da verificare. Pagamento del saldo non confermato.",
@@ -774,25 +544,16 @@
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Nuovo allenatore (Sandro Perkovic, segnalazione senza data leggibile) non confermato. Prossima partita di campionato non trovata nei 7 giorni. Data del prossimo pagamento non confermata.",
+   "da_verificare": "Nuovo allenatore (Sandro Perkovic, segnalazione senza data) non confermato. Prossima partita: FCSB 16/1/2027 (fuori dalla finestra). Ricerche di oggi senza articoli datati leggibili: stato 'controllo_incompleto', livello non abbassato.",
    "segnalata_dal": "2026-12-29",
    "prima_notizia": "2026-12-25",
    "ultima_notizia": "2026-12-25",
-   "controllato_il": "2026-12-30T09:15:00+01:00",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
    "ricerche_fatte": [
     {
      "tema": "soldi",
-     "query": "CFR Cluj salarii noiembrie plată jucători insolvență decembrie 2026",
-     "lingua": "ro",
-     "esito": "vecchia",
-     "url": "https://www.prosport.ro/fotbal-intern/liga-1/fotbalisti-cfr-revoltati-bani-conturi-ajun-craciun-20595263",
-     "data_articolo": null,
-     "giro": "mattino"
-    },
-    {
-     "tema": "panchina",
-     "query": "CFR Cluj antrenor nou după demisia lui Șumudică, următorul meci",
-     "lingua": "ro",
+     "query": "CFR Cluj salarii jucători neplătite",
+     "lingua": "rumeno",
      "esito": "nulla",
      "url": null,
      "data_articolo": null,
@@ -800,39 +561,21 @@
     },
     {
      "tema": "panchina",
-     "query": "CFR Cluj Sandro Perkovic head coach next match",
-     "lingua": "en",
+     "query": "CFR Cluj antrenor nou Perkovic",
+     "lingua": "rumeno",
      "esito": "nulla",
      "url": null,
      "data_articolo": null,
      "giro": "mattino"
     },
     {
-     "tema": "soldi",
-     "query": "CFR Cluj salarii jucători plata decembrie 2026",
-     "lingua": "ro",
-     "esito": "vecchia",
-     "url": "https://www.prosport.ro/fotbal-intern/liga-1/fotbalisti-cfr-revoltati-bani-conturi-ajun-craciun-20595263",
-     "data_articolo": "2026-12-25",
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "soldi",
-     "query": "CFR Cluj salarii jucători",
+     "tema": "altro",
+     "query": "CFR Cluj program meci ianuarie 2027 Liga 1",
      "lingua": "rumeno",
      "esito": "nulla",
-     "url": "https://spotmedia.ro/stiri/sport/cfr-cluj-anunta-de-cand-nu-au-mai-fost-platiti-jucatorii",
+     "url": null,
      "data_articolo": null,
-     "giro": "pomeriggio"
-    },
-    {
-     "tema": "panchina",
-     "query": "CFR Cluj antrenor demisie decembrie 2026 salariu neplatit",
-     "lingua": "rumeno",
-     "esito": "nulla",
-     "url": "https://actualdecluj.ro/?p=298491",
-     "data_articolo": null,
-     "giro": "pomeriggio"
+     "giro": "mattino"
     }
    ],
    "fonti": [
@@ -854,29 +597,47 @@
    "stato": "attiva",
    "problema_in_corso": false,
    "motivo": "Destituiti il DT Mario Acevedo e l'assistente Dwight Pezzarossi il 22/12 dopo la sconfitta in finale dell'Apertura 2026 con Xelajú MC (Emisora Unidas, 22/12).",
-   "andamento": "30/12: La Tribuna (Honduras, 27/12) indica Mauricio Tapia come nuovo DT per il Clausura 2027: non confermato da fonte guatemalteca.",
+   "andamento": "31/12: Mauricio Tapia annunciato dal club il 26/12 (Emisoras Unidas, fonte guatemalteca datata). Nessuna notizia datata 28-31/12. Nessuna partita trovata nei 7 giorni.",
    "novita": "22/12 (Emisora Unidas): esonerati DT e assistente. 27/12 (La Tribuna, non guatemalteca): nuovo DT Tapia, da confermare.",
    "assenze": {
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Prossima partita non trovata. Nuovo allenatore da confermare con fonte guatemalteca.",
+   "da_verificare": "Nuovo DT Mauricio Tapia annunciato dal club il 26/12 (fonte guatemalteca); non ancora alla guida di una partita. Prossima partita di Clausura 2027 non trovata.",
    "fonti": [
     "https://emisorasunidas.com/deportes/2026/12/22/mario-acevedo-y-dwight-pezzarossi-quedan-fuera-de-municipal/",
     "https://www.latribuna.hn/2026/12/27/el-argentino-mauricio-tapia-es-el-nuevo-tecnico-del-municipal/"
    ],
    "prima_notizia": "2026-12-22",
    "ultima_notizia": "2026-12-27",
-   "controllato_il": "2026-12-30T16:08:45+01:00",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
    "ricerche_fatte": [
     {
      "tema": "panchina",
-     "query": "Municipal Comunicaciones Guatemala diciembre 2026 entrenador despedido lesionados",
+     "query": "Municipal Tapia director técnico Clausura 2027",
      "lingua": "spagnolo",
-     "esito": "nuova",
-     "url": "https://www.latribuna.hn/2026/12/27/el-argentino-mauricio-tapia-es-el-nuevo-tecnico-del-municipal/",
-     "data_articolo": "2026-12-27",
-     "giro": "pomeriggio"
+     "esito": "vecchia",
+     "url": "https://emisorasunidas.com/deportes/2026/12/26/mauricio-tapia-es-nuevo-entrenador-de-municipal/?amp=1",
+     "data_articolo": "2026-12-26",
+     "giro": "mattino"
+    },
+    {
+     "tema": "soldi",
+     "query": "Municipal Guatemala jugadores salarios pagos",
+     "lingua": "spagnolo",
+     "esito": "vecchia",
+     "url": "https://emisorasunidas.com/2020/05/21/municipal-llega-acuerdo-con-jugadores-termina-temporada/?amp=1",
+     "data_articolo": "2020-05-21",
+     "giro": "mattino"
+    },
+    {
+     "tema": "altro",
+     "query": "Municipal Guatemala próximo partido enero 2027",
+     "lingua": "spagnolo",
+     "esito": "vecchia",
+     "url": "https://emisorasunidas.com/deportes/2026/12/15/definido-el-inicio-del-clausura-2027-de-la-liga-nacional/",
+     "data_articolo": "2026-12-15",
+     "giro": "mattino"
     }
    ]
   },
@@ -895,28 +656,259 @@
    "stato": "attiva",
    "problema_in_corso": false,
    "motivo": "Risoluzione del contratto con l'allenatore Yokouchi Akinobu il 27/12; sostituito da Kidamori Daisuke. Squadra 16ª in J2 al momento dell'annuncio (footballchannel.jp, 27/12).",
-   "andamento": "30/12: nessun dato successivo al 27/12. Il nuovo allenatore non ha ancora diretto partite ufficiali nel periodo verificato.",
+   "andamento": "31/12: unica notizia datata sulla risoluzione del contratto di Yokouchi e nomina di Kidamori (27/12, Football Channel). Nessun dato successivo. Stagione J2 in pausa.",
    "novita": "27/12 (Football Channel): esonero di Yokouchi, arrivo di Kidamori.",
    "assenze": {
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Prima partita di Kidamori e prossimo turno non verificati.",
+   "da_verificare": "Prima partita di Kidamori e prossimo turno non verificati (J2 in pausa). Una data 21/02/2027 citata in un riassunto non è verificata su fonte primaria: nessuna partita inserita.",
    "fonti": [
     "https://www.footballchannel.jp/2026/12/27/post1064524/"
    ],
    "prima_notizia": "2026-12-27",
    "ultima_notizia": "2026-12-27",
-   "controllato_il": "2026-12-30T16:08:45+01:00",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
    "ricerche_fatte": [
     {
      "tema": "panchina",
-     "query": "監督 解任 12月 2026 J1 J2 J3",
+     "query": "モンテディオ山形 監督 解任 横内",
      "lingua": "giapponese",
-     "esito": "nuova",
+     "esito": "vecchia",
      "url": "https://www.footballchannel.jp/2026/12/27/post1064524/",
      "data_articolo": "2026-12-27",
-     "giro": "pomeriggio"
+     "giro": "mattino"
+    },
+    {
+     "tema": "altro",
+     "query": "モンテディオ山形 2027 開幕 日程",
+     "lingua": "giapponese",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null,
+     "giro": "mattino"
+    },
+    {
+     "tema": "panchina",
+     "query": "Montedio Yamagata Kidamori manager",
+     "lingua": "inglese",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null,
+     "giro": "mattino"
+    }
+   ]
+  },
+  {
+   "id": "club-brugge",
+   "squadra": "Club Brugge",
+   "nome_flashscore": null,
+   "id_flashscore": null,
+   "alias": [],
+   "paese": "Belgio",
+   "campionato": "Jupiler Pro League",
+   "tipo": "spogliatoio",
+   "livello": "medio",
+   "stato": "attiva",
+   "problema_in_corso": true,
+   "motivo": "Allenatore Ivan Leko in bilico dopo il 2-2 col Charleroi: secondo la stampa belga la dirigenza sportiva è divisa sul suo futuro (27-28/12).",
+   "andamento": "28/12 (Voetbalkrant): dibattito sul cambio di allenatore, nessuna decisione datata.",
+   "novita": "27/12 e 28/12 (Voetbalkrant): dirigenza divisa sul futuro di Leko.",
+   "assenze": {
+    "difesa": null,
+    "attacco": null
+   },
+   "da_verificare": "Nessuna partita nei prossimi 7 giorni (prossima: SK Beveren in trasferta, 15/1/2027, 20:45, una sola fonte). Decisione sul tecnico non confermata.",
+   "fonti": [
+    "https://www.voetbalkrant.com/nieuws/2026-12-28/degryse-legt-haarfijn-uit-of-trainerswissel-bij-club-brugge-de-oplossing-is",
+    "https://www.voetbalkrant.com/nieuws/2026-12-27/match-reactie-ivan-leko-voelt-de-bui-al-hangen-bij-club-brugge-en-reageert-met-opvallend-weerwoord",
+    "https://www.voetbalkrant.com/nieuws/2026-12-12/analyse-een-nicky-hayen-scenario-voor-ivan-leko-hij-voelt-de-bui-al-hangen"
+   ],
+   "prima_notizia": "2026-12-12",
+   "ultima_notizia": "2026-12-28",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
+   "segnalata_dal": "2026-12-31",
+   "ricerche_fatte": [
+    {
+     "tema": "panchina",
+     "query": "Jupiler Pro League coach onder druk december 2026",
+     "lingua": "neerlandese",
+     "esito": "vecchia",
+     "url": "https://www.voetbalkrant.com/nieuws/2026-12-12/analyse-een-nicky-hayen-scenario-voor-ivan-leko-hij-voelt-de-bui-al-hangen",
+     "data_articolo": "2026-12-12",
+     "giro": "mattino"
+    },
+    {
+     "tema": "altro",
+     "query": "Club Brugge Ivan Leko volgende wedstrijd januari 2027",
+     "lingua": "neerlandese",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null,
+     "giro": "mattino"
+    }
+   ]
+  },
+  {
+   "id": "alajuelense",
+   "squadra": "Alajuelense",
+   "nome_flashscore": null,
+   "id_flashscore": null,
+   "alias": [],
+   "paese": "Costa Rica",
+   "campionato": "Primera División",
+   "tipo": "spogliatoio",
+   "livello": "medio",
+   "stato": "attiva",
+   "problema_in_corso": true,
+   "motivo": "Óscar Ramírez non continua come allenatore dopo l'eliminazione contro Cartaginés; il club cerca un sostituto a poche settimane dal Clausura 2027.",
+   "andamento": "27/12 (Prensa Libre, La Nación): annuncio della separazione. Nessun nuovo allenatore datato trovato.",
+   "novita": "27/12 (Prensa Libre): il club annuncia che Óscar Ramírez non seguirà.",
+   "assenze": {
+    "difesa": null,
+    "attacco": null
+   },
+   "da_verificare": "Prossima partita non trovata (primo match del Clausura 2027 contro San Carlos, data non verificata): nessuna partita inserita.",
+   "fonti": [
+    "https://www.prensalibre.com/deportes/futbol-internacional/alajuelense-anuncia-la-salida-de-oscar-ramirez-tras-la-eliminacion-ante-cartagines-breaking/",
+    "https://www.nacion.com/puro-deporte/futbol/alajuelense-anuncia-que-oscar-ramirez-no-seguira/7JHVG6AAUZHOBEQQOZIJTJUP2U/story/"
+   ],
+   "prima_notizia": "2026-12-27",
+   "ultima_notizia": "2026-12-27",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
+   "segnalata_dal": "2026-12-31",
+   "ricerche_fatte": [
+    {
+     "tema": "panchina",
+     "query": "Liga Nacional Costa Rica entrenador destituido diciembre 2026",
+     "lingua": "spagnolo",
+     "esito": "vecchia",
+     "url": "https://www.nacion.com/puro-deporte/futbol/alajuelense-anuncia-que-oscar-ramirez-no-seguira/7JHVG6AAUZHOBEQQOZIJTJUP2U/story/",
+     "data_articolo": "2026-12-27",
+     "giro": "mattino"
+    },
+    {
+     "tema": "panchina",
+     "query": "Alajuelense Óscar Ramírez salida nuevo entrenador próximo partido enero 2027",
+     "lingua": "spagnolo",
+     "esito": "vecchia",
+     "url": "https://www.prensalibre.com/deportes/futbol-internacional/alajuelense-anuncia-la-salida-de-oscar-ramirez-tras-la-eliminacion-ante-cartagines-breaking/",
+     "data_articolo": "2026-12-27",
+     "giro": "mattino"
+    }
+   ]
+  },
+  {
+   "id": "manchester-united",
+   "squadra": "Manchester United",
+   "nome_flashscore": null,
+   "id_flashscore": null,
+   "alias": [],
+   "paese": "Inghilterra",
+   "campionato": "Premier League",
+   "tipo": "assenze",
+   "livello": "medio",
+   "stato": "attiva",
+   "problema_in_corso": true,
+   "motivo": "Difesa decimata: Lisandro Martínez, Matthijs de Ligt e Yoro indisponibili, più Sesko, Baleba e Ugarte; squadra in zona bassa della classifica.",
+   "andamento": "26/12 (CaughtOffside): sei assenze pesanti, 35 gol subiti. Nessuna notizia datata negli ultimi 3 giorni sulle assenze: livello abbassato a medio come da regola.",
+   "novita": "26/12 (CaughtOffside): infortuni a Martínez e De Ligt, con Yoro e altri assenti.",
+   "assenze": {
+    "difesa": "Martínez, De Ligt e Yoro indisponibili (fonte 26/12, non confermata negli ultimi 3 giorni)",
+    "attacco": null
+   },
+   "da_verificare": "Prossima partita: Brighton in trasferta, 2/1/2027, orario 12:30 o 15:00 GMT (fonti discordi). Per la regola sulle assenze la partita non è inserita finché non c'è una notizia degli ultimi 3 giorni.",
+   "fonti": [
+    "https://www.caughtoffside.com/2026/12/26/manchester-united-double-injury-blow-lisandro-martinez-matthijs-de-ligt-nottingham-forest/"
+   ],
+   "prima_notizia": "2026-12-14",
+   "ultima_notizia": "2026-12-26",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
+   "segnalata_dal": "2026-12-31",
+   "ricerche_fatte": [
+    {
+     "tema": "infortuni",
+     "query": "Manchester United Pochettino bottom of table December 2026 injuries defenders",
+     "lingua": "inglese",
+     "esito": "vecchia",
+     "url": "https://www.caughtoffside.com/2026/12/26/manchester-united-double-injury-blow-lisandro-martinez-matthijs-de-ligt-nottingham-forest/",
+     "data_articolo": "2026-12-26",
+     "giro": "mattino"
+    },
+    {
+     "tema": "infortuni",
+     "query": "Premier League injury crisis defenders out January 2027",
+     "lingua": "inglese",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null,
+     "giro": "mattino"
+    },
+    {
+     "tema": "altro",
+     "query": "Manchester United next fixture January 2027 Premier League kick-off time",
+     "lingua": "inglese",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null,
+     "giro": "mattino"
+    }
+   ]
+  },
+  {
+   "id": "new-york-cosmos",
+   "squadra": "New York Cosmos",
+   "nome_flashscore": null,
+   "id_flashscore": null,
+   "alias": [],
+   "paese": "USA",
+   "campionato": "USL League One",
+   "tipo": "societa",
+   "livello": "alto",
+   "stato": "attiva",
+   "problema_in_corso": true,
+   "motivo": "Club sospeso: circa sei settimane di stipendi non pagati e trattative d'investimento saltate; non partecipa alla stagione 2027 (fonti secondarie).",
+   "andamento": "23/12 (FootballTransfers): sospensione delle attività. Nessuna notizia datata successiva.",
+   "novita": "23/12 (FootballTransfers): sospensione per stipendi non pagati.",
+   "assenze": {
+    "difesa": null,
+    "attacco": null
+   },
+   "da_verificare": "Fonte primaria non letta (articolo secondario). Nessuna partita nei prossimi 7 giorni.",
+   "fonti": [
+    "https://www.footballtransfers.com/us/transfer-news/us-united-states-mls/2026/12/new-york-cosmos-suspend-operations-after-failing-to-pay-player-wages"
+   ],
+   "prima_notizia": "2026-12-23",
+   "ultima_notizia": "2026-12-23",
+   "controllato_il": "2026-12-31T09:19:04+01:00",
+   "segnalata_dal": "2026-12-31",
+   "ricerche_fatte": [
+    {
+     "tema": "soldi",
+     "query": "USL Championship club unpaid wages players December 2026",
+     "lingua": "inglese",
+     "esito": "vecchia",
+     "url": "https://www.footballtransfers.com/us/transfer-news/us-united-states-mls/2026/12/new-york-cosmos-suspend-operations-after-failing-to-pay-player-wages",
+     "data_articolo": "2026-12-23",
+     "giro": "mattino"
+    },
+    {
+     "tema": "soldi",
+     "query": "New York Cosmos suspend operations unpaid wages December 2026",
+     "lingua": "inglese",
+     "esito": "vecchia",
+     "url": "https://www.footballtransfers.com/us/transfer-news/us-united-states-mls/2026/12/new-york-cosmos-suspend-operations-after-failing-to-pay-player-wages",
+     "data_articolo": "2026-12-23",
+     "giro": "mattino"
+    },
+    {
+     "tema": "altro",
+     "query": "USA MLS USL club unpaid wages December 2026 suspension",
+     "lingua": "inglese",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null,
+     "giro": "mattino"
     }
    ]
   }
@@ -954,7 +946,7 @@
    "squadra_segnalata": "napoli",
    "competizione": "Serie A",
    "favorita_stimata": "incerta",
-   "nota": "Orario da confermare: Calcio Napoli 1926 indica 3 gennaio ore 18:00, Sky Sport 4 gennaio ore 18:00. Nessuna conferma da calendario ufficiale."
+   "nota": "Orario da confermare: fonti discordi (15:00, 17:00, 18:00 GMT, 12:30 CET). Calendario Serie A non confermato dalla Lega."
   }
  ],
  "criterio": "Si segnalano le squadre con problemi (soldi, spogliatoio, società, difesa decimata, attacco sterile), soprattutto quelle di peso, anche se le quote le danno sfavorite. Obiettivo principale: l'avversaria non perde (vince o pareggia). Obiettivo secondario, se la quota è interessante: l'avversaria segna almeno un gol. La quota serve solo come informazione.",
@@ -994,15 +986,22 @@
    "data_rimozione": "2026-12-29",
    "motivo": "Nessuna notizia datata dopo il 14/12 (sciopero degli allenamenti): oltre 14 giorni senza fonte datata che confermi il problema (tabella di decadimento). Ricerche del 29/12: nessuna novità su pagamenti o allenamenti.",
    "ultima_notizia": "2026-12-14"
+  },
+  {
+   "id": "fiorentina",
+   "squadra": "Fiorentina",
+   "data_rimozione": "2026-12-31",
+   "motivo": "Problema spogliatoio (Vanoli in bilico, 20/12): nessuna notizia datata dopo il 20/12, oltre il limite di 10 giorni per lo spogliatoio. Prossima partita non confermata da fonte ACF o Lega.",
+   "ultima_notizia": "2026-12-20"
   }
  ],
  "giro": {
-  "tipo": "pomeriggio",
-  "iniziato": "2026-12-30T16:01:30+01:00",
-  "squadre_controllate": 5,
-  "ricerche_totali": 150,
+  "tipo": "mattino",
+  "iniziato": "2026-12-31T09:11:51+01:00",
+  "squadre_controllate": 11,
+  "ricerche_totali": 137,
   "ricerche_bloccate": 0,
-  "limiti": "Pomeriggio 30/12: circa 150 WebSearch (stima dai report dei sottoagenti; contatore preciso non disponibile). Nessuna bloccata per il budget globale; ogni sottoagente ha rispettato il proprio tetto. Esiti: 0 ricerche proprie; Pyramids–Zamalek verificato dal sottoagente Zamalek (resta da_verificare). Ricontrolli completi: Ipswich, Fiorentina, Napoli, Zamalek (3-4 ricerche ciascuno) e Sanat Naft (3). CFR Cluj e Paju Abadan: solo ricerche registrate, controllo parziale, controllato_il non aggiornato. Santos e Corinthians non ricontrollati (controllo del mattino). Gruppi a–f eseguiti tutti con almeno 3 ricerche in lingua locale; nessun paese in da_recuperare. Non inserita in partite: Zamalek–Wadi Degla 4/1 (orario non confermato). Fiorentina: prossima partita non trovata. Al Ahly (10 assenze per il 28/12) non inserito: partita passata e prossimo match non identificato. Marseille (penalizzazione DNCG 17/12, fonte non letta) non inserito: notizia oltre la finestra di conferma."
+  "limiti": "Giro del 31/12 (giovedì). Ricerche stimate: 33 sulle squadre in lista (11 squadre, tetto 3 ciascuna), 24 sul binario B (Messico/USA/Canada, Centro America, Portogallo/Olanda/Belgio/Scozia/Irlanda, 8 ciascuno), 80 sui gruppi A1-A10 (8 ciascuno). Totale stimato 137; nessuna ricerca bloccata per budget. Esiti: nessun risultato nuovo da chiudere (le due partite in lista sono future); Pyramids–Zamalek resta da_verificare (una sola fonte datata). Fiorentina tolta (spogliatoio oltre 10 giorni, prossima partita non confermata). Aggiunti: Club Brugge, Alajuelense, Manchester United (assenze, livello medio per regola dei 3 giorni, partita non inserita), New York Cosmos (società). Non aggiunti per regole o date non leggibili: Liverpool (malattie, prossima partita non confermata), Olancho FC (data non verificata), FC Volendam (data solo mese), Peñarol (originale oltre 21 giorni non trovato), Marsiglia (DNCG 17/12 senza conferme dopo il 24/12), Fluminense (ultima notizia 11/12), Spokane (squadra chiusa, nessuna partita). CFR Cluj: tutte e 3 le ricerche senza esito leggibile, stato controllo_incompleto. Zamalek, Santos, Corinthians, Paju, Ipswich, Napoli, Sanat Naft, Municipal, Montedio: controllati. Santos e Corinthians: nessuna notizia datata dopo il 23/12, problema_in_corso impostato a false. Club Brugge ha solo 2 ricerche registrate (sotto il minimo di 3)."
  },
  "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
  "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
