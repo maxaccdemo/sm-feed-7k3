@@ -1,6 +1,6 @@
 {
  "versione": 3,
- "aggiornato": "2027-01-02T09:18:24+01:00",
+ "aggiornato": "2027-01-02T16:02:52+01:00",
  "nota": "Orari in ora italiana (ISO 8601 con fuso). Dati raccolti da notizie pubbliche: possono contenere errori, controllare la fonte. Giro del 1/1 mattina (festivo): ricontrollate le 14 squadre in lista e le 6 rimosse degli ultimi 14 giorni; ricerca nei paesi da recuperare; aggiunta Colo-Colo. Binario A e binari B di Europa occidentale, Asia e Sud America atlantico non eseguiti.",
  "esiti_precedenti": [
   {
@@ -247,7 +247,7 @@
    "stato": "attiva",
    "motivo": "Licenza 2027 revocata il 30/12 dalla commissione licenze della K League per arretrati salariali e mancanza di risorse dimostrate. Stipendi non pagati da ottobre (circa 840 milioni di won secondo le fonti del 30/12; la cifra di 1,5 miliardi era lo sponsor mancato), protesta dei giocatori, budget 2027 del comune di Paju tagliato.",
    "andamento": "1/1 pomeriggio: conferma del 30/12 (mt.co.kr, Khan) della revoca della licenza per arretrati e budget comunale tagliato. Procedimento disciplinare separato. Nessun ricorso del club datato.",
-   "novita": "30/12 (Newsis, Sports Khan): la commissione licenze K League revoca la licenza 2027 di Paju Frontier, prima revoca nella storia della K League, per circa 840 milioni di won di stipendi e premi non pagati da ottobre; il prestito per pagare i salari non è stato erogato. 31/12 (Star News): il club può chiedere un riesame entro 7 giorni dalla notifica; nessuna richiesta di riesame ancora confermata. Secondo la lega i giocatori potranno firmare con altri club dal 4/1/2027.",
+   "novita": "30/12 (Newsis): il comitato licenze della K League revoca la licenza 2027; stipendi e indennità ottobre-dicembre ancora non pagati.",
    "assenze": {
     "difesa": null,
     "attacco": null
@@ -256,7 +256,7 @@
    "segnalata_dal": "2026-12-20",
    "prima_notizia": "2026-12-18",
    "ultima_notizia": "2026-12-31",
-   "controllato_il": "2027-01-02T09:18:24+01:00",
+   "controllato_il": "2027-01-02T16:02:52+01:00",
    "problema_in_corso": true,
    "ricerche_fatte": [
     {
@@ -285,17 +285,19 @@
      "url": "https://sports.khan.co.kr/article/202612301810003",
      "data_articolo": "2026-12-30",
      "giro": "mattino"
+    },
+    {
+     "tema": "soldi",
+     "query": "Paju FC 2027 운영 선수 급여 미지급",
+     "lingua": "ko",
+     "esito": "nuova",
+     "url": "https://www.newsis.com/view/NISX20261230_0003930124",
+     "data_articolo": "2026-12-30",
+     "giro": "pomeriggio"
     }
    ],
    "fonti": [
-    "https://www.starnewskorea.com/en/sports/2026/12/31/2026123109452433781",
-    "https://mobile.newsis.com/view/NISX20261230_0003930124",
-    "https://sports.khan.co.kr/article/202612301810003",
-    "https://www.mt.co.kr/sports/2026/12/30/2026123017195714537",
-    "https://www.starnewskorea.com/en/sports/2026/12/30/2026123017195714537",
-    "https://sports.khan.co.kr/article/202612291233003",
-    "https://www.starnewskorea.com/en/sports/2026/12/18/2026121817412862331",
-    "https://m.anewsa.com/article_sub3.php?number=3230219"
+    "newsis.com 2026-12-30: licenza 2027 revocata dal comitato; stipendi e indennità ott-dic (circa 840 milioni di won) non pagati"
    ],
    "verif": "Non confermata la richiesta del club né il pagamento. Data della protesta, partita casalinga e prossima partita non trovate."
   },
@@ -374,7 +376,7 @@
     "difesa": null,
     "attacco": null
    },
-   "da_verificare": "Arsenal–Ipswich oggi 2/1 ore 16:00 (orario da confermare: fonti non ufficiali indicano 15:00 GMT). Nuovo allenatore non trovato in fonti datate: le ricerche hanno trovato solo notizie vecchie. Ultima notizia del 26/12: al limite dei 7 giorni.",
+   "da_verificare": "Arsenal–Ipswich oggi 2/1 ore 16:00 (orario da confermare: fonti non ufficiali indicano 15:00 GMT). Nuovo allenatore non trovato in fonti datate: le ricerche hanno trovato solo notizie vecchie. Ultima notizia del 26/12: al limite dei 7 giorni. 2/1 pomeriggio: l'articolo senza data su un nuovo allenatore (Anthony Barry in avvicinamento dopo un esonero di O'Neil) non è verificabile: non cambia la panchina segnalata. Nessuna notizia datata su Arsenal–Ipswich (2/1): assenze non inserite.",
    "fonti": [
     "https://sports.yahoo.com/soccer/articles/ipswich-town-0-0-brentford-205230497.html",
     "https://www.espn.com/soccer/match/_/gameId/401879196",
@@ -382,7 +384,7 @@
    ],
    "prima_notizia": "2026-12-21",
    "ultima_notizia": "2026-12-26",
-   "controllato_il": "2027-01-02T09:18:24+01:00",
+   "controllato_il": "2027-01-02T16:02:52+01:00",
    "id_flashscore": null,
    "nome_flashscore": null,
    "ricerche_fatte": [
@@ -412,6 +414,24 @@
      "url": "https://www.itv.com/news/anglia/2026-12-21/ipswich-town-sack-manager-gary-oneil-after-six-months-in-charge",
      "data_articolo": "2026-12-21",
      "giro": "mattino"
+    },
+    {
+     "tema": "altro",
+     "query": "Ipswich Town team news injuries lineup 2 January 2027 (Arsenal)",
+     "lingua": "en",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null,
+     "giro": "pomeriggio"
+    },
+    {
+     "tema": "panchina",
+     "query": "Ipswich Town new head coach appointed January 2027",
+     "lingua": "en",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null,
+     "giro": "pomeriggio"
     }
    ],
    "verif": "Controllo pomeriggio: 2 ricerche senza risultati datati. Partita entro 24 ore: controllo da rifare il 2/1 mattina."
@@ -440,7 +460,7 @@
    "segnalata_dal": "2026-12-27",
    "prima_notizia": "2026-12-07",
    "ultima_notizia": "2026-12-23",
-   "controllato_il": "2027-01-02T09:18:24+01:00",
+   "controllato_il": "2027-01-02T16:02:52+01:00",
    "problema_in_corso": false,
    "ricerche_fatte": [
     {
@@ -469,6 +489,15 @@
      "url": "https://www.fantacalcio.it/news/calcio-italia/24_09_2026/napoli-momento-difficile-per-allegri-cosa-filtra-da-castelvolturno-498350",
      "data_articolo": "2026-09-24",
      "giro": "mattino"
+    },
+    {
+     "tema": "altro",
+     "query": "Parma Napoli formazione infortuni 3 gennaio 2027",
+     "lingua": "it",
+     "esito": "nulla",
+     "url": null,
+     "data_articolo": null,
+     "giro": "pomeriggio"
     }
    ],
    "fonti": [
@@ -780,22 +809,19 @@
    "problema_in_corso": true,
    "motivo": "Il sindacato calciatori SIFUP accusa il club di grave inadempienza per il mancato pagamento dei finiquitos (indennità di fine rapporto) a giocatori usciti dalla rosa, e chiede la regolarizzazione immediata (BioBio e Cooperativa, 30/12). Natura del debito: somme di risoluzione, non stipendi ordinari.",
    "andamento": "1/1 pomeriggio: denuncia Sifup confermata da più testate del 30/12. Nessuna risposta datata del club. Nessuna notizia nuova dopo il 30/12.",
-   "novita": "30/12 (BioBioChile, Emol): il sindacato SIFUP denuncia un 'grave incumplimiento laboral' per i finiquitos non pagati a giocatori usciti dalla rosa e chiede la regolarizzazione immediata. 31/12: nei resoconti disponibili nessuna risposta pubblica del club né un pagamento confermato.",
+   "novita": "30/12 (Cooperativa, BioBio): il Sifup denuncia a Colo-Colo il mancato pagamento dei finiquitos ai giocatori usciti, oltre il termine legale del 24/12.",
    "assenze": {
     "difesa": null,
     "attacco": null
    },
    "da_verificare": "Risposta del club non trovata. Prossima partita non verificata.",
    "fonti": [
-    "https://www.alairelibre.cl/futbol/campeonato-nacional/noticias-colo-colo-hoy-jueves-31-diciembre/",
-    "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/sifup-acusa-a-colo-colo-de-grave-incumplimiento-laboral-exige-regularizar-situacion-de-inmediato.shtml",
-    "https://www.emol.com/noticias/Deportes/2026/12/30/1221403/sifup-colocolo-pago-finiquitos.html",
-    "https://www.cooperativa.cl/noticias/site/artic/20261230/pags-amp/20261230160659.html"
+    "cooperativa.cl 2026-12-30: Sifup denuncia grave incumplimiento laboral per finiquitos non pagati dopo il termine del 24/12"
    ],
    "segnalata_dal": "2027-01-01",
    "prima_notizia": "2026-12-30",
    "ultima_notizia": "2026-12-31",
-   "controllato_il": "2027-01-02T09:18:24+01:00",
+   "controllato_il": "2027-01-02T16:02:52+01:00",
    "ricerche_fatte": [
     {
      "tema": "soldi",
@@ -823,6 +849,15 @@
      "url": "https://www.emol.com/noticias/Deportes/2026/12/30/1221403/sifup-colocolo-pago-finiquitos.html",
      "data_articolo": "2026-12-30",
      "giro": "mattino"
+    },
+    {
+     "tema": "soldi",
+     "query": "Colo-Colo sueldos impagos enero 2027",
+     "lingua": "es",
+     "esito": "nuova",
+     "url": "https://www.cooperativa.cl/noticias/site/artic/20261230/pags-amp/20261230160659.html",
+     "data_articolo": "2026-12-30",
+     "giro": "pomeriggio"
     }
    ],
    "verif": "Controllo pomeriggio: 1 ricerca, conferma del 30/12 da più testate. Nessuna risposta del club."
@@ -841,7 +876,7 @@
    "problema_in_corso": true,
    "motivo": "Sospetta appropriazione indebita con problemi contabili; licenza 2027 mantenuta solo con condizioni (Sports Khan, 30/12).",
    "andamento": "Prima notizia 30/12 dal gruppo B2 (Corea, Giappone, Cina, HK).",
-   "novita": "30/12 (Sports Khan): sospetta appropriazione indebita con problemi contabili; licenza 2027 mantenuta solo con condizioni.",
+   "novita": "30/12 (Starnews Korea): licenza 2027 confermata con monitoraggio finanziario più stretto; nessuna notizia di stipendi non pagati nel 2027.",
    "assenze": {
     "difesa": null,
     "attacco": null
@@ -850,7 +885,7 @@
    "segnalata_dal": "2027-01-02",
    "prima_notizia": "2026-12-30",
    "ultima_notizia": "2026-12-30",
-   "controllato_il": "2027-01-02T09:18:24+01:00",
+   "controllato_il": "2027-01-02T16:02:52+01:00",
    "ricerche_fatte": [
     {
      "tema": "soldi",
@@ -887,10 +922,19 @@
      "url": null,
      "data_articolo": null,
      "giro": "mattino"
+    },
+    {
+     "tema": "soldi",
+     "query": "Gimpo FC 2027 salary unpaid players K League 2",
+     "lingua": "en",
+     "esito": "nuova",
+     "url": "https://www.starnewskorea.com/en/sports/2026/12/30/2026123017195714537",
+     "data_articolo": "2026-12-30",
+     "giro": "pomeriggio"
     }
    ],
    "fonti": [
-    "https://sports.khan.co.kr/article/202612301700003"
+    "starnewskorea.com 2026-12-30: licenza 2027 confermata con monitoraggio finanziario più stretto; caso di appropriazione ancora in corso"
    ]
   }
  ],
@@ -998,12 +1042,12 @@
   }
  ],
  "giro": {
-  "tipo": "mattino",
-  "iniziato": "2027-01-02T09:11:52+01:00",
-  "squadre_controllate": 15,
-  "ricerche_totali": 122,
+  "tipo": "pomeriggio",
+  "iniziato": "2027-01-02T16:02:52+01:00",
+  "squadre_controllate": 5,
+  "ricerche_totali": 7,
   "ricerche_bloccate": 0,
-  "limiti": "Giro del 2/1 mattina (sabato). Ricerche stimate 122 WebSearch, nessuna bloccata, budget non esaurito: 45 sulle 15 squadre in lista (8 sottoagenti, 3 ricerche per squadra); 50 sui 10 gruppi A (5 ciascuno, tetto ridotto da 8 per il tempo); 15 sul binario B del sabato (3 sottoagenti, 5 ciascuno); 12 sul recupero da_recuperare (2 sottoagenti, 6 ciascuno). Esiti: nessuna partita in lista già giocata, 0 ricerche. Non inserite: Zamalek–Wadi Degla (4/1) e Man Utd–Brighton, perché orario o data non sono confermati. Copertura di oggi: Corea del Sud e Giappone. Non coperti, in da_recuperare: India, Bangladesh, Thailandia, Indonesia, Malesia, Vietnam, Cina, Hong Kong, Australia, Nuova Zelanda, Uzbekistan. Ripresi dal venerdì, con 1 ricerca ciascuno: Marocco, Tunisia, Algeria, Libia, Sudafrica, Nigeria, Ghana, Kenya, RD Congo, Arabia Saudita, Qatar, EAU; Iraq e Giordania non cercati. Squadre controllate in modo incompleto: nessuna, tutte con almeno 3 ricerche reali."
+  "limiti": "Giro pomeriggio 2/1 RIDOTTO: 7 WebSearch in tutto, nessuna bloccata, budget non esaurito. Nessun sottoagente lanciato (giro più corto del previsto). Controllate 5 squadre: Ipswich (2 ricerche: nulla datato), Napoli (1: nulla), Paju FC (1: nuova, 30/12), Gimpo FC (1: nuova, 30/12), Colo-Colo (1: nuova, 30/12). Asia: 1 ricerca su India/Sud-Est, nulla. Esiti: nessuna partita della lista già giocata da 3 ore (Arsenal–Ipswich inizia ora), 0 ricerche. Non coperti nel pomeriggio: gruppi b (Asia/Oceania), c (Africa/Medio Oriente), d (Americhe), e (Europa stasera/domani), f (lista club), e i paesi in da_recuperare (tranne India e Sud-Est, cercati una volta senza esito). Squadre rimosse degli ultimi 14 giorni non ricontrollate: auckland-fc, delfin, arca-corum, san-lorenzo, bizertin, fiorentina (nessuna riammissione)."
  },
  "osservazione_2_12": "2/12 pomeriggio: nessun candidato nuovo in Europa (Inghilterra, Italia, Spagna, Germania, Francia, Portogallo, Olanda, Belgio, Turchia), Africa, Medio Oriente, Asia, Americhe. Nessuna partita di oggi o domani confermata da fonte datata. Zamalek ricontrollata senza novità; scade il 03/12 salvo nuova notizia. Corea: Paju Frontier (17/11) è fuori dalla finestra di 7 giorni e non viene riammessa.",
  "osservazione_3_12": "3/12 mattina: Zamalek confermata con notizia del 2/12 (mensilità del campionato ancora da pagare); partita 4/12 contro MC Alger inserita. Nessun candidato nuovo: le notizie trovate da Europa, Americhe, Asia e Africa sono fuori finestra o senza data leggibile.",
@@ -1047,5 +1091,6 @@
  "osservazione_30_12_pomeriggio": "30/12 pomeriggio: nessun esito chiuso; Pyramids–Zamalek 1-0 da verificare con seconda fonte. Nessuna novità datata per Ipswich, Fiorentina, Napoli, Zamalek. Nuove: Municipal (Guatemala, DT destituito 22/12, nuovo DT da confermare) e Montedio Yamagata (J2, esonero 27/12), entrambe basse.",
  "osservazione_31_12_pomeriggio": "31/12 pomeriggio: Paju FC passa ad alto (stipendi non pagati, rischio espulsione, fonte Khan Sports 29/12). Sanat Naft, Corinthians, Napoli, Ipswich ricontrollati senza nuove notizie datate. CFR Cluj resta controllo_incompleto. Olancho FC (La Prensa 31/12: tecnico esonerato) non inserita: prossima partita non trovata.",
  "osservazione_1_1_mattina": "1/1 mattina (festivo): Paju FC passa a fonti del 30/12 (licenza 2027 revocata). Club Brugge: esonero di Leko (30/12, nuovo allenatore Schreuder). Colo-Colo ammesso (SIFUP, finiquitos, 30/12, due testate). Pyramids–Zamalek chiuso come confermato. Manchester United: livello abbassato a basso (assenze senza notizie degli ultimi 3 giorni). Cosmos e CFR Cluj in controllo incompleto. Nessuna squadra riammessa tra le rimosse.",
- "osservazione_2_1_mattina": "2/1 mattina (sabato): i 10 gruppi A hanno trovato solo notizie vecchie, e nessun club nuovo. Esce: Municipal, Montedio, Club Brugge (problema chiuso con nuovi allenatori ufficiali). Entra: Gimpo FC (K League 2, 30/12, sospetta appropriazione indebita). Paju FC confermata (30-31/12). Colo-Colo confermata (30-31/12). Da togliere dal 3/1 se nessuna notizia nuova: Napoli (10 giorni), Santos (14 giorni)."
+ "osservazione_2_1_mattina": "2/1 mattina (sabato): i 10 gruppi A hanno trovato solo notizie vecchie, e nessun club nuovo. Esce: Municipal, Montedio, Club Brugge (problema chiuso con nuovi allenatori ufficiali). Entra: Gimpo FC (K League 2, 30/12, sospetta appropriazione indebita). Paju FC confermata (30-31/12). Colo-Colo confermata (30-31/12). Da togliere dal 3/1 se nessuna notizia nuova: Napoli (10 giorni), Santos (14 giorni).",
+ "osservazione_2_1_pomeriggio": "2/1 pomeriggio: 5 squadre ricontrollate (7 ricerche). Paju FC: licenza 2027 revocata (30/12) con stipendi ottobre-dicembre ancora non pagati: problema confermato. Colo-Colo: denuncia Sifup del 30/12 per finiquitos non pagati: problema confermato. Gimpo FC: licenza confermata con più controlli, nessun stipendio non pagato nel 2027. Ipswich: resta il problema panchina; il nome del successore non è verificato. Napoli: nessuna novità su Parma–Napoli (3/1)."
 }
